@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stage": "coleta-trends",
-  "run_started_utc": "2026-11-29T19:33:17Z",
+  "run_started_utc": "2026-11-30T04:30:57Z",
   "config": {
     "nota": "Até 5 itens por grupo. Itens com 'busca' usam o TÓPICO do Trends (entidade), escolhido pelo tipo; texto simples usa a palavra solta (ambígua). Valores só são comparáveis dentro do mesmo grupo e período. Renan Santos não tem entidade no Trends (só 'Assunto' genérico, em 15/10/2026): entra como palavra.",
     "geo": "BR",
@@ -168,7 +168,7 @@
       "geo": "BR",
       "serie_pontos": 181,
       "uf_linhas": 27,
-      "relacionados_linhas": 59,
+      "relacionados_linhas": 65,
       "status": "ok"
     },
     {
@@ -196,10 +196,8 @@
       "periodo": "now 7-d",
       "janela_trends": "now 7-d",
       "geo": "BR",
-      "serie_pontos": 169,
-      "uf_linhas": 27,
-      "relacionados_linhas": 73,
-      "status": "ok"
+      "status": "erro",
+      "error": "HTTPError: HTTP Error 429: unknown"
     },
     {
       "grupo": "segundo_turno_topicos",
@@ -257,7 +255,7 @@
       "geo": "BR",
       "serie_pontos": 98,
       "uf_linhas": 27,
-      "relacionados_linhas": 76,
+      "relacionados_linhas": 70,
       "status": "ok"
     },
     {
@@ -283,11 +281,11 @@
         }
       ],
       "periodo": "campanha_e_depois",
-      "janela_trends": "2026-07-20 2026-11-29",
+      "janela_trends": "2026-07-20 2026-11-30",
       "geo": "BR",
-      "serie_pontos": 133,
+      "serie_pontos": 134,
       "uf_linhas": 27,
-      "relacionados_linhas": 78,
+      "relacionados_linhas": 71,
       "status": "ok"
     },
     {
@@ -409,16 +407,17 @@
         }
       ],
       "periodo": "campanha_e_depois",
-      "janela_trends": "2026-07-20 2026-11-29",
+      "janela_trends": "2026-07-20 2026-11-30",
       "geo": "BR",
-      "serie_pontos": 133,
+      "serie_pontos": 134,
       "uf_linhas": 27,
       "status": "ok"
     }
   ],
   "blocked": [
+    "segundo_turno_topicos__now_7-d: HTTPError: HTTP Error 429: unknown",
     "grupo primeiro_turno_5_topicos: ValueError: tópico não encontrado para 'Ronaldo Caiado' com tipo contendo ['Presidente', 'Governador', 'Político']; opções: [('Ronaldo Caiado', 'Assunto'), ('Ronaldo Caiado Filho', 'Filho de Ronaldo Caiado'), ('Gestão Ronaldo Caiado no governo de Goiás', 'Assunto'), ('Ronaldo Caiado', 'Assunto'), ('Ronaldo Caiado', 'Assunto')]"
   ],
-  "run_finished_utc": "2026-11-29T19:37:16Z",
+  "run_finished_utc": "2026-11-30T04:37:19Z",
   "status": "bloqueado"
 }
