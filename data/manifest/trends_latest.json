@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stage": "coleta-trends",
-  "run_started_utc": "2026-12-02T09:24:23Z",
+  "run_started_utc": "2026-12-03T13:50:19Z",
   "config": {
     "nota": "Até 5 itens por grupo. Itens com 'busca' usam o TÓPICO do Trends (entidade), escolhido pelo tipo; texto simples usa a palavra solta (ambígua). Valores só são comparáveis dentro do mesmo grupo e período. Renan Santos não tem entidade no Trends (só 'Assunto' genérico, em 15/10/2026): entra como palavra.",
     "geo": "BR",
@@ -168,64 +168,6 @@
       "geo": "BR",
       "serie_pontos": 181,
       "uf_linhas": 27,
-      "relacionados_linhas": 3,
-      "status": "ok"
-    },
-    {
-      "grupo": "segundo_turno_topicos",
-      "termos": [
-        "Lula",
-        "Flávio Bolsonaro"
-      ],
-      "itens": [
-        {
-          "rotulo": "Lula",
-          "consulta": "/m/0pc9q",
-          "modo": "topico",
-          "topico_titulo": "Luiz Inácio Lula da Silva",
-          "topico_tipo": "Presidente do Brasil"
-        },
-        {
-          "rotulo": "Flávio Bolsonaro",
-          "consulta": "/g/122pdhqd",
-          "modo": "topico",
-          "topico_titulo": "Flávio Bolsonaro",
-          "topico_tipo": "Senador"
-        }
-      ],
-      "periodo": "now 7-d",
-      "janela_trends": "now 7-d",
-      "geo": "BR",
-      "serie_pontos": 169,
-      "uf_linhas": 27,
-      "relacionados_linhas": 3,
-      "status": "ok"
-    },
-    {
-      "grupo": "segundo_turno_topicos",
-      "termos": [
-        "Lula",
-        "Flávio Bolsonaro"
-      ],
-      "itens": [
-        {
-          "rotulo": "Lula",
-          "consulta": "/m/0pc9q",
-          "modo": "topico",
-          "topico_titulo": "Luiz Inácio Lula da Silva",
-          "topico_tipo": "Presidente do Brasil"
-        },
-        {
-          "rotulo": "Flávio Bolsonaro",
-          "consulta": "/g/122pdhqd",
-          "modo": "topico",
-          "topico_titulo": "Flávio Bolsonaro",
-          "topico_tipo": "Senador"
-        }
-      ],
-      "periodo": "today 3-m",
-      "janela_trends": "today 3-m",
-      "geo": "BR",
       "status": "erro",
       "error": "HTTPError: HTTP Error 429: unknown"
     },
@@ -251,12 +193,71 @@
           "topico_tipo": "Senador"
         }
       ],
+      "periodo": "now 7-d",
+      "janela_trends": "now 7-d",
+      "geo": "BR",
+      "serie_pontos": 169,
+      "uf_linhas": 27,
+      "status": "erro",
+      "error": "HTTPError: HTTP Error 429: unknown"
+    },
+    {
+      "grupo": "segundo_turno_topicos",
+      "termos": [
+        "Lula",
+        "Flávio Bolsonaro"
+      ],
+      "itens": [
+        {
+          "rotulo": "Lula",
+          "consulta": "/m/0pc9q",
+          "modo": "topico",
+          "topico_titulo": "Luiz Inácio Lula da Silva",
+          "topico_tipo": "Presidente do Brasil"
+        },
+        {
+          "rotulo": "Flávio Bolsonaro",
+          "consulta": "/g/122pdhqd",
+          "modo": "topico",
+          "topico_titulo": "Flávio Bolsonaro",
+          "topico_tipo": "Senador"
+        }
+      ],
+      "periodo": "today 3-m",
+      "janela_trends": "today 3-m",
+      "geo": "BR",
+      "serie_pontos": 92,
+      "uf_linhas": 27,
+      "status": "ok"
+    },
+    {
+      "grupo": "segundo_turno_topicos",
+      "termos": [
+        "Lula",
+        "Flávio Bolsonaro"
+      ],
+      "itens": [
+        {
+          "rotulo": "Lula",
+          "consulta": "/m/0pc9q",
+          "modo": "topico",
+          "topico_titulo": "Luiz Inácio Lula da Silva",
+          "topico_tipo": "Presidente do Brasil"
+        },
+        {
+          "rotulo": "Flávio Bolsonaro",
+          "consulta": "/g/122pdhqd",
+          "modo": "topico",
+          "topico_titulo": "Flávio Bolsonaro",
+          "topico_tipo": "Senador"
+        }
+      ],
       "periodo": "eleitoral",
       "janela_trends": "2026-07-20 2026-10-25",
       "geo": "BR",
       "serie_pontos": 98,
       "uf_linhas": 27,
-      "relacionados_linhas": 2,
+      "relacionados_linhas": 72,
       "status": "ok"
     },
     {
@@ -282,12 +283,12 @@
         }
       ],
       "periodo": "campanha_e_depois",
-      "janela_trends": "2026-07-20 2026-12-02",
+      "janela_trends": "2026-07-20 2026-12-03",
       "geo": "BR",
-      "serie_pontos": 136,
+      "serie_pontos": 137,
       "uf_linhas": 27,
-      "relacionados_linhas": 4,
-      "status": "ok"
+      "status": "erro",
+      "error": "HTTPError: HTTP Error 429: unknown"
     },
     {
       "grupo": "segundo_turno_palavras",
@@ -310,9 +311,8 @@
       "periodo": "now 1-d",
       "janela_trends": "now 1-d",
       "geo": "BR",
-      "serie_pontos": 180,
-      "uf_linhas": 27,
-      "status": "ok"
+      "status": "erro",
+      "error": "HTTPError: HTTP Error 429: unknown"
     },
     {
       "grupo": "segundo_turno_palavras",
@@ -336,8 +336,8 @@
       "janela_trends": "now 7-d",
       "geo": "BR",
       "serie_pontos": 169,
-      "uf_linhas": 27,
-      "status": "ok"
+      "status": "erro",
+      "error": "HTTPError: HTTP Error 429: unknown"
     },
     {
       "grupo": "segundo_turno_palavras",
@@ -360,9 +360,8 @@
       "periodo": "today 3-m",
       "janela_trends": "today 3-m",
       "geo": "BR",
-      "serie_pontos": 92,
-      "uf_linhas": 27,
-      "status": "ok"
+      "status": "erro",
+      "error": "HTTPError: HTTP Error 429: unknown"
     },
     {
       "grupo": "segundo_turno_palavras",
@@ -408,17 +407,22 @@
         }
       ],
       "periodo": "campanha_e_depois",
-      "janela_trends": "2026-07-20 2026-12-02",
+      "janela_trends": "2026-07-20 2026-12-03",
       "geo": "BR",
-      "serie_pontos": 136,
-      "uf_linhas": 27,
-      "status": "ok"
+      "status": "erro",
+      "error": "HTTPError: HTTP Error 429: unknown"
     }
   ],
   "blocked": [
-    "segundo_turno_topicos__today_3-m: HTTPError: HTTP Error 429: unknown",
-    "grupo primeiro_turno_5_topicos: ValueError: tópico não encontrado para 'Ronaldo Caiado' com tipo contendo ['Presidente', 'Governador', 'Político']; opções: [('Ronaldo Caiado', 'Médico e ex-deputado Federal do Brasil'), ('Ronaldo Caiado Filho', 'Filho de Ronaldo Caiado'), ('Gestão Ronaldo Caiado no governo de Goiás', 'Assunto'), ('Ronaldo Caiado', 'Assunto'), ('Ronaldo Caiado', 'Assunto')]"
+    "segundo_turno_topicos__now_1-d: HTTPError: HTTP Error 429: unknown",
+    "segundo_turno_topicos__now_7-d: HTTPError: HTTP Error 429: unknown",
+    "segundo_turno_topicos__campanha_e_depois: HTTPError: HTTP Error 429: unknown",
+    "grupo primeiro_turno_5_topicos: ValueError: tópico não encontrado para 'Ronaldo Caiado' com tipo contendo ['Presidente', 'Governador', 'Político']; opções: [('Ronaldo Caiado', 'Assunto'), ('Ronaldo Caiado Filho', 'Filho de Ronaldo Caiado'), ('Gestão Ronaldo Caiado no governo de Goiás', 'Assunto'), ('Ronaldo Caiado', 'Assunto'), ('Ronaldo Caiado', 'Assunto')]",
+    "segundo_turno_palavras__now_1-d: HTTPError: HTTP Error 429: unknown",
+    "segundo_turno_palavras__now_7-d: HTTPError: HTTP Error 429: unknown",
+    "segundo_turno_palavras__today_3-m: HTTPError: HTTP Error 429: unknown",
+    "segundo_turno_palavras__campanha_e_depois: HTTPError: HTTP Error 429: unknown"
   ],
-  "run_finished_utc": "2026-12-02T09:29:59Z",
+  "run_finished_utc": "2026-12-03T14:00:38Z",
   "status": "bloqueado"
 }
