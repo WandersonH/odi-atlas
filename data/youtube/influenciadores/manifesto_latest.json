@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stage": "coleta-influenciadores-youtube",
-  "run_started_utc": "2026-12-07T23:55:13Z",
+  "run_started_utc": "2026-12-08T22:01:55Z",
   "config": {
     "nota": "Canais do YouTube (fora das campanhas) que publicaram vídeos citando Lula ou Flávio Bolsonaro. 'Cita' não quer dizer 'apoia': o vídeo pode ser a favor, contra ou neutro. Só entram canais públicos com min_inscritos ou mais (perfil de influenciador/veículo, não pessoa comum).",
     "desde": "2026-08-16",
@@ -113,13 +113,13 @@
       "ordem": "viewCount",
       "desde": "2026-08-16T00:00:00Z",
       "paginas": 4,
-      "videos": 0
+      "videos": 200
     },
     {
       "candidato": "Lula",
       "q": "Lula",
       "ordem": "viewCount",
-      "desde": "2026-11-30T23:55:13Z",
+      "desde": "2026-12-01T22:01:55Z",
       "paginas": 2,
       "videos": 0
     },
@@ -127,7 +127,7 @@
       "candidato": "Lula",
       "q": "Lula",
       "ordem": "date",
-      "desde": "2026-12-04T23:55:13Z",
+      "desde": "2026-12-05T22:01:55Z",
       "paginas": 4,
       "videos": 0
     },
@@ -143,7 +143,7 @@
       "candidato": "Flávio Bolsonaro",
       "q": "Flávio Bolsonaro",
       "ordem": "viewCount",
-      "desde": "2026-11-30T23:55:13Z",
+      "desde": "2026-12-01T22:01:55Z",
       "paginas": 2,
       "videos": 0
     },
@@ -151,37 +151,34 @@
       "candidato": "Flávio Bolsonaro",
       "q": "Flávio Bolsonaro",
       "ordem": "date",
-      "desde": "2026-12-04T23:55:13Z",
+      "desde": "2026-12-05T22:01:55Z",
       "paginas": 4,
       "videos": 0
     }
   ],
-  "blocked": [
-    "nenhum vídeo retornado pela busca"
-  ],
+  "blocked": [],
   "warnings": [
-    "busca 'Lula' viewCount: HTTPError: HTTP Error 429: Too Many Requests",
     "busca 'Lula' viewCount: HTTPError: HTTP Error 429: Too Many Requests",
     "busca 'Lula' date: HTTPError: HTTP Error 429: Too Many Requests",
     "busca 'Flávio Bolsonaro' viewCount: HTTPError: HTTP Error 429: Too Many Requests",
     "busca 'Flávio Bolsonaro' viewCount: HTTPError: HTTP Error 429: Too Many Requests",
     "busca 'Flávio Bolsonaro' date: HTTPError: HTTP Error 429: Too Many Requests"
   ],
-  "status": "bloqueado",
-  "cota_usada": 644,
-  "videos_retornados": 0,
-  "videos_detalhados": 0,
-  "videos_acumulados": 10152,
-  "videos_validos": 9723,
+  "status": "ok",
+  "cota_usada": 948,
+  "videos_retornados": 198,
+  "videos_detalhados": 198,
+  "videos_acumulados": 10164,
+  "videos_validos": 9728,
   "exclusoes": {
-    "categoria 17": 59,
+    "categoria 17": 60,
     "categoria 20": 71,
     "termo de exclusão": 11,
     "sem menção no título/descrição": 36,
-    "categoria 10": 101,
-    "canal de campanha (declarado ao TSE)": 130,
+    "categoria 10": 106,
+    "canal de campanha (declarado ao TSE)": 131,
     "categoria 26": 21
   },
-  "canais_validos": 2165,
-  "canais_com_dados": 2165
+  "canais_validos": 2167,
+  "canais_com_dados": 2167
 }
