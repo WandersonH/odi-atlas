@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "stage": "P1-origem",
-  "run_started_utc": "2026-12-15T06:42:52Z",
+  "run_started_utc": "2026-12-21T19:01:35Z",
   "runner": {
-    "github_run_id": "49481372195",
-    "github_sha": "8dfa5333c7d6db30c49bcb11e6ad37cac5189709",
+    "github_run_id": "50875311166",
+    "github_sha": "1d778c656ea906f0fc0d28896b7484555699929e",
     "github_repository": "WandersonH/odi-atlas"
   },
   "tse": {
@@ -23,17 +23,17 @@
       "download": {
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2022.zip",
         "file": "votacao_candidato_munzona_2022.zip",
-        "bytes": 578363647,
-        "sha256": "62443ee160a3d7b6c6b75cf3ef5b5fd191b494b8977f2834b30b40ae489c236a",
+        "bytes": 580204810,
+        "sha256": "01d03b2cfb6ae211315bc9f6c25fc5b5a6c05dd8a0d0ae4baba1ef008a8085bf",
         "http": {
-          "Last-Modified": "Mon, 14 Dec 2026 07:22:36 GMT",
-          "ETag": "\"227920ff-66292e7f570b5\"",
-          "Content-Length": "578363647",
+          "Last-Modified": "Mon, 21 Dec 2026 07:08:20 GMT",
+          "ETag": "\"2295390a-6631f85d64d8b\"",
+          "Content-Length": "580204810",
           "Content-Type": "application/zip",
           "Content-Encoding": null
         },
-        "started_at_utc": "2026-12-15T06:42:53Z",
-        "finished_at_utc": "2026-12-15T06:57:08Z"
+        "started_at_utc": "2026-12-21T19:01:35Z",
+        "finished_at_utc": "2026-12-21T19:01:44Z"
       },
       "extract": {
         "files": [
@@ -222,26 +222,26 @@
           "PR": 4620,
           "MA": 2453,
           "TO": 1540,
+          "ZZ": 1991,
+          "MG": 9878,
+          "RS": 5742,
+          "PE": 2299,
+          "AM": 814,
+          "RN": 1892,
           "PB": 2530,
           "CE": 2255,
+          "SE": 847,
+          "MT": 1606,
           "RJ": 2013,
           "PI": 2530,
-          "GO": 2849,
-          "MS": 968,
-          "MG": 9878,
-          "ES": 935,
-          "MT": 1606,
-          "SE": 847,
-          "PE": 2299,
-          "RN": 1892,
-          "AL": 1177,
           "AC": 253,
-          "AM": 814,
-          "RS": 5742,
-          "ZZ": 1991,
+          "AL": 1177,
+          "ES": 935,
           "RO": 616,
           "AP": 187,
           "RR": 176,
+          "GO": 2849,
+          "MS": 968,
           "DF": 209
         },
         "header": [
@@ -299,7 +299,7 @@
         "candidate_column": "NR_CANDIDATO",
         "turno": "1",
         "output": "data/tse/presidente_1t_2022_munzona.csv.gz",
-        "output_sha256": "e62c6c36c99a9d16950582673ea4c5197c541804aff0fad3c44b8b9411b0312b"
+        "output_sha256": "c86086d3ace372f639d811a56ac2ffca188d7f60503d60916382ed6c999296de"
       },
       "extract_2t": {
         "files": [
@@ -481,29 +481,29 @@
         "rows_written": 12566,
         "duplicates_dropped": 12566,
         "rows_by_uf": {
-          "RS": 1044,
-          "ZZ": 362,
-          "BA": 900,
-          "MA": 446,
-          "MT": 292,
-          "RN": 344,
-          "MG": 1796,
-          "PE": 418,
-          "PA": 318,
           "SP": 1560,
+          "BA": 900,
           "SC": 628,
+          "PA": 318,
           "PR": 840,
+          "MA": 446,
           "TO": 280,
           "PB": 460,
           "CE": 410,
           "SE": 154,
+          "MT": 292,
           "RJ": 366,
+          "PE": 418,
           "PI": 460,
-          "AL": 214,
           "AC": 46,
+          "AL": 214,
+          "MG": 1796,
           "ES": 170,
+          "RS": 1044,
           "AM": 148,
           "AP": 34,
+          "ZZ": 362,
+          "RN": 344,
           "RR": 32,
           "GO": 518,
           "MS": 176,
@@ -565,7 +565,7 @@
         "candidate_column": "NR_CANDIDATO",
         "turno": "2",
         "output": "data/tse/presidente_2t_2022_munzona.csv.gz",
-        "output_sha256": "5be348664b4a24a83f75942a439799a6d02120e30bd601a291cf247c78e89170"
+        "output_sha256": "e414c3c43cfaca7234676312f1441b2df3162010efaa58341b4c01715d4dfded"
       },
       "status": "ok"
     },
@@ -584,17 +584,17 @@
       "download": {
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2026.zip",
         "file": "votacao_candidato_munzona_2026.zip",
-        "bytes": 460124583,
-        "sha256": "2c6558b1d479ed5bc9adeb14623cf4ada0b28d9b9200f7f9a73c9482b3f3c90c",
+        "bytes": 469270029,
+        "sha256": "950a778b5b561831fee71b5418c44b7bfb2b4412ce1e0b5d9d0bfc8582bcb6ff",
         "http": {
-          "Last-Modified": "Mon, 14 Dec 2026 23:25:32 GMT",
-          "ETag": "\"1b6cf1a7-662a05bb1066a\"",
-          "Content-Length": "460124583",
+          "Last-Modified": "Mon, 21 Dec 2026 16:10:18 GMT",
+          "ETag": "\"1bf87e0d-6632718111fdf\"",
+          "Content-Length": "469270029",
           "Content-Type": "application/zip",
           "Content-Encoding": null
         },
-        "started_at_utc": "2026-12-15T06:59:36Z",
-        "finished_at_utc": "2026-12-15T06:59:44Z"
+        "started_at_utc": "2026-12-21T19:05:49Z",
+        "finished_at_utc": "2026-12-21T19:05:55Z"
       },
       "extract": {
         "files": [
@@ -636,7 +636,7 @@
           },
           {
             "name": "votacao_candidato_munzona_2026_BRASIL.csv",
-            "rows_read": 6725621,
+            "rows_read": 6731109,
             "rows_presidente_1t": 75504,
             "duplicates": 75504
           },
@@ -738,7 +738,7 @@
           },
           {
             "name": "votacao_candidato_munzona_2026_RR.csv",
-            "rows_read": 0,
+            "rows_read": 5488,
             "rows_presidente_1t": 0,
             "duplicates": 0
           },
@@ -776,34 +776,34 @@
         "rows_written": 75504,
         "duplicates_dropped": 75504,
         "rows_by_uf": {
-          "SC": 3780,
-          "MT": 1764,
-          "RS": 6264,
-          "PB": 2760,
-          "AL": 1284,
-          "AC": 276,
+          "PR": 5052,
           "BA": 5400,
           "MA": 2676,
-          "AP": 216,
-          "RJ": 2196,
+          "MG": 10776,
+          "RN": 2064,
           "PA": 1920,
+          "SP": 9348,
+          "PB": 2760,
+          "RS": 6264,
           "GO": 3108,
+          "CE": 2460,
+          "AL": 1284,
           "PE": 2508,
           "TO": 1680,
-          "RO": 672,
           "SE": 924,
-          "MG": 10776,
-          "CE": 2460,
+          "RJ": 2196,
+          "RR": 192,
+          "AC": 276,
           "ZZ": 2232,
-          "RN": 2064,
+          "ES": 1020,
           "PI": 2760,
+          "MT": 1764,
+          "AP": 216,
           "AM": 888,
           "MS": 1056,
-          "ES": 1020,
-          "PR": 5052,
-          "SP": 9348,
-          "RR": 192,
-          "DF": 228
+          "SC": 3780,
+          "DF": 228,
+          "RO": 672
         },
         "header": [
           "DT_GERACAO",
@@ -860,7 +860,7 @@
         "candidate_column": "NR_CANDIDATO",
         "turno": "1",
         "output": "data/tse/presidente_1t_2026_munzona.csv.gz",
-        "output_sha256": "da9b67923f1ee546c645034241f6b89947a51659235823d33410ecc4d91eb813"
+        "output_sha256": "e1c13ec942259e7888c87e6708c0a7f0c20da1c37af059960d02f63374d1437f"
       },
       "extract_2t": {
         "files": [
@@ -902,7 +902,7 @@
           },
           {
             "name": "votacao_candidato_munzona_2026_BRASIL.csv",
-            "rows_read": 6725621,
+            "rows_read": 6731109,
             "rows_presidente_1t": 12584,
             "duplicates": 12584
           },
@@ -1004,7 +1004,7 @@
           },
           {
             "name": "votacao_candidato_munzona_2026_RR.csv",
-            "rows_read": 0,
+            "rows_read": 5488,
             "rows_presidente_1t": 0,
             "duplicates": 0
           },
@@ -1042,33 +1042,33 @@
         "rows_written": 12584,
         "duplicates_dropped": 12584,
         "rows_by_uf": {
-          "SC": 630,
-          "MT": 294,
-          "RS": 1044,
+          "PA": 320,
+          "GO": 518,
+          "MG": 1796,
+          "BA": 900,
+          "RJ": 366,
+          "CE": 410,
+          "PI": 460,
+          "SE": 154,
           "PB": 460,
           "AL": 214,
-          "AC": 46,
-          "BA": 900,
-          "MA": 446,
-          "AP": 36,
-          "RJ": 366,
-          "PA": 320,
-          "RN": 344,
-          "PE": 418,
-          "PI": 460,
-          "MG": 1796,
           "RO": 112,
-          "MS": 176,
-          "ZZ": 372,
-          "AM": 148,
-          "ES": 170,
-          "PR": 842,
-          "SP": 1558,
-          "RR": 32,
-          "CE": 410,
-          "GO": 518,
           "TO": 280,
-          "SE": 154,
+          "SP": 1558,
+          "AP": 36,
+          "PE": 418,
+          "MT": 294,
+          "PR": 842,
+          "AC": 46,
+          "RS": 1044,
+          "MS": 176,
+          "SC": 630,
+          "ZZ": 372,
+          "ES": 170,
+          "MA": 446,
+          "AM": 148,
+          "RN": 344,
+          "RR": 32,
           "DF": 38
         },
         "header": [
@@ -1126,15 +1126,50 @@
         "candidate_column": "NR_CANDIDATO",
         "turno": "2",
         "output": "data/tse/presidente_2t_2026_munzona.csv.gz",
-        "output_sha256": "ce9809c51328f8194ec9ffae5d0160909d397e90d1ffa94b4b44e27a990b45a6"
+        "output_sha256": "7e271e2e26e11c2f46b68c11883e34cc8f159f8ca71c6a8f777cc9d357b929e5"
       },
       "status": "ok"
     }
   },
   "ibge": {
     "malha": {
-      "status": "erro",
-      "error": "URLError: <urlopen error timed out>"
+      "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip",
+      "file": "BR_Municipios_2025.zip",
+      "bytes": 237062431,
+      "sha256": "840bbe6f73726ef9d1460ce49fdfe01a278935c41180d3c893e25ca21db083bd",
+      "http": {
+        "Last-Modified": "Thu, 26 Feb 2026 20:02:48 GMT",
+        "ETag": "\"e21491f-64bbf9ac98a00\"",
+        "Content-Length": "237062431",
+        "Content-Type": "application/zip",
+        "Content-Encoding": null
+      },
+      "started_at_utc": "2026-12-21T19:09:00Z",
+      "finished_at_utc": "2026-12-21T19:09:13Z"
+    },
+    "municipios_malha": {
+      "source_dbf": "BR_Municipios_2025.dbf",
+      "encoding": "UTF-8",
+      "columns": [
+        "CD_MUN",
+        "NM_MUN",
+        "CD_RGI",
+        "NM_RGI",
+        "CD_RGINT",
+        "NM_RGINT",
+        "CD_UF",
+        "NM_UF",
+        "SIGLA_UF",
+        "CD_REGIAO",
+        "NM_REGIAO",
+        "SIGLA_RG",
+        "CD_CONCURB",
+        "NM_CONCURB",
+        "AREA_KM2"
+      ],
+      "count": 5573,
+      "output": "data/ibge/municipios_malha_2025.csv",
+      "output_sha256": "f8a18a1405a2d975ca5d0b07d229c50126d8d678f1995162778200b17689e022"
     },
     "municipios_api": {
       "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
@@ -1148,15 +1183,13 @@
         "Content-Type": "application/json; charset=utf-8",
         "Content-Encoding": null
       },
-      "started_at_utc": "2026-12-15T07:03:37Z",
-      "finished_at_utc": "2026-12-15T07:03:37Z",
+      "started_at_utc": "2026-12-21T19:09:13Z",
+      "finished_at_utc": "2026-12-21T19:09:14Z",
       "count": 5571
     }
   },
-  "blocked": [
-    "IBGE malha 2025: <urlopen error timed out>"
-  ],
+  "blocked": [],
   "warnings": [],
-  "run_finished_utc": "2026-12-15T07:03:37Z",
-  "status": "bloqueado"
+  "run_finished_utc": "2026-12-21T19:09:14Z",
+  "status": "ok"
 }
