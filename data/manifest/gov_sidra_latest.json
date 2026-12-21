@@ -1,18 +1,255 @@
 {
   "schema_version": 1,
   "stage": "coleta-gov",
-  "run_started_utc": "2026-12-15T06:43:21Z",
+  "run_started_utc": "2026-12-21T19:01:43Z",
   "comandos": [
     "sidra"
   ],
   "tse_candidatos": {},
   "sidra": {
-    "error": "HTTPError: HTTP Error 403: Forbidden"
+    "catalogo_pesquisas": 71,
+    "tabelas": [
+      {
+        "id": "6447",
+        "nome": "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por situação do domicílio e frequência de utilização da internet",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "erro",
+        "error": "HTTPError: HTTP Error 400: Bad Request"
+      },
+      {
+        "id": "6793",
+        "nome": "Pessoas de 10 anos ou mais de idade, por situação do domicílio, sexo e utilização da Internet no período de referência dos últimos três meses",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "erro",
+        "error": "HTTPError: HTTP Error 400: Bad Request"
+      },
+      {
+        "id": "7261",
+        "nome": "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por motivo de não terem utilizado a internet (inclui UF) (até 2021)",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "ok",
+        "arquivo": "tabela_7261.json",
+        "sha256": "4b6f6f26dda0f0c23b81a6f751dea0e4482452e72d50887168e6e5af2cd14e03",
+        "bytes": 198075,
+        "linhas": 560,
+        "segundos": 3
+      },
+      {
+        "id": "7307",
+        "nome": "Domicílios e Moradores, por situação do domicílio e existência de utilização da internet no domicílio",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "ok",
+        "arquivo": "tabela_7307.json",
+        "sha256": "b89efd8822d1c8e5369eb5dc0c3c28690c3d8f165642d36dff9063c05b663bb5",
+        "bytes": 380783,
+        "linhas": 1344,
+        "segundos": 5
+      },
+      {
+        "id": "7309",
+        "nome": "Domicílios e Moradores em que não havia utilização da internet, por situação do domicílio e motivo de não haver utilização da internet (até 2021)",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "ok",
+        "arquivo": "tabela_7309.json",
+        "sha256": "11ec1eeafad38ec2ad1db771beb28a8b37f5843e1554b7794c7782b26a51ff31",
+        "bytes": 367253,
+        "linhas": 1120,
+        "segundos": 7
+      },
+      {
+        "id": "7311",
+        "nome": "Domicílios e Moradores em que havia utilização da internet, por situação do domicílio e equipamento utilizado para acessar a Internet",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "ok",
+        "arquivo": "tabela_7311.json",
+        "sha256": "6884338f5db7afc2259a7719e1158ad0130cb9394267826ac2f469d3a57a8730",
+        "bytes": 361536,
+        "linhas": 1120,
+        "segundos": 9
+      },
+      {
+        "id": "7313",
+        "nome": "Domicílios e Moradores em que havia utilização da internet, por tipo de conexão à Internet no domicílio",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "erro",
+        "error": "HTTPError: HTTP Error 400: Bad Request"
+      },
+      {
+        "id": "7314",
+        "nome": "Domicílios e Moradores em que havia utilização da internet por banda larga, por situação do domicílio e tipo de conexão à Internet no domicílio",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "erro",
+        "error": "HTTPError: HTTP Error 400: Bad Request"
+      },
+      {
+        "id": "7315",
+        "nome": "Domicílios e Moradores, por situação do domicílio e funcionamento de serviço de rede móvel celular para telefonia ou Internet no domicílio",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "ok",
+        "arquivo": "tabela_7315.json",
+        "sha256": "744c9c84d2bd5987749aecfc275c6a09b7c669f971754fd2caa2e44c27ca0b64",
+        "bytes": 380954,
+        "linhas": 1344,
+        "segundos": 12
+      },
+      {
+        "id": "7316",
+        "nome": "Domicílios e Moradores, por funcionamento de serviço de rede móvel celular para telefonia ou Internet no domicílio",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "ok",
+        "arquivo": "tabela_7316.json",
+        "sha256": "279c04552a2009566c988639851f259b31d4c9ef8a1ce3fb569d4f86b67cf52f",
+        "bytes": 338830,
+        "linhas": 1344,
+        "segundos": 15
+      },
+      {
+        "id": "7317",
+        "nome": "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por sexo e grupo de idade",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "erro",
+        "error": "HTTPError: HTTP Error 400: Bad Request"
+      },
+      {
+        "id": "7318",
+        "nome": "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por sexo e grupo de idade",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "erro",
+        "error": "HTTPError: HTTP Error 400: Bad Request"
+      },
+      {
+        "id": "7321",
+        "nome": "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por sexo, condição de estudante e rede de ensino e curso frequentado",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "erro",
+        "error": "HTTPError: HTTP Error 400: Bad Request"
+      },
+      {
+        "id": "7323",
+        "nome": "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por sexo e nível de instrução",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "erro",
+        "error": "HTTPError: HTTP Error 400: Bad Request"
+      },
+      {
+        "id": "7324",
+        "nome": "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por sexo e nível de instrução",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "erro",
+        "error": "HTTPError: HTTP Error 400: Bad Request"
+      },
+      {
+        "id": "7325",
+        "nome": "Pessoas de 10 anos ou mais de idade, por sexo e utilização da Internet no período de referência dos últimos três meses",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "ok",
+        "arquivo": "tabela_7325.json",
+        "sha256": "b99eb9e1483f4dcb16d99c588748c931ba4a17a6b7486e0158a68ba5381d59fb",
+        "bytes": 202979,
+        "linhas": 672,
+        "segundos": 19
+      },
+      {
+        "id": "7327",
+        "nome": "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por grupo de idade",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "ok",
+        "arquivo": "tabela_7327.json",
+        "sha256": "8ef77131fbcdaea5950071ccf963843cbe92b7181460d3c8fa6fb23c4da4e567",
+        "bytes": 233753,
+        "linhas": 672,
+        "segundos": 25
+      },
+      {
+        "id": "7328",
+        "nome": "Pessoas de 10 anos ou mais de idade, por condição de estudante e utilização da Internet no período de referência dos últimos três meses",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "ok",
+        "arquivo": "tabela_7328.json",
+        "sha256": "ee0c9f6daba24bbf1af3e2f44460269fcbc3cc8d71613ff8d0ae90cb05749b44",
+        "bytes": 203749,
+        "linhas": 672,
+        "segundos": 27
+      },
+      {
+        "id": "7330",
+        "nome": "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por nível de instrução",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "ok",
+        "arquivo": "tabela_7330.json",
+        "sha256": "dae905296d25d37dc033bd6eb93f65254dd8fd1c36d6e8ddd207bdfbeb722511",
+        "bytes": 234379,
+        "linhas": 672,
+        "segundos": 29
+      },
+      {
+        "id": "7331",
+        "nome": "Percentual de pessoas que utilizaram a Internet no período de referência dos últimos três meses na população de 10 anos ou mais de idade, por sexo e grupo de idade",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "erro",
+        "error": "HTTPError: HTTP Error 400: Bad Request"
+      },
+      {
+        "id": "7332",
+        "nome": "Percentual de pessoas que utilizaram a Internet no período de referência dos últimos três meses na população de 10 anos ou mais de idade, por sexo e condição de estudante e rede de ensino e curso frequentado",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "erro",
+        "error": "HTTPError: HTTP Error 400: Bad Request"
+      },
+      {
+        "id": "7333",
+        "nome": "Percentual de pessoas que utilizaram a Internet no período de referência dos últimos três meses na população de 10 anos ou mais de idade, por sexo e nível de instrução",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "erro",
+        "error": "HTTPError: HTTP Error 400: Bad Request"
+      },
+      {
+        "id": "7334",
+        "nome": "Percentual de pessoas que utilizaram a Internet no período de referência dos últimos três meses na população de 10 anos ou mais de idade, por grupo de idade",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "ok",
+        "arquivo": "tabela_7334.json",
+        "sha256": "9a628c89fc2ba17abc0e7f8dcb97cbec6d1726a671f88f5b4f4709fb334b2e7a",
+        "bytes": 122316,
+        "linhas": 336,
+        "segundos": 32
+      },
+      {
+        "id": "7336",
+        "nome": "Percentual de pessoas que utilizaram a Internet no período de referência dos últimos três meses na população de 10 anos ou mais de idade, por nível de instrução",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "ok",
+        "arquivo": "tabela_7336.json",
+        "sha256": "f02eb0f4e29166f20317b4204d92df5b45a9c325b9d782dab22ac074eb52a2bb",
+        "bytes": 122606,
+        "linhas": 336,
+        "segundos": 35
+      },
+      {
+        "id": "7337",
+        "nome": "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por equipamento utilizado para acessar a Internet",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+        "status": "erro",
+        "error": "HTTPError: HTTP Error 400: Bad Request"
+      }
+    ]
   },
-  "blocked": [
-    "SIDRA catálogo: HTTPError: HTTP Error 403: Forbidden"
+  "blocked": [],
+  "warnings": [
+    "SIDRA tabela 6447: HTTPError: HTTP Error 400: Bad Request",
+    "SIDRA tabela 6793: HTTPError: HTTP Error 400: Bad Request",
+    "SIDRA tabela 7313: HTTPError: HTTP Error 400: Bad Request",
+    "SIDRA tabela 7314: HTTPError: HTTP Error 400: Bad Request",
+    "SIDRA tabela 7317: HTTPError: HTTP Error 400: Bad Request",
+    "SIDRA tabela 7318: HTTPError: HTTP Error 400: Bad Request",
+    "SIDRA tabela 7321: HTTPError: HTTP Error 400: Bad Request",
+    "SIDRA tabela 7323: HTTPError: HTTP Error 400: Bad Request",
+    "SIDRA tabela 7324: HTTPError: HTTP Error 400: Bad Request",
+    "SIDRA tabela 7331: HTTPError: HTTP Error 400: Bad Request",
+    "SIDRA tabela 7332: HTTPError: HTTP Error 400: Bad Request",
+    "SIDRA tabela 7333: HTTPError: HTTP Error 400: Bad Request",
+    "SIDRA tabela 7337: HTTPError: HTTP Error 400: Bad Request"
   ],
-  "warnings": [],
-  "run_finished_utc": "2026-12-15T06:43:21Z",
-  "status": "bloqueado"
+  "status": "ok",
+  "run_finished_utc": "2026-12-21T19:02:18Z"
 }
