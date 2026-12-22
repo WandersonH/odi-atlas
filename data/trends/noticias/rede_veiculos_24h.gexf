@@ -13,35 +13,104 @@
       <attribute id="5" title="comunidade" type="long" />
     </attributes>
     <nodes>
+      <node id="CNN Brasil" label="CNN Brasil">
+        <viz:color r="119" g="75" b="52" a="1.0" />
+        <viz:size value="5.794733192202055" />
+        <viz:position x="250.0" y="-970.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="cnnbrasil.com.br" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="0.519" />
+          <attvalue for="5" value="2" />
+        </attvalues>
+      </node>
+      <node id="Folha de S.Paulo" label="Folha de S.Paulo">
+        <viz:color r="200" g="16" b="46" a="1.0" />
+        <viz:size value="5.286335345030997" />
+        <viz:position x="0.0" y="-94.8" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="www1.folha.uol.com.br" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="1" />
+        </attvalues>
+      </node>
+      <node id="Metrópoles" label="Metrópoles">
+        <viz:color r="200" g="16" b="46" a="1.0" />
+        <viz:size value="5.794733192202055" />
+        <viz:position x="764.8" y="-22.3" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="metropoles.com" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="8" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="3" />
+        </attvalues>
+      </node>
       <node id="O GLOBO" label="O GLOBO">
-        <viz:color r="174" g="35" b="48" a="1.0" />
-        <viz:size value="6.242640687119286" />
-        <viz:position x="0" y="0" z="0.0" />
+        <viz:color r="143" g="57" b="50" a="1.0" />
+        <viz:size value="5.794733192202055" />
+        <viz:position x="232.0" y="-72.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="oglobo.globo.com" />
-          <attvalue for="1" value="10" />
-          <attvalue for="2" value="9" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="0.846" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="0.66" />
+          <attvalue for="5" value="1" />
+        </attvalues>
+      </node>
+      <node id="Poder360" label="Poder360">
+        <viz:color r="200" g="16" b="46" a="1.0" />
+        <viz:size value="5.549647869859769" />
+        <viz:position x="494.1" y="-48.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="poder360.com.br" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="7" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1.0" />
           <attvalue for="5" value="1" />
         </attvalues>
       </node>
       <node id="UOL Notícias" label="UOL Notícias">
-        <viz:color r="158" g="46" b="49" a="1.0" />
-        <viz:size value="5.286335345030997" />
-        <viz:position x="0" y="0" z="0.0" />
+        <viz:color r="114" g="78" b="53" a="1.0" />
+        <viz:size value="5.0" />
+        <viz:position x="1000.0" y="-0.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="noticias.uol.com.br" />
-          <attvalue for="1" value="6" />
-          <attvalue for="2" value="5" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="0.493" />
+          <attvalue for="5" value="3" />
+        </attvalues>
+      </node>
+      <node id="Vero Notícias" label="Vero Notícias">
+        <viz:color r="143" g="57" b="50" a="1.0" />
+        <viz:size value="4.683281572999748" />
+        <viz:position x="750.0" y="-970.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="veronoticias.com" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="3" />
           <attvalue for="3" value="1" />
-          <attvalue for="4" value="0.754" />
-          <attvalue for="5" value="1" />
+          <attvalue for="4" value="0.66" />
+          <attvalue for="5" value="2" />
         </attvalues>
       </node>
     </nodes>
     <edges>
-      <edge source="O GLOBO" target="UOL Notícias" id="0" weight="0.1601" />
+      <edge source="CNN Brasil" target="Vero Notícias" id="0" weight="0.2854" />
+      <edge source="Folha de S.Paulo" target="O GLOBO" id="1" weight="0.1669" />
+      <edge source="Metrópoles" target="UOL Notícias" id="2" weight="0.1604" />
+      <edge source="Metrópoles" target="Poder360" id="3" weight="0.1582" />
+      <edge source="O GLOBO" target="Poder360" id="4" weight="0.1715" />
     </edges>
   </graph>
 </gexf>
