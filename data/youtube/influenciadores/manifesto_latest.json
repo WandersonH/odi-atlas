@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stage": "coleta-influenciadores-youtube",
-  "run_started_utc": "2026-12-23T17:27:07Z",
+  "run_started_utc": "2026-12-24T17:22:19Z",
   "config": {
     "nota": "Canais do YouTube (fora das campanhas) que publicaram vídeos citando Lula ou Flávio Bolsonaro. 'Cita' não quer dizer 'apoia': o vídeo pode ser a favor, contra ou neutro. Só entram canais públicos com min_inscritos ou mais (perfil de influenciador/veículo, não pessoa comum).",
     "desde": "2026-08-16",
@@ -113,21 +113,21 @@
       "ordem": "viewCount",
       "desde": "2026-08-16T00:00:00Z",
       "paginas": 4,
-      "videos": 200
-    },
-    {
-      "candidato": "Lula",
-      "q": "Lula",
-      "ordem": "viewCount",
-      "desde": "2026-12-16T17:27:07Z",
-      "paginas": 2,
       "videos": 0
     },
     {
       "candidato": "Lula",
       "q": "Lula",
+      "ordem": "viewCount",
+      "desde": "2026-12-17T17:22:19Z",
+      "paginas": 2,
+      "videos": 100
+    },
+    {
+      "candidato": "Lula",
+      "q": "Lula",
       "ordem": "date",
-      "desde": "2026-12-20T17:27:07Z",
+      "desde": "2026-12-21T17:22:19Z",
       "paginas": 4,
       "videos": 0
     },
@@ -143,7 +143,7 @@
       "candidato": "Flávio Bolsonaro",
       "q": "Flávio Bolsonaro",
       "ordem": "viewCount",
-      "desde": "2026-12-16T17:27:07Z",
+      "desde": "2026-12-17T17:22:19Z",
       "paginas": 2,
       "videos": 0
     },
@@ -151,7 +151,7 @@
       "candidato": "Flávio Bolsonaro",
       "q": "Flávio Bolsonaro",
       "ordem": "date",
-      "desde": "2026-12-20T17:27:07Z",
+      "desde": "2026-12-21T17:22:19Z",
       "paginas": 4,
       "videos": 0
     }
@@ -165,20 +165,20 @@
     "busca 'Flávio Bolsonaro' date: HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "status": "ok",
-  "cota_usada": 1351,
-  "videos_retornados": 200,
-  "videos_detalhados": 200,
-  "videos_acumulados": 10944,
-  "videos_validos": 10465,
+  "cota_usada": 1449,
+  "videos_retornados": 100,
+  "videos_detalhados": 100,
+  "videos_acumulados": 11035,
+  "videos_validos": 10547,
   "exclusoes": {
-    "canal de campanha (declarado ao TSE)": 145,
-    "sem menção no título/descrição": 46,
-    "categoria 20": 77,
-    "termo de exclusão": 15,
-    "categoria 10": 114,
+    "canal de campanha (declarado ao TSE)": 148,
+    "sem menção no título/descrição": 47,
+    "categoria 20": 80,
+    "termo de exclusão": 16,
+    "categoria 10": 115,
     "categoria 17": 61,
     "categoria 26": 21
   },
-  "canais_validos": 2328,
-  "canais_com_dados": 2328
+  "canais_validos": 2344,
+  "canais_com_dados": 2344
 }
