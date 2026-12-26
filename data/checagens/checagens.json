@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "coletado_em_utc": "2026-12-26T13:22:30Z",
+ "coletado_em_utc": "2026-12-26T21:59:57Z",
  "fonte": "Google Fact Check Tools API (claims:search, ClaimReview)",
  "consultas": [
   "Lula",
@@ -13,36 +13,36 @@
  "idioma": "pt",
  "janela_dias": 400,
  "debate_inicio": "2026-10-18",
- "total": 768,
- "desde_o_debate": 146,
+ "total": 773,
+ "desde_o_debate": 147,
  "por_agencia": [
   [
    "Aos Fatos",
-   191
+   192
   ],
   [
    "UOL Notícias",
-   178
+   181
   ],
   [
    "AFP Checamos",
-   162
+   157
   ],
   [
    "Estadão",
-   147
+   148
+  ],
+  [
+   "Observador",
+   35
   ],
   [
    "BOL - UOL",
    31
   ],
   [
-   "Observador",
-   31
-  ],
-  [
    "Projeto Comprova",
-   20
+   21
   ],
   [
    "Agência Tatu",
@@ -64,23 +64,23 @@
   ],
   [
    "enganoso",
-   118
+   116
   ],
   [
    "distorcido",
-   40
+   41
   ],
   [
    "errado",
-   28
+   32
+  ],
+  [
+   "nao_e_bem_assim",
+   15
   ],
   [
    "fora de contexto",
    14
-  ],
-  [
-   "nao_e_bem_assim",
-   13
   ],
   [
    "falta contexto",
@@ -111,15 +111,15 @@
  "por_candidato": {
   "Lula": {
    "citam": {
-    "Falso": 380,
+    "Falso": 381,
     "Enganoso ou fora de contexto": 145,
     "Verdadeiro": 2,
     "Outros ou sem rótulo": 2
    },
-   "citam_total": 529,
+   "citam_total": 530,
    "ditas_pelo_candidato": {
-    "Falso": 1,
-    "Enganoso ou fora de contexto": 1,
+    "Falso": 0,
+    "Enganoso ou fora de contexto": 2,
     "Verdadeiro": 2,
     "Outros ou sem rótulo": 0
    },
@@ -127,24 +127,87 @@
   },
   "Flávio Bolsonaro": {
    "citam": {
-    "Falso": 206,
-    "Enganoso ou fora de contexto": 48,
+    "Falso": 207,
+    "Enganoso ou fora de contexto": 49,
     "Verdadeiro": 1,
     "Outros ou sem rótulo": 3
    },
-   "citam_total": 258,
+   "citam_total": 260,
    "ditas_pelo_candidato": {
-    "Falso": 3,
-    "Enganoso ou fora de contexto": 0,
+    "Falso": 4,
+    "Enganoso ou fora de contexto": 1,
     "Verdadeiro": 0,
     "Outros ou sem rótulo": 0
    },
-   "ditas_total": 3
+   "ditas_total": 5
   }
  },
  "status": "ok",
  "nota": "Rótulos e textos são das agências de checagem; o Atlas não dá veredito. A API só traz checagens marcadas em ClaimReview.",
  "itens": [
+  {
+   "afirmacao": "A imagem é real. Milei ri e zomba de Lula, que estava ocupado vomitando e soltando suas fanfarronices durante a mais recente reunião dos líderes do MERCOSUL",
+   "quem_disse": "Utilizador de Facebook",
+   "data_afirmacao": "2026-12-06",
+   "agencia": "Observador",
+   "site": "observador.pt",
+   "titulo": "Fact Check. Fotografia mostra o Presidente argentino a rir-se de ...",
+   "url": "https://observador.pt/factchecks/fact-check-fotografia-mostra-o-presidente-argentino-a-rir-se-de-lula-da-silva-durante-encontro-do-mercosul/",
+   "data_checagem": "2026-12-26",
+   "rotulo": "Errado",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": true,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Lula sanciona lei que corta auxílio-reclusão e revolta eleitores",
+   "quem_disse": "Utilizador do Facebook",
+   "data_afirmacao": "2026-10-29",
+   "agencia": "Observador",
+   "site": "observador.pt",
+   "titulo": "Lula cortou subsídio a familiares de presos após eleição?",
+   "url": "https://observador.pt/factchecks/fact-check-lula-aprovou-lei-que-corta-no-subsidio-pago-a-familiares-de-reclusos-apos-ter-sido-reeleito/",
+   "data_checagem": "2026-12-26",
+   "rotulo": "Errado",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": true,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "\"Interpol identifica vestido usado por Flávio Bolsonaro na fuga para a Argentina\".",
+   "quem_disse": "Utilizador de Facebook",
+   "data_afirmacao": "2026-11-20",
+   "agencia": "Observador",
+   "site": "observador.pt",
+   "titulo": "Globo mostra imagens de Bolsonaro de vestido em fuga?",
+   "url": "https://observador.pt/factchecks/fact-check-jornal-globo-publicou-imagens-de-flavio-bolsonaro-a-fugir-do-brasil-vestido-de-mulher/",
+   "data_checagem": "2026-12-26",
+   "rotulo": "Errado",
+   "idioma": "pt",
+   "consulta": [
+    "Flávio Bolsonaro"
+   ],
+   "candidatos": [
+    "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": true,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
   {
    "afirmacao": "Lula diz que se pobre não tem onde dormir, que durma na rua!",
    "quem_disse": "desinformação",
@@ -290,27 +353,6 @@
    ],
    "desde_o_debate": true,
    "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Vídeo mostra manifestação contra Tarcísio e Nunes na Paulista",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-12-14",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Vídeo de manifestação pró-Lula na Paulista circula falsamente ...",
-   "url": "https://checamos.afp.com/doc.afp.com.E2U42CQ",
-   "data_checagem": "2026-12-17",
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": true,
-   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -482,13 +524,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula promete prisão para trabalhadores e proteção para bandidos",
+   "afirmacao": "Reportagem do Jornal Nacional sobre plano do governo Lula para a ingestão de insetos",
    "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-11-01",
+   "data_afirmacao": "2026-12-02",
    "agencia": "AFP Checamos",
    "site": "checamos.afp.com",
-   "titulo": "Lula não prometeu prisão para trabalhadores; vídeo foi editado",
-   "url": "https://checamos.afp.com/doc.afp.com.E26V9G3",
+   "titulo": "Jornal Nacional não noticiou plano de substituir carne por insetos; áudio foi adulterado",
+   "url": "https://checamos.afp.com/doc.afp.com.E24M7KE",
    "data_checagem": "2026-12-10",
    "rotulo": "Falso",
    "idioma": "pt",
@@ -503,13 +545,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Reportagem do Jornal Nacional sobre plano do governo Lula para a ingestão de insetos",
+   "afirmacao": "Lula promete prisão para trabalhadores e proteção para bandidos",
    "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-12-02",
+   "data_afirmacao": "2026-11-01",
    "agencia": "AFP Checamos",
    "site": "checamos.afp.com",
-   "titulo": "Jornal Nacional não noticiou plano de substituir carne por insetos; áudio foi adulterado",
-   "url": "https://checamos.afp.com/doc.afp.com.E24M7KE",
+   "titulo": "Lula não prometeu prisão para trabalhadores; vídeo foi editado",
+   "url": "https://checamos.afp.com/doc.afp.com.E26V9G3",
    "data_checagem": "2026-12-10",
    "rotulo": "Falso",
    "idioma": "pt",
@@ -545,27 +587,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Milei ri e zomba de Lula na reunião do Mercosul",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-12-06",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Imagem de Milei rindo do discurso de Lula na cúpula do Mercosul foi gerada por inteligência artificial",
-   "url": "https://checamos.afp.com/doc.afp.com.D9YF3NQ",
-   "data_checagem": "2026-12-09",
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": true,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Lula vai receber dinheiro do triplex que não era dele",
    "quem_disse": "Várias fontes",
    "data_afirmacao": "2026-12-04",
@@ -584,6 +605,27 @@
    ],
    "desde_o_debate": true,
    "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Milei ri e zomba de Lula na reunião do Mercosul",
+   "quem_disse": "Várias fontes",
+   "data_afirmacao": "2026-12-06",
+   "agencia": "AFP Checamos",
+   "site": "checamos.afp.com",
+   "titulo": "Imagem de Milei rindo do discurso de Lula na cúpula do Mercosul foi gerada por inteligência artificial",
+   "url": "https://checamos.afp.com/doc.afp.com.D9YF3NQ",
+   "data_checagem": "2026-12-09",
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": true,
+   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -669,13 +711,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula consegue na Justiça decisão para receber R$ 1,5 milhão da venda do tríplex do Guarujá, que dizia não ser dele",
-   "quem_disse": "desinformação",
+   "afirmacao": "Plano Clima 2024-2035 de Lula sugere insetos como alternativa à carne para brasileiros",
+   "quem_disse": "pessoa ou perfil (nome omitido pelo Atlas)",
    "data_afirmacao": "2026-12-03",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Lula acionou Justiça para receber dinheiro de outro apartamento, e não do tríplex da Lava Jato",
-   "url": "https://www.aosfatos.org/noticias/lula-acionou-justica-para-receber-dinheiro-de-outro-apartamento-e-nao-do-triplex-da-lava-jato/",
+   "titulo": "Plano do governo Lula não recomendou a substituição de carne vermelha por insetos",
+   "url": "https://www.aosfatos.org/noticias/plano-do-governo-lula-nao-recomendou-a-substituicao-de-carne-vermelha-por-insetos/",
    "data_checagem": "2026-12-03",
    "rotulo": "não_é_bem_assim",
    "idioma": "pt",
@@ -690,13 +732,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Plano Clima 2024-2035 de Lula sugere insetos como alternativa à carne para brasileiros",
-   "quem_disse": "pessoa ou perfil (nome omitido pelo Atlas)",
+   "afirmacao": "Lula consegue na Justiça decisão para receber R$ 1,5 milhão da venda do tríplex do Guarujá, que dizia não ser dele",
+   "quem_disse": "desinformação",
    "data_afirmacao": "2026-12-03",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Plano do governo Lula não recomendou a substituição de carne vermelha por insetos",
-   "url": "https://www.aosfatos.org/noticias/plano-do-governo-lula-nao-recomendou-a-substituicao-de-carne-vermelha-por-insetos/",
+   "titulo": "Lula acionou Justiça para receber dinheiro de outro apartamento, e não do tríplex da Lava Jato",
+   "url": "https://www.aosfatos.org/noticias/lula-acionou-justica-para-receber-dinheiro-de-outro-apartamento-e-nao-do-triplex-da-lava-jato/",
    "data_checagem": "2026-12-03",
    "rotulo": "não_é_bem_assim",
    "idioma": "pt",
@@ -753,13 +795,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Um comunicado oficial acaba de ser divulgado confirmando que Lula da Silva conspirou contra os EUA na reunião com o Irão.",
+   "afirmacao": "12 países que não reconheceram a 'vitória' de Lula",
    "quem_disse": "Utilizador de Facebook",
-   "data_afirmacao": "2026-11-13",
+   "data_afirmacao": "2026-11-04",
    "agencia": "Observador",
    "site": "observador.pt",
-   "titulo": "Fact Check. \"Comunicado oficial\" acusa Lula da Silva de ter conspirado com o Irão contra os EUA?",
-   "url": "https://observador.pt/factchecks/fact-check-comunicado-oficial-acusa-lula-da-silva-de-ter-conspirado-com-o-irao-contra-os-eua/",
+   "titulo": "Fact Check. Há 12 países que não reconhecem a vitória de Lula da Silva nas eleições do Brasil?",
+   "url": "https://observador.pt/factchecks/fact-check-ha-12-paises-que-nao-reconhecem-a-vitoria-de-lula-da-silva-nas-eleicoes-do-brasil/",
    "data_checagem": "2026-11-30",
    "rotulo": "Errado",
    "idioma": "pt",
@@ -774,13 +816,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "12 países que não reconheceram a 'vitória' de Lula",
+   "afirmacao": "Um comunicado oficial acaba de ser divulgado confirmando que Lula da Silva conspirou contra os EUA na reunião com o Irão.",
    "quem_disse": "Utilizador de Facebook",
-   "data_afirmacao": "2026-11-04",
+   "data_afirmacao": "2026-11-13",
    "agencia": "Observador",
    "site": "observador.pt",
-   "titulo": "Fact Check. Há 12 países que não reconhecem a vitória de Lula da Silva nas eleições do Brasil?",
-   "url": "https://observador.pt/factchecks/fact-check-ha-12-paises-que-nao-reconhecem-a-vitoria-de-lula-da-silva-nas-eleicoes-do-brasil/",
+   "titulo": "Fact Check. \"Comunicado oficial\" acusa Lula da Silva de ter conspirado com o Irão contra os EUA?",
+   "url": "https://observador.pt/factchecks/fact-check-comunicado-oficial-acusa-lula-da-silva-de-ter-conspirado-com-o-irao-contra-os-eua/",
    "data_checagem": "2026-11-30",
    "rotulo": "Errado",
    "idioma": "pt",
@@ -1003,13 +1045,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Às 17h Flávio já era presidente, diz relatório divulgado por comentarista americano. O comentarista político americano Joey Mannarino divulgou um \"relatório pericial independente\" sobre o 2.º turno das eleições presidenciais de 2026. Segundo o documento, Flávio Bolsonaro teria 52,39% dos votos.",
-   "quem_disse": "Utilizador do Facebook",
-   "data_afirmacao": "2026-10-30",
+   "afirmacao": "Presa e deportada após espalhar fake News contra Flávio Bolsonaro.",
+   "quem_disse": "Utilizador de Facebook",
+   "data_afirmacao": "2026-11-04",
    "agencia": "Observador",
    "site": "observador.pt",
-   "titulo": "Fact Check. Relatório mostra que, se urnas tivessem encerrado às 17 horas, Flávio Bolsonaro teria sido eleito Presidente do Brasil?",
-   "url": "https://observador.pt/factchecks/fact-check-relatorio-mostra-que-se-urnas-tivessem-encerrado-as-17-horas-flavio-bolsonaro-teria-sido-eleito-presidente-do-brasil/",
+   "titulo": "Fact Check. Mulher brasileira deportada depois de colocar cartazes contra Flávio Bolsonaro em Nova Iorque?",
+   "url": "https://observador.pt/factchecks/fact-check-mulher-brasileira-deportada-depois-de-colocar-cartazes-contra-flavio-bolsonaro-em-nova-iorque/",
    "data_checagem": "2026-11-24",
    "rotulo": "Errado",
    "idioma": "pt",
@@ -1024,13 +1066,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Presa e deportada após espalhar fake News contra Flávio Bolsonaro.",
-   "quem_disse": "Utilizador de Facebook",
-   "data_afirmacao": "2026-11-04",
+   "afirmacao": "Às 17h Flávio já era presidente, diz relatório divulgado por comentarista americano. O comentarista político americano Joey Mannarino divulgou um \"relatório pericial independente\" sobre o 2.º turno das eleições presidenciais de 2026. Segundo o documento, Flávio Bolsonaro teria 52,39% dos votos.",
+   "quem_disse": "Utilizador do Facebook",
+   "data_afirmacao": "2026-10-30",
    "agencia": "Observador",
    "site": "observador.pt",
-   "titulo": "Fact Check. Mulher brasileira deportada depois de colocar cartazes contra Flávio Bolsonaro em Nova Iorque?",
-   "url": "https://observador.pt/factchecks/fact-check-mulher-brasileira-deportada-depois-de-colocar-cartazes-contra-flavio-bolsonaro-em-nova-iorque/",
+   "titulo": "Fact Check. Relatório mostra que, se urnas tivessem encerrado às 17 horas, Flávio Bolsonaro teria sido eleito Presidente do Brasil?",
+   "url": "https://observador.pt/factchecks/fact-check-relatorio-mostra-que-se-urnas-tivessem-encerrado-as-17-horas-flavio-bolsonaro-teria-sido-eleito-presidente-do-brasil/",
    "data_checagem": "2026-11-24",
    "rotulo": "Errado",
    "idioma": "pt",
@@ -1056,7 +1098,8 @@
    "rotulo": "falso",
    "idioma": "pt",
    "consulta": [
-    "eleições 2026"
+    "eleições 2026",
+    "urna eletrônica"
    ],
    "candidatos": [],
    "desde_o_debate": true,
@@ -1338,13 +1381,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula começou a trabalhar pelo povo! Pente fino no INSS aposentado tem que devolver dinheiro das aposentadoria.",
+   "afirmacao": "Governo Lula confirma que PixMEI de R$ 5 mil deverá ser pago apenas em 2030 e não será para todos os MEIs",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-11-13",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Reportagem sobre pente-fino no INSS não é atual, mas de 2016",
-   "url": "https://www.aosfatos.org/noticias/reportagem-pente-fino-inss-2016/",
+   "titulo": "É falso que pagamento do Pix MEI só começa em 2030",
+   "url": "https://www.aosfatos.org/noticias/pagamento-pix-mei/",
    "data_checagem": "2026-11-13",
    "rotulo": "falso",
    "idioma": "pt",
@@ -1359,13 +1402,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Governo Lula confirma que PixMEI de R$ 5 mil deverá ser pago apenas em 2030 e não será para todos os MEIs",
+   "afirmacao": "Lula começou a trabalhar pelo povo! Pente fino no INSS aposentado tem que devolver dinheiro das aposentadoria.",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-11-13",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "É falso que pagamento do Pix MEI só começa em 2030",
-   "url": "https://www.aosfatos.org/noticias/pagamento-pix-mei/",
+   "titulo": "Reportagem sobre pente-fino no INSS não é atual, mas de 2016",
+   "url": "https://www.aosfatos.org/noticias/reportagem-pente-fino-inss-2016/",
    "data_checagem": "2026-11-13",
    "rotulo": "falso",
    "idioma": "pt",
@@ -1464,13 +1507,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "O presidente Donald Trump, afirma em rede sociais que Lula não assumirá a presidência do Brasil! E que o Flávio assumirá a presidência do nosso Brasil",
+   "afirmacao": "Trump ligou para Lula e disse que quer mandar Flávio Bolsonaro de volta ao Brasil",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-11-10",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Trump não disse que Flávio vai assumir Presidência no lugar de Lula",
-   "url": "https://www.aosfatos.org/noticias/trump-flavio-assumir-presidencia-lula/",
+   "titulo": "É falso que Trump ligou para Lula para dizer que pretende extraditar Flávio",
+   "url": "https://www.aosfatos.org/noticias/trump-lula-extraditar-flavio/",
    "data_checagem": "2026-11-10",
    "rotulo": "falso",
    "idioma": "pt",
@@ -1487,13 +1530,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Trump ligou para Lula e disse que quer mandar Flávio Bolsonaro de volta ao Brasil",
+   "afirmacao": "O presidente Donald Trump, afirma em rede sociais que Lula não assumirá a presidência do Brasil! E que o Flávio assumirá a presidência do nosso Brasil",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-11-10",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "É falso que Trump ligou para Lula para dizer que pretende extraditar Flávio",
-   "url": "https://www.aosfatos.org/noticias/trump-lula-extraditar-flavio/",
+   "titulo": "Trump não disse que Flávio vai assumir Presidência no lugar de Lula",
+   "url": "https://www.aosfatos.org/noticias/trump-flavio-assumir-presidencia-lula/",
    "data_checagem": "2026-11-10",
    "rotulo": "falso",
    "idioma": "pt",
@@ -1615,15 +1658,15 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "PEC da Segurança Pública dá o controle total das polícias para Lula",
+   "afirmacao": "Vídeo mostra servidores do INSS criticando Lula após eleições",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-11-06",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "PEC da Segurança Pública não transfere controle das forças policiais a Lula",
-   "url": "https://www.aosfatos.org/noticias/pec-da-seguranca-publica-nao-transfere-controle-das-forcas-policiais-a-lula/",
+   "titulo": "Vídeo de servidores do INSS criticando Lula é de 2024, não de 2026",
+   "url": "https://www.aosfatos.org/noticias/servidores-inss-criticando-lula/",
    "data_checagem": "2026-11-06",
-   "rotulo": "falso",
+   "rotulo": "não_é_bem_assim",
    "idioma": "pt",
    "consulta": [
     "Lula"
@@ -1632,7 +1675,7 @@
     "Lula"
    ],
    "desde_o_debate": true,
-   "grupo_rotulo": "Falso",
+   "grupo_rotulo": "Enganoso ou fora de contexto",
    "dito_pelo_candidato": null
   },
   {
@@ -1806,6 +1849,27 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Lula teve votos acima do número de habitantes em centenas de cidades",
+   "quem_disse": "Várias fontes",
+   "data_afirmacao": "2026-11-02",
+   "agencia": "AFP Checamos",
+   "site": "checamos.afp.com",
+   "titulo": "Lista de cidades com “mais votos em Lula que habitantes” é falsa e circula desde 2022",
+   "url": "https://checamos.afp.com/doc.afp.com.D6EQ9WF",
+   "data_checagem": "2026-11-04",
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": true,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Professores fazem greve três dias após as eleições contra Lula",
    "quem_disse": "Várias fontes",
    "data_afirmacao": "2026-10-28",
@@ -1845,27 +1909,6 @@
    ],
    "desde_o_debate": true,
    "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Lula teve votos acima do número de habitantes em centenas de cidades",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-11-02",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Lista de cidades com “mais votos em Lula que habitantes” é falsa e circula desde 2022",
-   "url": "https://checamos.afp.com/doc.afp.com.D6EQ9WF",
-   "data_checagem": "2026-11-04",
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": true,
-   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -2014,6 +2057,27 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Governo Lula bloqueia auxílio gás até dezembro após as eleições",
+   "quem_disse": "Várias fontes",
+   "data_afirmacao": "2026-10-29",
+   "agencia": "AFP Checamos",
+   "site": "checamos.afp.com",
+   "titulo": "Reportagens antigas são usadas para alegar falsamente que benefício de gás será bloqueado até dezembro",
+   "url": "https://checamos.afp.com/doc.afp.com.D4Y93G3",
+   "data_checagem": "2026-10-30",
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": true,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Cancelamento do Bolsa Família já começou após vitória do Lula",
    "quem_disse": "Várias fontes",
    "data_afirmacao": "2026-10-27",
@@ -2027,27 +2091,6 @@
    "consulta": [
     "Lula",
     "eleições 2026"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": true,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Governo Lula bloqueia auxílio gás até dezembro após as eleições",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-10-29",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Reportagens antigas são usadas para alegar falsamente que benefício de gás será bloqueado até dezembro",
-   "url": "https://checamos.afp.com/doc.afp.com.D4Y93G3",
-   "data_checagem": "2026-10-30",
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
    ],
    "candidatos": [
     "Lula"
@@ -2345,13 +2388,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Quem achava que ia receber 5.000 reais pode começar a ficar preocupado. Porque ou Lula vai pagar menos a todos os MEIs ou ele So vai pagar a alguns. Tambem existe a possibilidade dele não pagar a ninguem. Esta seria mais a cara dele.",
+   "afirmacao": "Governo Lula bloqueou recursos que seriam destinados ao Auxílio-gás de dezembro",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-10-28",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "É falso que governo prometeu R$ 5.000, mas só vai pagar R$ 363 no Pix MEI",
-   "url": "https://www.aosfatos.org/noticias/governo-5000-mas-so-vai-pagar-363-pix-mei/",
+   "titulo": "Governo Lula não suspendeu pagamento de dezembro do Gás do Povo",
+   "url": "https://www.aosfatos.org/noticias/governo-lula-pagamento-dezembro-gas-do-povo/",
    "data_checagem": "2026-10-28",
    "rotulo": "falso",
    "idioma": "pt",
@@ -2366,13 +2409,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Governo Lula bloqueou recursos que seriam destinados ao Auxílio-gás de dezembro",
+   "afirmacao": "Quem achava que ia receber 5.000 reais pode começar a ficar preocupado. Porque ou Lula vai pagar menos a todos os MEIs ou ele So vai pagar a alguns. Tambem existe a possibilidade dele não pagar a ninguem. Esta seria mais a cara dele.",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-10-28",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Governo Lula não suspendeu pagamento de dezembro do Gás do Povo",
-   "url": "https://www.aosfatos.org/noticias/governo-lula-pagamento-dezembro-gas-do-povo/",
+   "titulo": "É falso que governo prometeu R$ 5.000, mas só vai pagar R$ 363 no Pix MEI",
+   "url": "https://www.aosfatos.org/noticias/governo-5000-mas-so-vai-pagar-363-pix-mei/",
    "data_checagem": "2026-10-28",
    "rotulo": "falso",
    "idioma": "pt",
@@ -2398,8 +2441,7 @@
    "rotulo": "Falso",
    "idioma": "pt",
    "consulta": [
-    "Lula",
-    "eleições 2026"
+    "Lula"
    ],
    "candidatos": [
     "Lula"
@@ -2470,27 +2512,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula acaba de cortar quase R$ 6 Bilhões da Saúde e Educação",
-   "quem_disse": "desinformação",
-   "data_afirmacao": "2026-10-27",
-   "agencia": "Aos Fatos",
-   "site": "aosfatos.org",
-   "titulo": "Notícia sobre bloqueio de R$ 6 bilhões na Saúde e Educação é de julho de 2024",
-   "url": "https://www.aosfatos.org/noticias/noticia-sobre-bloqueio-de-r-6-bilhoes-na-saude-e-educacao-e-de-julho-de-2024/",
-   "data_checagem": "2026-10-27",
-   "rotulo": "falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": true,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Passada a eleição, governo Lula recua e vai manter escala 6x1 para vários setores",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-10-27",
@@ -2533,14 +2554,14 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Vídeo mostra presos comemorando reeleição de Lula neste domingo",
+   "afirmacao": "Lula acaba de cortar quase R$ 6 Bilhões da Saúde e Educação",
    "quem_disse": "desinformação",
-   "data_afirmacao": "2026-10-26",
+   "data_afirmacao": "2026-10-27",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Vídeo mostra presos comemorando gol do Santa Cruz, não reeleição de Lula",
-   "url": "https://www.aosfatos.org/noticias/presos-comemorando-gol-santa-cruz-lula/",
-   "data_checagem": "2026-10-26",
+   "titulo": "Notícia sobre bloqueio de R$ 6 bilhões na Saúde e Educação é de julho de 2024",
+   "url": "https://www.aosfatos.org/noticias/noticia-sobre-bloqueio-de-r-6-bilhoes-na-saude-e-educacao-e-de-julho-de-2024/",
+   "data_checagem": "2026-10-27",
    "rotulo": "falso",
    "idioma": "pt",
    "consulta": [
@@ -2575,6 +2596,27 @@
    "desde_o_debate": true,
    "grupo_rotulo": "Falso",
    "dito_pelo_candidato": "Flávio Bolsonaro"
+  },
+  {
+   "afirmacao": "Vídeo mostra presos comemorando reeleição de Lula neste domingo",
+   "quem_disse": "desinformação",
+   "data_afirmacao": "2026-10-26",
+   "agencia": "Aos Fatos",
+   "site": "aosfatos.org",
+   "titulo": "Vídeo mostra presos comemorando gol do Santa Cruz, não reeleição de Lula",
+   "url": "https://www.aosfatos.org/noticias/presos-comemorando-gol-santa-cruz-lula/",
+   "data_checagem": "2026-10-26",
+   "rotulo": "falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": true,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
   },
   {
    "afirmacao": "FLÁVIO BOLSONARO CHORA IGUAL CRIANÇA APÓS DERROTA PARA LULA, QUE CONQUISTA SEU QUARTO MANDATO PRESIDENCIAL",
@@ -2642,25 +2684,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Prorrogação da votação alterou resultado do segundo turno das eleições de 2026",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-10-25",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Prorrogação do segundo turno teve pouco mais de 34 mil votos e ...",
-   "url": "https://checamos.afp.com/doc.afp.com.D4HN663",
-   "data_checagem": "2026-10-26",
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "eleições 2026"
-   ],
-   "candidatos": [],
-   "desde_o_debate": true,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Apoiadores de Flávio Bolsonaro mataram a vereadora de Montes Claros Iara Pimentel jogando pedras e tijolos na cabeça dela em um ato de campanha",
    "quem_disse": "redes sociais",
    "data_afirmacao": "2026-10-25",
@@ -2676,27 +2699,6 @@
    ],
    "candidatos": [
     "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": true,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Lula xinga Roberta Luchsinger em áudio",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-10-21",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "É falso áudio em que Lula xinga Roberta Luchsinger; conteúdo foi criado com IA",
-   "url": "https://checamos.afp.com/doc.afp.com.D4C32NQ",
-   "data_checagem": "2026-10-25",
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
    ],
    "desde_o_debate": true,
    "grupo_rotulo": "Falso",
@@ -2720,6 +2722,27 @@
    "candidatos": [
     "Lula",
     "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": true,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Lula xinga Roberta Luchsinger em áudio",
+   "quem_disse": "Várias fontes",
+   "data_afirmacao": "2026-10-21",
+   "agencia": "AFP Checamos",
+   "site": "checamos.afp.com",
+   "titulo": "É falso áudio em que Lula xinga Roberta Luchsinger; conteúdo foi criado com IA",
+   "url": "https://checamos.afp.com/doc.afp.com.D4C32NQ",
+   "data_checagem": "2026-10-25",
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
    ],
    "desde_o_debate": true,
    "grupo_rotulo": "Falso",
@@ -2833,30 +2856,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Alegações do último debate presidencial entre Lula e Flávio Bolsonaro",
-   "quem_disse": "pessoa ou perfil (nome omitido pelo Atlas)",
-   "data_afirmacao": "2026-10-23",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Checamos Lula e Flávio Bolsonaro no último debate antes do 2° turno",
-   "url": "https://checamos.afp.com/doc.afp.com.D4C2963",
-   "data_checagem": "2026-10-24",
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Flávio Bolsonaro",
-    "Lula",
-    "debate presidencial"
-   ],
-   "candidatos": [
-    "Lula",
-    "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": true,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Prefeito de Tucurí ameaça indígenas se não votarem no Lula",
    "quem_disse": "Várias fontes",
    "data_afirmacao": "2026-10-22",
@@ -2878,20 +2877,23 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Um áudio atribuído a um apoiador e coordenador da campanha de Flávio Bolsonaro levanta suspeitas sobre possíveis intenções golpistas.",
-   "quem_disse": "redes sociais",
-   "data_afirmacao": "2026-10-19",
-   "agencia": "Projeto Comprova",
-   "site": "projetocomprova.com.br",
-   "titulo": "É falso áudio de suposto membro da equipe de Flávio Bolsonaro sobre corte do Bolsa Família e de aposentadorias",
-   "url": "https://projetocomprova.com.br/publica%C3%A7%C3%B5es/e-falso-audio-de-suposto-membro-da-equipe-de-flavio-bolsonaro-sobre-corte-do-bolsa-familia-e-de-aposentadorias/",
-   "data_checagem": "2026-10-23",
+   "afirmacao": "Alegações do último debate presidencial entre Lula e Flávio Bolsonaro",
+   "quem_disse": "pessoa ou perfil (nome omitido pelo Atlas)",
+   "data_afirmacao": "2026-10-23",
+   "agencia": "AFP Checamos",
+   "site": "checamos.afp.com",
+   "titulo": "Checamos Lula e Flávio Bolsonaro no último debate antes do 2° turno",
+   "url": "https://checamos.afp.com/doc.afp.com.D4C2963",
+   "data_checagem": "2026-10-24",
    "rotulo": "Falso",
    "idioma": "pt",
    "consulta": [
-    "Flávio Bolsonaro"
+    "Flávio Bolsonaro",
+    "Lula",
+    "debate presidencial"
    ],
    "candidatos": [
+    "Lula",
     "Flávio Bolsonaro"
    ],
    "desde_o_debate": true,
@@ -2920,6 +2922,27 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Um áudio atribuído a um apoiador e coordenador da campanha de Flávio Bolsonaro levanta suspeitas sobre possíveis intenções golpistas.",
+   "quem_disse": "redes sociais",
+   "data_afirmacao": "2026-10-19",
+   "agencia": "Projeto Comprova",
+   "site": "projetocomprova.com.br",
+   "titulo": "É falso áudio de suposto membro da equipe de Flávio Bolsonaro sobre corte do Bolsa Família e de aposentadorias",
+   "url": "https://projetocomprova.com.br/publica%C3%A7%C3%B5es/e-falso-audio-de-suposto-membro-da-equipe-de-flavio-bolsonaro-sobre-corte-do-bolsa-familia-e-de-aposentadorias/",
+   "data_checagem": "2026-10-23",
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Flávio Bolsonaro"
+   ],
+   "candidatos": [
+    "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": true,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Lula passou mal e não irá ao debate da Globo no dia 23 de outubro de 2026",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-10-23",
@@ -2941,13 +2964,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Folha publica extrato bancário de Lula com R$ 300 bilhões em propina",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-10-21",
+   "afirmacao": "Médicos de Lula se assustaram com o resultado dos seus exames em outubro de 2026",
+   "quem_disse": "pessoa ou perfil (nome omitido pelo Atlas)",
+   "data_afirmacao": "2026-10-16",
    "agencia": "AFP Checamos",
    "site": "checamos.afp.com",
-   "titulo": "Folha não publicou capa sobre suposto extrato bancário de Lula",
-   "url": "https://checamos.afp.com/doc.afp.com.D49Z3ZQ",
+   "titulo": "Vídeo de 2024 sobre boletim médico de Lula circula fora de contexto às vésperas do segundo turno",
+   "url": "https://checamos.afp.com/doc.afp.com.D4A47CQ",
    "data_checagem": "2026-10-23",
    "rotulo": "Falso",
    "idioma": "pt",
@@ -2962,13 +2985,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Médicos de Lula se assustaram com o resultado dos seus exames em outubro de 2026",
-   "quem_disse": "pessoa ou perfil (nome omitido pelo Atlas)",
-   "data_afirmacao": "2026-10-16",
+   "afirmacao": "Folha publica extrato bancário de Lula com R$ 300 bilhões em propina",
+   "quem_disse": "Várias fontes",
+   "data_afirmacao": "2026-10-21",
    "agencia": "AFP Checamos",
    "site": "checamos.afp.com",
-   "titulo": "Vídeo de 2024 sobre boletim médico de Lula circula fora de contexto às vésperas do segundo turno",
-   "url": "https://checamos.afp.com/doc.afp.com.D4A47CQ",
+   "titulo": "Folha não publicou capa sobre suposto extrato bancário de Lula",
+   "url": "https://checamos.afp.com/doc.afp.com.D49Z3ZQ",
    "data_checagem": "2026-10-23",
    "rotulo": "Falso",
    "idioma": "pt",
@@ -3426,6 +3449,27 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Fotografia de uma mulher limpando pichações na estação Trianon-Masp após a manifestação em apoio a Lula.",
+   "quem_disse": "desinformação",
+   "data_afirmacao": "2026-10-12",
+   "agencia": "Aos Fatos",
+   "site": "aosfatos.org",
+   "titulo": "Imagem de trabalhadora limpando metrô na Paulista foi alterada por IA",
+   "url": "https://www.aosfatos.org/noticias/imagem-de-trabalhadora-limpando-metro-na-paulista-foi-alterada-por-ia/",
+   "data_checagem": "2026-10-12",
+   "rotulo": "falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Manifestante do PT usa droga em ato pró-Lula na avenida Paulista.",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-10-12",
@@ -3447,24 +3491,22 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Fotografia de uma mulher limpando pichações na estação Trianon-Masp após a manifestação em apoio a Lula.",
-   "quem_disse": "desinformação",
-   "data_afirmacao": "2026-10-12",
-   "agencia": "Aos Fatos",
-   "site": "aosfatos.org",
-   "titulo": "Imagem de trabalhadora limpando metrô na Paulista foi alterada por IA",
-   "url": "https://www.aosfatos.org/noticias/imagem-de-trabalhadora-limpando-metro-na-paulista-foi-alterada-por-ia/",
-   "data_checagem": "2026-10-12",
-   "rotulo": "falso",
+   "afirmacao": "Crime: o local que sobem os votos é uma sala aberta e cheia de gente",
+   "quem_disse": "redes sociais",
+   "data_afirmacao": "2026-10-05",
+   "agencia": "Projeto Comprova",
+   "site": "projetocomprova.com.br",
+   "titulo": "Entrega de mídias de urnas em sala aberta segue protocolo e ...",
+   "url": "https://projetocomprova.com.br/publica%C3%A7%C3%B5es/entrega-de-midias-de-urnas-em-sala-aberta-segue-protocolo-e-regras-da-justica-eleitoral/",
+   "data_checagem": "2026-10-09",
+   "rotulo": "Enganoso",
    "idioma": "pt",
    "consulta": [
-    "Lula"
+    "urna eletrônica"
    ],
-   "candidatos": [
-    "Lula"
-   ],
+   "candidatos": [],
    "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
+   "grupo_rotulo": "Enganoso ou fora de contexto",
    "dito_pelo_candidato": null
   },
   {
@@ -3595,27 +3637,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "g1 noticiou declaração de teor pedófilo atribuída a Lula",
-   "quem_disse": "desinformação",
-   "data_afirmacao": "2026-10-08",
-   "agencia": "Aos Fatos",
-   "site": "aosfatos.org",
-   "titulo": "Montagem simula ‘g1’ para difundir declaração falsa que associa Lula à pedofilia",
-   "url": "https://www.aosfatos.org/noticias/montagem-g1-declaracao-falsa-lula-pedofilia/",
-   "data_checagem": "2026-10-08",
-   "rotulo": "falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Vídeo mostra urna sendo substituída por outra já com votos em Lula",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-10-08",
@@ -3637,13 +3658,34 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "URGENTE: FLÁVIO BOLSONARO ANUNCIA FIM DA FARMÁCIA POPULAR \"Se eleito, nós vamos acabar com a Farmácia Popular e mudar completamente a política de saúde do país. Não existe remédio gratuito. Todo mundo precisa pagar.\", teria declarado em uma entrevista.",
+   "afirmacao": "g1 noticiou declaração de teor pedófilo atribuída a Lula",
    "quem_disse": "desinformação",
-   "data_afirmacao": "2026-10-07",
+   "data_afirmacao": "2026-10-08",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Flávio Bolsonaro não anunciou que vai acabar com o Farmácia Popular",
-   "url": "https://www.aosfatos.org/noticias/flavio-bolsonaro-farmacia-popular/",
+   "titulo": "Montagem simula ‘g1’ para difundir declaração falsa que associa Lula à pedofilia",
+   "url": "https://www.aosfatos.org/noticias/montagem-g1-declaracao-falsa-lula-pedofilia/",
+   "data_checagem": "2026-10-08",
+   "rotulo": "falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Após primeiro turno, Flávio anunciou cortes em pensões, 13º e Pé-de-Meia é ‘deepfake’",
+   "quem_disse": "desinformação",
+   "data_afirmacao": "2026-10-08",
+   "agencia": "Aos Fatos",
+   "site": "aosfatos.org",
+   "titulo": "Vídeo em que Flávio anuncia cortes em pensões, 13º e Pé-de-Meia é ‘deepfake’",
+   "url": "https://www.aosfatos.org/noticias/flavio-cortes-pensoes-deepfake/",
    "data_checagem": "2026-10-08",
    "rotulo": "falso",
    "idioma": "pt",
@@ -3658,13 +3700,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Após primeiro turno, Flávio anunciou cortes em pensões, 13º e Pé-de-Meia é ‘deepfake’",
+   "afirmacao": "URGENTE: FLÁVIO BOLSONARO ANUNCIA FIM DA FARMÁCIA POPULAR \"Se eleito, nós vamos acabar com a Farmácia Popular e mudar completamente a política de saúde do país. Não existe remédio gratuito. Todo mundo precisa pagar.\", teria declarado em uma entrevista.",
    "quem_disse": "desinformação",
-   "data_afirmacao": "2026-10-08",
+   "data_afirmacao": "2026-10-07",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Vídeo em que Flávio anuncia cortes em pensões, 13º e Pé-de-Meia é ‘deepfake’",
-   "url": "https://www.aosfatos.org/noticias/flavio-cortes-pensoes-deepfake/",
+   "titulo": "Flávio Bolsonaro não anunciou que vai acabar com o Farmácia Popular",
+   "url": "https://www.aosfatos.org/noticias/flavio-bolsonaro-farmacia-popular/",
    "data_checagem": "2026-10-08",
    "rotulo": "falso",
    "idioma": "pt",
@@ -3721,7 +3763,7 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula disse que: “com 10 reais eu compro um baiano” e que “basta colocar um grão de arroz na mesa do nordestino, ele vota em você”.",
+   "afirmacao": "Lula disse que: “basta colocar um grão de arroz na mesa do nordestino, ele vota em você”.",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-10-07",
    "agencia": "Aos Fatos",
@@ -4076,50 +4118,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Durante comício no Piauí, Janja disse: \"Nem Deus tira essa eleição de Lula\".",
-   "quem_disse": "desinformação",
-   "data_afirmacao": "2026-10-02",
-   "agencia": "Aos Fatos",
-   "site": "aosfatos.org",
-   "titulo": "Janja não disse que ‘nem Deus tira essa eleição de Lula’",
-   "url": "https://www.aosfatos.org/noticias/janja-deus-eleicao-lula/",
-   "data_checagem": "2026-10-02",
-   "rotulo": "falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Você [Lula] que é o pai do tigrinho",
-   "quem_disse": "Flávio Bolsonaro",
-   "data_afirmacao": "2026-10-02",
-   "agencia": "Aos Fatos",
-   "site": "aosfatos.org",
-   "titulo": "Checamos a live de Flávio Bolsonaro",
-   "url": "https://www.aosfatos.org/noticias/checamos-live-flavio-bolsonaro/",
-   "data_checagem": "2026-10-02",
-   "rotulo": "falso",
-   "idioma": "pt",
-   "consulta": [
-    "Flávio Bolsonaro",
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula",
-    "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": "Flávio Bolsonaro"
-  },
-  {
    "afirmacao": "Ministra do TSE proibiu candidatos de mencionar Lula em debate da Globo",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-10-02",
@@ -4162,6 +4160,50 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Você [Lula] que deixou o povo brasileiro endividado",
+   "quem_disse": "Flávio Bolsonaro",
+   "data_afirmacao": "2026-10-02",
+   "agencia": "Aos Fatos",
+   "site": "aosfatos.org",
+   "titulo": "Checamos a live de Flávio Bolsonaro",
+   "url": "https://www.aosfatos.org/noticias/checamos-live-flavio-bolsonaro/",
+   "data_checagem": "2026-10-02",
+   "rotulo": "não_é_bem_assim",
+   "idioma": "pt",
+   "consulta": [
+    "Flávio Bolsonaro",
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula",
+    "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": "Flávio Bolsonaro"
+  },
+  {
+   "afirmacao": "Durante comício no Piauí, Janja disse: \"Nem Deus tira essa eleição de Lula\".",
+   "quem_disse": "desinformação",
+   "data_afirmacao": "2026-10-02",
+   "agencia": "Aos Fatos",
+   "site": "aosfatos.org",
+   "titulo": "Janja não disse que ‘nem Deus tira essa eleição de Lula’",
+   "url": "https://www.aosfatos.org/noticias/janja-deus-eleicao-lula/",
+   "data_checagem": "2026-10-02",
+   "rotulo": "falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Papa manda recado a Flávio Bolsonaro: a igreja está unida com você, Deus esteja com você",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-10-02",
@@ -4183,27 +4225,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Xuxa se revolta contra Lula e pede para brasileiros não votarem nele",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-09-30",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Vídeo mostra Xuxa criticando Bolsonaro em 2022, não Lula após fala sobre toque",
-   "url": "https://checamos.afp.com/doc.afp.com.D24D39E",
-   "data_checagem": "2026-10-02",
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "URGENTE: Simonte Tebet se revolta com Lula após ele fazer piadas e relativizar pedofilia.",
    "quem_disse": "Várias fontes",
    "data_afirmacao": "2026-09-29",
@@ -4211,27 +4232,6 @@
    "site": "checamos.afp.com",
    "titulo": "Fala de Lula sobre exame de próstata é explorada por campanhas e para associar falsamente presidente a abuso infantil",
    "url": "https://checamos.afp.com/doc.afp.com.D24F2CQ",
-   "data_checagem": "2026-10-02",
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Janja disse que ‘nem Deus tira essa eleição de Lula’ em comício no Piauí",
-   "quem_disse": "Vária fontes",
-   "data_afirmacao": "2026-09-24",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "É falsa a notícia de que Janja disse “nem Deus tira de Lula essa eleição”",
-   "url": "https://checamos.afp.com/doc.afp.com.D2379ZQ",
    "data_checagem": "2026-10-02",
    "rotulo": "Falso",
    "idioma": "pt",
@@ -4264,6 +4264,48 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Xuxa se revolta contra Lula e pede para brasileiros não votarem nele",
+   "quem_disse": "Várias fontes",
+   "data_afirmacao": "2026-09-30",
+   "agencia": "AFP Checamos",
+   "site": "checamos.afp.com",
+   "titulo": "Vídeo mostra Xuxa criticando Bolsonaro em 2022, não Lula após fala sobre toque",
+   "url": "https://checamos.afp.com/doc.afp.com.D24D39E",
+   "data_checagem": "2026-10-02",
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Janja disse que ‘nem Deus tira essa eleição de Lula’ em comício no Piauí",
+   "quem_disse": "Vária fontes",
+   "data_afirmacao": "2026-09-24",
+   "agencia": "AFP Checamos",
+   "site": "checamos.afp.com",
+   "titulo": "É falsa a notícia de que Janja disse “nem Deus tira de Lula essa eleição”",
+   "url": "https://checamos.afp.com/doc.afp.com.D2379ZQ",
+   "data_checagem": "2026-10-02",
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -4477,13 +4519,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Flamenguistas protestam contra Lula e sua decisão de banir as bets",
+   "afirmacao": "Lula defendeu pedofilia ao dizer que mulheres “aprendem a tomar toque” desde crianças",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-09-29",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Posts não mostram protesto da torcida do Flamengo contra fim das bets",
-   "url": "https://www.aosfatos.org/noticias/posts-nao-mostram-protesto-da-torcida-do-flamengo-contra-fim-das-bets/",
+   "titulo": "Lula discursa sobre câncer de próstata, e não em defesa da pedofilia",
+   "url": "https://www.aosfatos.org/noticias/lula-discursa-cancer-de-prostata-nao-sobre-defesa-pedofilia/",
    "data_checagem": "2026-09-29",
    "rotulo": "falso",
    "idioma": "pt",
@@ -4498,13 +4540,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula defendeu pedofilia ao dizer que mulheres “aprendem a tomar toque” desde crianças",
+   "afirmacao": "Flamenguistas protestam contra Lula e sua decisão de banir as bets",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-09-29",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Lula discursa sobre câncer de próstata, e não em defesa da pedofilia",
-   "url": "https://www.aosfatos.org/noticias/lula-discursa-cancer-de-prostata-nao-sobre-defesa-pedofilia/",
+   "titulo": "Posts não mostram protesto da torcida do Flamengo contra fim das bets",
+   "url": "https://www.aosfatos.org/noticias/posts-nao-mostram-protesto-da-torcida-do-flamengo-contra-fim-das-bets/",
    "data_checagem": "2026-09-29",
    "rotulo": "falso",
    "idioma": "pt",
@@ -4689,27 +4731,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Presidente do Paraguai agradece Lula pela migração de empresas brasileiras",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-09-23",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "É falso que presidente do Paraguai agradeceu a Lula na ONU por ida de empresas brasileiras ao país vizinho",
-   "url": "https://checamos.afp.com/doc.afp.com.C9DR7ZQ",
-   "data_checagem": "2026-09-25",
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Netanyahu grava vídeo para Flávio Bolsonaro após Lula citar o nome dele na ONU",
    "quem_disse": "Várias fontes",
    "data_afirmacao": "2026-09-24",
@@ -4730,6 +4751,27 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Presidente do Paraguai agradece Lula pela migração de empresas brasileiras",
+   "quem_disse": "Várias fontes",
+   "data_afirmacao": "2026-09-23",
+   "agencia": "AFP Checamos",
+   "site": "checamos.afp.com",
+   "titulo": "É falso que presidente do Paraguai agradeceu a Lula na ONU por ida de empresas brasileiras ao país vizinho",
+   "url": "https://checamos.afp.com/doc.afp.com.C9DR7ZQ",
+   "data_checagem": "2026-09-25",
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -4872,6 +4914,27 @@
    ],
    "candidatos": [
     "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Jornalista da Record riu quando Lula afirmou que não impede investigações",
+   "quem_disse": "Várias fontes",
+   "data_afirmacao": "2026-09-01",
+   "agencia": "AFP Checamos",
+   "site": "checamos.afp.com",
+   "titulo": "É falso que jornalista da Record riu quando Lula afirmou que não tenta impedir investigações",
+   "url": "https://checamos.afp.com/doc.afp.com.C97K8WH",
+   "data_checagem": "2026-09-23",
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
@@ -5025,13 +5088,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Foto mostra Flávio ao lado de elefante morto em safári",
+   "afirmacao": "Flávio Bolsonaro protocola impeachment de Flávio Dino, pede sanção de Trump, publica vídeo detonando as arbitrariedades do STF e bate 6 milhões de visualizações em 1 hora",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-09-21",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Foto de Flávio Bolsonaro com elefante morto em safári foi gerada por IA",
-   "url": "https://www.aosfatos.org/noticias/flavio-bolsonaro-elefante-morto-safari-ia/",
+   "titulo": "Flávio Bolsonaro não protocolou pedido de impeachment contra Dino",
+   "url": "https://www.aosfatos.org/noticias/flavio-bolsonaro-impeachment-dino/",
    "data_checagem": "2026-09-21",
    "rotulo": "falso",
    "idioma": "pt",
@@ -5046,13 +5109,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Flávio Bolsonaro protocola impeachment de Flávio Dino, pede sanção de Trump, publica vídeo detonando as arbitrariedades do STF e bate 6 milhões de visualizações em 1 hora",
+   "afirmacao": "Foto mostra Flávio ao lado de elefante morto em safári",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-09-21",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Flávio Bolsonaro não protocolou pedido de impeachment contra Dino",
-   "url": "https://www.aosfatos.org/noticias/flavio-bolsonaro-impeachment-dino/",
+   "titulo": "Foto de Flávio Bolsonaro com elefante morto em safári foi gerada por IA",
+   "url": "https://www.aosfatos.org/noticias/flavio-bolsonaro-elefante-morto-safari-ia/",
    "data_checagem": "2026-09-21",
    "rotulo": "falso",
    "idioma": "pt",
@@ -5088,27 +5151,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Flávio Bolsonaro viajou para os EUA em setembro de 2026",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-09-13",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Flávio Bolsonaro não viajou aos EUA em setembro; reportagem é de maio de 2026",
-   "url": "https://checamos.afp.com/doc.afp.com.C8WJ29E",
-   "data_checagem": "2026-09-21",
-   "rotulo": "Enganoso",
-   "idioma": "pt",
-   "consulta": [
-    "Flávio Bolsonaro"
-   ],
-   "candidatos": [
-    "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Pesquisa Veritá mostra Flávio ganhando no primeiro turno com 64%",
    "quem_disse": "Várias fontes",
    "data_afirmacao": "2026-09-03",
@@ -5130,6 +5172,27 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Flávio Bolsonaro viajou para os EUA em setembro de 2026",
+   "quem_disse": "Várias fontes",
+   "data_afirmacao": "2026-09-13",
+   "agencia": "AFP Checamos",
+   "site": "checamos.afp.com",
+   "titulo": "Flávio Bolsonaro não viajou aos EUA em setembro; reportagem é de maio de 2026",
+   "url": "https://checamos.afp.com/doc.afp.com.C8WJ29E",
+   "data_checagem": "2026-09-21",
+   "rotulo": "Enganoso",
+   "idioma": "pt",
+   "consulta": [
+    "Flávio Bolsonaro"
+   ],
+   "candidatos": [
+    "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Se eleito, Lula irá aumentar o salário mínimo para acima de R$ 3.000",
    "quem_disse": "redes sociais",
    "data_afirmacao": null,
@@ -5139,6 +5202,27 @@
    "url": "https://projetocomprova.com.br/publica%C3%A7%C3%B5es/nao-e-verdade-que-lula-tenha-proposta-para-aumentar-salario-minimo-para-r-3-mil-videos-sao-feitos-com-ia/",
    "data_checagem": "2026-09-18",
    "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Vídeo mostra reunião de Lula com ministros do STF durante crise do banco Master. Depois desse vídeo, Fachin tirou Mendonça da relatoria.",
+   "quem_disse": "desinformação",
+   "data_afirmacao": "2026-09-18",
+   "agencia": "Aos Fatos",
+   "site": "aosfatos.org",
+   "titulo": "Vídeo de Lula com ministros do STF é de fevereiro, não atual",
+   "url": "https://www.aosfatos.org/noticias/video-lula-ministros-stf-fevereiro-nao-atual/",
+   "data_checagem": "2026-09-18",
+   "rotulo": "falso",
    "idioma": "pt",
    "consulta": [
     "Lula"
@@ -5193,27 +5277,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Vídeo mostra reunião de Lula com ministros do STF durante crise do banco Master. Depois desse vídeo, Fachin tirou Mendonça da relatoria.",
-   "quem_disse": "desinformação",
-   "data_afirmacao": "2026-09-18",
-   "agencia": "Aos Fatos",
-   "site": "aosfatos.org",
-   "titulo": "Vídeo de Lula com ministros do STF é de fevereiro, não atual",
-   "url": "https://www.aosfatos.org/noticias/video-lula-ministros-stf-fevereiro-nao-atual/",
-   "data_checagem": "2026-09-18",
-   "rotulo": "falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Pesquisa Datafolha mostra que Lula lidera com 17 pontos percentuais",
    "quem_disse": "Várias fontes",
    "data_afirmacao": "2026-09-15",
@@ -5256,7 +5319,7 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Quando o Alexandre de Moraes foi indicado para ministro do Supremo, [o Flávio] era senador. Ele deve ter votado nele.",
+   "afirmacao": "Só é importante você lembrar que a primeira reforma no Poder Judiciário fui eu que fiz",
    "quem_disse": "Lula",
    "data_afirmacao": "2026-09-17",
    "agencia": "Aos Fatos",
@@ -5264,7 +5327,7 @@
    "titulo": "Lula e Flávio citam informações falsas e imprecisas ao repercutir crise no STF",
    "url": "https://www.aosfatos.org/noticias/lula-flavio-crise-stf/",
    "data_checagem": "2026-09-17",
-   "rotulo": "falso",
+   "rotulo": "não_é_bem_assim",
    "idioma": "pt",
    "consulta": [
     "Flávio Bolsonaro",
@@ -5275,29 +5338,8 @@
     "Flávio Bolsonaro"
    ],
    "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": "Lula"
-  },
-  {
-   "afirmacao": "Governo Lula, desesperado para melhorar o PIB, incluiu tráfico de drogas e bets no cálculo do PIB",
-   "quem_disse": "desinformação",
-   "data_afirmacao": "2026-09-17",
-   "agencia": "Aos Fatos",
-   "site": "aosfatos.org",
-   "titulo": "Mudança no cálculo do PIB do Brasil segue recomendação da ONU",
-   "url": "https://www.aosfatos.org/noticias/mudanca-calculo-pib-brasil-onu/",
-   "data_checagem": "2026-09-17",
-   "rotulo": "não_é_bem_assim",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
    "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
+   "dito_pelo_candidato": "Lula"
   },
   {
    "afirmacao": "Você crê na Quaest? BURRO! Este abaixo, ao lado de Tariflávio Bolsomaster, é Felipe Nunes, sócio da Quaest, que frequenta a Globo e GloboNews, sempre aproveitando pra desancar Lula.",
@@ -5323,15 +5365,15 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula diz que se as delações continuarem, nenhum de nós escapa",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-09-06",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Publicações resgatam fala antiga de Lula sobre delações como se fosse recente",
-   "url": "https://checamos.afp.com/doc.afp.com.C8MH2CQ",
+   "afirmacao": "Governo Lula, desesperado para melhorar o PIB, incluiu tráfico de drogas e bets no cálculo do PIB",
+   "quem_disse": "desinformação",
+   "data_afirmacao": "2026-09-17",
+   "agencia": "Aos Fatos",
+   "site": "aosfatos.org",
+   "titulo": "Mudança no cálculo do PIB do Brasil segue recomendação da ONU",
+   "url": "https://www.aosfatos.org/noticias/mudanca-calculo-pib-brasil-onu/",
    "data_checagem": "2026-09-17",
-   "rotulo": "Enganoso",
+   "rotulo": "não_é_bem_assim",
    "idioma": "pt",
    "consulta": [
     "Lula"
@@ -5362,6 +5404,27 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Lula diz que se as delações continuarem, nenhum de nós escapa",
+   "quem_disse": "Várias fontes",
+   "data_afirmacao": "2026-09-06",
+   "agencia": "AFP Checamos",
+   "site": "checamos.afp.com",
+   "titulo": "Publicações resgatam fala antiga de Lula sobre delações como se fosse recente",
+   "url": "https://checamos.afp.com/doc.afp.com.C8MH2CQ",
+   "data_checagem": "2026-09-17",
+   "rotulo": "Enganoso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Enganoso ou fora de contexto",
    "dito_pelo_candidato": null
   },
   {
@@ -5515,15 +5578,15 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Ministro do STF André Mendonça declarou Lula inelegível",
+   "afirmacao": "Manifestação pró-Lula no Rock in Rio 2026",
    "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-09-01",
+   "data_afirmacao": "2026-09-06",
    "agencia": "AFP Checamos",
    "site": "checamos.afp.com",
-   "titulo": "Vídeo de IA simula JN para alegar falsamente que André Mendonça declarou Lula inelegível",
-   "url": "https://checamos.afp.com/doc.afp.com.C83A8KF",
+   "titulo": "É de 2022 vídeo em que pessoas manifestam apoio a Lula no Rock in Rio",
+   "url": "https://checamos.afp.com/doc.afp.com.C82F4CQ",
    "data_checagem": "2026-09-11",
-   "rotulo": "Falso",
+   "rotulo": "Enganoso",
    "idioma": "pt",
    "consulta": [
     "Lula"
@@ -5532,7 +5595,7 @@
     "Lula"
    ],
    "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
+   "grupo_rotulo": "Enganoso ou fora de contexto",
    "dito_pelo_candidato": null
   },
   {
@@ -5557,15 +5620,15 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Manifestação pró-Lula no Rock in Rio 2026",
+   "afirmacao": "Ministro do STF André Mendonça declarou Lula inelegível",
    "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-09-06",
+   "data_afirmacao": "2026-09-01",
    "agencia": "AFP Checamos",
    "site": "checamos.afp.com",
-   "titulo": "É de 2022 vídeo em que pessoas manifestam apoio a Lula no Rock in Rio",
-   "url": "https://checamos.afp.com/doc.afp.com.C82F4CQ",
+   "titulo": "Vídeo de IA simula JN para alegar falsamente que André Mendonça declarou Lula inelegível",
+   "url": "https://checamos.afp.com/doc.afp.com.C83A8KF",
    "data_checagem": "2026-09-11",
-   "rotulo": "Enganoso",
+   "rotulo": "Falso",
    "idioma": "pt",
    "consulta": [
     "Lula"
@@ -5574,7 +5637,7 @@
     "Lula"
    ],
    "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
+   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -5763,13 +5826,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Ministério do Trabalho do Lula proíbe garis de usar o estribo do caminhão",
+   "afirmacao": "Trump diz que se for preciso fará com Lula o que fez com Maduro, mas não permitirá fraude nas eleições",
    "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-08-31",
+   "data_afirmacao": "2026-08-23",
    "agencia": "AFP Checamos",
    "site": "checamos.afp.com",
-   "titulo": "Governo Lula não proibiu coletores de lixo de usarem estribo do caminhão",
-   "url": "https://checamos.afp.com/doc.afp.com.C7E789F",
+   "titulo": "Trump não fez pronunciamento afirmando que “fará com Lula o que fez com Maduro”",
+   "url": "https://checamos.afp.com/doc.afp.com.C7DZ7WE",
    "data_checagem": "2026-09-04",
    "rotulo": "Falso",
    "idioma": "pt",
@@ -5784,13 +5847,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Trump diz que se for preciso fará com Lula o que fez com Maduro, mas não permitirá fraude nas eleições",
+   "afirmacao": "Ministério do Trabalho do Lula proíbe garis de usar o estribo do caminhão",
    "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-08-23",
+   "data_afirmacao": "2026-08-31",
    "agencia": "AFP Checamos",
    "site": "checamos.afp.com",
-   "titulo": "Trump não fez pronunciamento afirmando que “fará com Lula o que fez com Maduro”",
-   "url": "https://checamos.afp.com/doc.afp.com.C7DZ7WE",
+   "titulo": "Governo Lula não proibiu coletores de lixo de usarem estribo do caminhão",
+   "url": "https://checamos.afp.com/doc.afp.com.C7E789F",
    "data_checagem": "2026-09-04",
    "rotulo": "Falso",
    "idioma": "pt",
@@ -5826,13 +5889,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula acaba de renunciar o seu mandato, Lula está fora das eleições de 2026",
+   "afirmacao": "Foto mostra garis com cartazes contra Lula",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-09-03",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "É falso que Lula renunciou e desistiu de concorrer à reeleição",
-   "url": "https://www.aosfatos.org/noticias/lula-renunciou-desistiu-reeleicao/",
+   "titulo": "Fotos falsas de protesto de garis circulam em posts como se fossem reais",
+   "url": "https://www.aosfatos.org/noticias/fotos-falsas-protesto-garis/",
    "data_checagem": "2026-09-03",
    "rotulo": "falso",
    "idioma": "pt",
@@ -5847,13 +5910,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Foto mostra garis com cartazes contra Lula",
+   "afirmacao": "Lula acaba de renunciar o seu mandato, Lula está fora das eleições de 2026",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-09-03",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Fotos falsas de protesto de garis circulam em posts como se fossem reais",
-   "url": "https://www.aosfatos.org/noticias/fotos-falsas-protesto-garis/",
+   "titulo": "É falso que Lula renunciou e desistiu de concorrer à reeleição",
+   "url": "https://www.aosfatos.org/noticias/lula-renunciou-desistiu-reeleicao/",
    "data_checagem": "2026-09-03",
    "rotulo": "falso",
    "idioma": "pt",
@@ -6076,13 +6139,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Enquanto Lula trabalha [construindo pontes] a extrema direita fascista rouba",
+   "afirmacao": "Donald Trump disse que “fará com Lula o que fez com Maduro”",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-08-28",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Vídeo mostra construção de ponte na China, não no Brasil",
-   "url": "https://www.aosfatos.org/noticias/construcao-ponte-china-brasil/",
+   "titulo": "É falso que Trump disse em discurso que vai capturar e prender Lula",
+   "url": "https://www.aosfatos.org/noticias/trump-capturar-prender-lula/",
    "data_checagem": "2026-08-28",
    "rotulo": "falso",
    "idioma": "pt",
@@ -6097,13 +6160,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Donald Trump disse que “fará com Lula o que fez com Maduro”",
+   "afirmacao": "Enquanto Lula trabalha [construindo pontes] a extrema direita fascista rouba",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-08-28",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "É falso que Trump disse em discurso que vai capturar e prender Lula",
-   "url": "https://www.aosfatos.org/noticias/trump-capturar-prender-lula/",
+   "titulo": "Vídeo mostra construção de ponte na China, não no Brasil",
+   "url": "https://www.aosfatos.org/noticias/construcao-ponte-china-brasil/",
    "data_checagem": "2026-08-28",
    "rotulo": "falso",
    "idioma": "pt",
@@ -6223,13 +6286,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Vídeo mostra Flávio Bolsonaro sendo recebido por apoiadores em Maceió",
+   "afirmacao": "Urgente!!! Essa é a fazenda de robôs de Cerimedo, e após a sua apreensão, o engajamento do Flávio Bolsonaro caiu PELA METADE!! O Milei teve queda de 90%!!! Daí vinha o engajamento da extrema-direita",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-08-26",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Vídeo mostra Jair Bolsonaro em carreata, não Flávio",
-   "url": "https://www.aosfatos.org/noticias/jair-bolsonaro-carreata-flavio/",
+   "titulo": "Vídeo não mostra ‘fazenda de robôs’ de Cerimedo",
+   "url": "https://www.aosfatos.org/noticias/fazenda-robos-cerimedo/",
    "data_checagem": "2026-08-26",
    "rotulo": "falso",
    "idioma": "pt",
@@ -6244,13 +6307,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Urgente!!! Essa é a fazenda de robôs de Cerimedo, e após a sua apreensão, o engajamento do Flávio Bolsonaro caiu PELA METADE!! O Milei teve queda de 90%!!! Daí vinha o engajamento da extrema-direita",
+   "afirmacao": "Vídeo mostra Flávio Bolsonaro sendo recebido por apoiadores em Maceió",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-08-26",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Vídeo não mostra ‘fazenda de robôs’ de Cerimedo",
-   "url": "https://www.aosfatos.org/noticias/fazenda-robos-cerimedo/",
+   "titulo": "Vídeo mostra Jair Bolsonaro em carreata, não Flávio",
+   "url": "https://www.aosfatos.org/noticias/jair-bolsonaro-carreata-flavio/",
    "data_checagem": "2026-08-26",
    "rotulo": "falso",
    "idioma": "pt",
@@ -6410,12 +6473,33 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Lula disse que o PT é uma merda",
+   "quem_disse": "desinformação",
+   "data_afirmacao": "2026-08-20",
+   "agencia": "Aos Fatos",
+   "site": "aosfatos.org",
+   "titulo": "Vídeo é editado para fazer crer que Lula xingou o PT",
+   "url": "https://www.aosfatos.org/noticias/lula-xingou-pt/",
+   "data_checagem": "2026-08-20",
+   "rotulo": "falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Flávio Bolsonaro não pôde ter a sua candidatura registrada no TSE",
    "quem_disse": "redes sociais",
    "data_afirmacao": "2026-08-13",
    "agencia": "Projeto Comprova",
    "site": "projetocomprova.com.br",
-   "titulo": "Flávio Bolsonaro apareceu filiado ao Missão, mas conseguiu registrar candidatura no TSE pelo PL",
+   "titulo": "Flávio Bolsonaro apareceu filiado ao Missão, mas conseguiu ...",
    "url": "https://projetocomprova.com.br/publica%C3%A7%C3%B5es/flavio-bolsonaro-apareceu-filiado-ao-missao-mas-conseguiu-registrar-candidatura-no-tse-pelo-pl/",
    "data_checagem": "2026-08-19",
    "rotulo": "Falta contexto",
@@ -6425,27 +6509,6 @@
    ],
    "candidatos": [
     "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Vídeo mostra bolsonarista atacando ônibus que ia para evento de campanha de Lula em São Bernardo do Campo",
-   "quem_disse": "desinformação",
-   "data_afirmacao": "2026-08-19",
-   "agencia": "Aos Fatos",
-   "site": "aosfatos.org",
-   "titulo": "Vídeo em que homem ataca ônibus foi gravado no Amapá, não em São Paulo",
-   "url": "https://www.aosfatos.org/noticias/homem-ataca-onibus-amapa-sao-paulo/",
-   "data_checagem": "2026-08-19",
-   "rotulo": "não_é_bem_assim",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Enganoso ou fora de contexto",
@@ -6556,8 +6619,8 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "O Lula criou o MST, e eu criei a UDR. O MST para invadir propriedade rural e a UDR para proteger o direito de propriedade",
-   "quem_disse": "pessoa ou perfil (nome omitido pelo Atlas)",
+   "afirmacao": "Eu lembro de uma frase que o Luiz falou, aquele mesmo Luiz, disse assim, ele falou: eu vou fazer o diabo para me eleger.",
+   "quem_disse": "Flávio Bolsonaro",
    "data_afirmacao": "2026-08-05",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
@@ -6571,11 +6634,11 @@
     "Lula"
    ],
    "candidatos": [
-    "Lula"
+    "Flávio Bolsonaro"
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
+   "dito_pelo_candidato": "Flávio Bolsonaro"
   },
   {
    "afirmacao": "Pesquisa mostra Flávio Bolsonaro com 68,4% dos votos e Lula com 9%",
@@ -6680,29 +6743,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Flavio Bolsonaro ultrapassa Lula na pesquisa Datafolha em julho de 2026",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-07-22",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Publicações usam vídeo de abril da GloboNews para distorcer resultados do Datafolha",
-   "url": "https://checamos.afp.com/doc.afp.com.C3BV8T6",
-   "data_checagem": "2026-07-27",
-   "rotulo": "Enganoso",
-   "idioma": "pt",
-   "consulta": [
-    "Flávio Bolsonaro",
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula",
-    "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "TSE mentiu sobre a Smartmatic não atuar no Brasil",
    "quem_disse": "Várias fontes",
    "data_afirmacao": "2026-07-23",
@@ -6746,14 +6786,13 @@
    "data_afirmacao": "2026-07-20",
    "agencia": "AFP Checamos",
    "site": "checamos.afp.com",
-   "titulo": "Campanha de Flávio Bolsonaro estimula apoiadores a compartilhar fotos de IA de Lula com Vorcaro",
+   "titulo": "Campanha de Flávio Bolsonaro estimula apoiadores a compartilhar ...",
    "url": "https://checamos.afp.com/doc.afp.com.C34T49E",
    "data_checagem": "2026-07-24",
    "rotulo": "Falso",
    "idioma": "pt",
    "consulta": [
-    "Flávio Bolsonaro",
-    "Lula"
+    "Flávio Bolsonaro"
    ],
    "candidatos": [
     "Lula",
@@ -6958,7 +6997,7 @@
    "data_afirmacao": "2026-07-12",
    "agencia": "AFP Checamos",
    "site": "checamos.afp.com",
-   "titulo": "Post engana ao atribuir fortuna bilionária a Lula e outros valores a sua família",
+   "titulo": "Post engana ao atribuir fortuna bilionária a Lula e outros valores a ...",
    "url": "https://checamos.afp.com/doc.afp.com.C2ED9ZQ",
    "data_checagem": "2026-07-16",
    "rotulo": "Enganoso",
@@ -7006,33 +7045,11 @@
    "rotulo": "falso",
    "idioma": "pt",
    "consulta": [
-    "Flávio Bolsonaro",
-    "Lula"
+    "Flávio Bolsonaro"
    ],
    "candidatos": [
     "Lula",
     "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Governo do Lula mandou desapropriar propriedade de idosa de 78 anos em Goiás",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-06-16",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Propriedade de idosa em Goiás foi desapropriada pelo governo estadual para obra de duplicação na GO-330",
-   "url": "https://checamos.afp.com/doc.afp.com.C26R3G3",
-   "data_checagem": "2026-07-14",
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
@@ -7102,15 +7119,15 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula com 65,1% das intenções de voto em pesquisa da Quaest de junho de 2026",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-06-10",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Lula obteve 39% das intenções de voto no primeiro turno e 44% no segundo em pesquisa da Quaest, e não 65%",
-   "url": "https://checamos.afp.com/doc.afp.com.B8PP7CQ",
-   "data_checagem": "2026-06-29",
-   "rotulo": "Falso",
+   "afirmacao": "Lula ataca Neymar após derrota da seleção brasileira",
+   "quem_disse": "desinformação",
+   "data_afirmacao": "2026-07-06",
+   "agencia": "Aos Fatos",
+   "site": "aosfatos.org",
+   "titulo": "Lula não criticou Neymar após derrota do Brasil na Copa",
+   "url": "https://www.aosfatos.org/noticias/lula-neymar-brasil-copa/",
+   "data_checagem": "2026-07-06",
+   "rotulo": "falso",
    "idioma": "pt",
    "consulta": [
     "Lula"
@@ -7131,6 +7148,48 @@
    "titulo": "Lula não sugeriu que militares façam 'bico' para complementar renda",
    "url": "https://www.aosfatos.org/noticias/lula-militares-bico/",
    "data_checagem": "2026-06-26",
+   "rotulo": "falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Ratinho Jr. declara apoio a Lula",
+   "quem_disse": "Várias fontes",
+   "data_afirmacao": "2026-05-31",
+   "agencia": "AFP Checamos",
+   "site": "checamos.afp.com",
+   "titulo": "Ratinho Júnior não declarou apoio a Lula em vídeo; registro de 2023 circula fora de contexto",
+   "url": "https://checamos.afp.com/doc.afp.com.B8FL2G3",
+   "data_checagem": "2026-06-26",
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Lula disse não reconhecer vitória de Espriella na Colômbia",
+   "quem_disse": "desinformação",
+   "data_afirmacao": "2026-06-24",
+   "agencia": "Aos Fatos",
+   "site": "aosfatos.org",
+   "titulo": "É falso que Lula disse não reconhecer vitória de Espriella na Colômbia",
+   "url": "https://www.aosfatos.org/noticias/lula-espriella-colombia/",
+   "data_checagem": "2026-06-24",
    "rotulo": "falso",
    "idioma": "pt",
    "consulta": [
@@ -7170,7 +7229,7 @@
    "data_afirmacao": "2026-05-28",
    "agencia": "Observador",
    "site": "observador.pt",
-   "titulo": "Fact Check. Donald Trump desmentiu visita do senador Flávio Bolsonaro à Casa Branca?",
+   "titulo": "Fact Check. Donald Trump desmentiu visita do senador Flávio ...",
    "url": "https://observador.pt/factchecks/fact-check-donald-trump-desmentiu-visita-do-senador-flavio-bolsonaro-a-casa-branca/",
    "data_checagem": "2026-06-22",
    "rotulo": "Errado",
@@ -7191,7 +7250,7 @@
    "data_afirmacao": "2026-06-22",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Pesquisa que mostra Flávio com 50% dos votos no primeiro turno é restrita a SC",
+   "titulo": "Pesquisa que mostra Flávio com 50% dos votos no primeiro turno é ...",
    "url": "https://www.aosfatos.org/noticias/pesquisa-flavio-vence-primeiro-turno-sc/",
    "data_checagem": "2026-06-22",
    "rotulo": "não_é_bem_assim",
@@ -7212,7 +7271,7 @@
    "data_afirmacao": "2026-06-18",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Trump não disse que Lula é um 'escândalo ambulante'",
+   "titulo": "Trump não disse que Lula é um ‘escândalo ambulante’",
    "url": "https://www.aosfatos.org/noticias/trump-nao-disse-lula-escandalo-ambulante/",
    "data_checagem": "2026-06-18",
    "rotulo": "falso",
@@ -7246,6 +7305,27 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Empresa que ganhou licitação bilionária no RJ é de marido da neta do Lula",
+   "quem_disse": "desinformação",
+   "data_afirmacao": "2026-06-11",
+   "agencia": "Aos Fatos",
+   "site": "aosfatos.org",
+   "titulo": "Marido de neta de Lula não ganhou licitação bilionária no RJ",
+   "url": "https://www.aosfatos.org/noticias/marido-neta-lula-nao-ganhou-licitacao-bilionaria-rj/",
+   "data_checagem": "2026-06-11",
+   "rotulo": "falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -7394,13 +7474,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Até a Shakira apoia o Lula.",
+   "afirmacao": "\"EU NÃO GOSTO DE AMANTE DE DITADOR!\" — O clima pesou na Casa Branca e o vexame foi histórico! Donald Trump não apenas excluiu Lula da foto oficial, como expulsou o delegado da PF da reunião e mandou o petista \"se colocar no lugar\".",
    "quem_disse": "Utilizador de Facebook",
-   "data_afirmacao": "2026-05-04",
+   "data_afirmacao": "2026-05-09",
    "agencia": "Observador",
    "site": "observador.pt",
-   "titulo": "Fact Check. Shakira declara apoio a Lula num concerto em Copacabana?",
-   "url": "https://observador.pt/factchecks/fact-check-shakira-declara-apoio-a-lula-num-concerto-em-copacabana/",
+   "titulo": "Fact Check. Donald Trump expulsa Lula da Silva de fotografia oficial na Casa Branca?",
+   "url": "https://observador.pt/factchecks/fact-check-donald-trump-expulsa-lula-da-silva-de-fotografia-oficial-na-casa-branca/",
    "data_checagem": "2026-05-29",
    "rotulo": "Errado",
    "idioma": "pt",
@@ -7415,13 +7495,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "\"EU NÃO GOSTO DE AMANTE DE DITADOR!\" — O clima pesou na Casa Branca e o vexame foi histórico! Donald Trump não apenas excluiu Lula da foto oficial, como expulsou o delegado da PF da reunião e mandou o petista \"se colocar no lugar\".",
+   "afirmacao": "Até a Shakira apoia o Lula.",
    "quem_disse": "Utilizador de Facebook",
-   "data_afirmacao": "2026-05-09",
+   "data_afirmacao": "2026-05-04",
    "agencia": "Observador",
    "site": "observador.pt",
-   "titulo": "Fact Check. Donald Trump expulsa Lula da Silva de fotografia oficial ...",
-   "url": "https://observador.pt/factchecks/fact-check-donald-trump-expulsa-lula-da-silva-de-fotografia-oficial-na-casa-branca/",
+   "titulo": "Fact Check. Shakira declara apoio a Lula num concerto em Copacabana?",
+   "url": "https://observador.pt/factchecks/fact-check-shakira-declara-apoio-a-lula-num-concerto-em-copacabana/",
    "data_checagem": "2026-05-29",
    "rotulo": "Errado",
    "idioma": "pt",
@@ -7598,27 +7678,6 @@
    ],
    "candidatos": [
     "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Lula cria 5 mil empregos para chineses na Bahia enquanto o estado sofre com desemprego",
-   "quem_disse": "desinformação",
-   "data_afirmacao": "2026-05-19",
-   "agencia": "Aos Fatos",
-   "site": "aosfatos.org",
-   "titulo": "Vídeo não mostra militares chineses de farda da PM baiana",
-   "url": "https://www.aosfatos.org/noticias/militares-chineses-farda-pm-baiana/",
-   "data_checagem": "2026-05-19",
-   "rotulo": "falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
@@ -7817,7 +7876,7 @@
    "data_afirmacao": "2026-05-05",
    "agencia": "AFP Checamos",
    "site": "checamos.afp.com",
-   "titulo": "Lula não \"debochou\" de quem tem dívidas; vídeo distorce fala sobre endividamento responsável",
+   "titulo": "Lula não \"debochou\" de quem tem dívidas; vídeo distorce fala sobre ...",
    "url": "https://checamos.afp.com/doc.afp.com.B2339G3",
    "data_checagem": "2026-05-06",
    "rotulo": "Enganoso",
@@ -7859,52 +7918,10 @@
    "data_afirmacao": "2026-05-05",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Posts omitem trecho de discurso para fazer crer que Lula debochou ...",
+   "titulo": "Posts omitem trecho de discurso para fazer crer que Lula debochou de endividados",
    "url": "https://www.aosfatos.org/noticias/discurso-lula-debochou-endividados/",
    "data_checagem": "2026-05-05",
    "rotulo": "não_é_bem_assim",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Lula sancionou lei que permitiu bets no país",
-   "quem_disse": "desinformação",
-   "data_afirmacao": "2026-05-04",
-   "agencia": "Aos Fatos",
-   "site": "aosfatos.org",
-   "titulo": "Foi Temer, não Lula, quem permitiu bets no Brasil",
-   "url": "https://www.aosfatos.org/noticias/temer-lula-bets/",
-   "data_checagem": "2026-05-04",
-   "rotulo": "falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Lula beija o dono da Choquei que foi preso pela PF",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-04-15",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Homem em foto com Lula não é dono da Choquei",
-   "url": "https://checamos.afp.com/doc.afp.com.A99R463",
-   "data_checagem": "2026-04-28",
-   "rotulo": "Enganoso",
    "idioma": "pt",
    "consulta": [
     "Lula"
@@ -7922,7 +7939,7 @@
    "data_afirmacao": "2026-04-20",
    "agencia": "AFP Checamos",
    "site": "checamos.afp.com",
-   "titulo": "Não há registro de que Lula tenha prometido, durante agenda na ...",
+   "titulo": "Não há registro de que Lula tenha prometido, durante agenda na Alemanha, ajudar Cuba em caso de invasão dos EUA",
    "url": "https://checamos.afp.com/doc.afp.com.A9A769E",
    "data_checagem": "2026-04-28",
    "rotulo": "Enganoso",
@@ -7938,15 +7955,15 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Trump diz que Lula tem sangue de ‘lampião a álcool’",
-   "quem_disse": "desinformação",
-   "data_afirmacao": "2026-04-27",
-   "agencia": "Aos Fatos",
-   "site": "aosfatos.org",
-   "titulo": "Trump não disse que Lula tem ‘sangue de lampião a álcool’",
-   "url": "https://www.aosfatos.org/noticias/trump-lula-sangue-lampiao-alcool/",
+   "afirmacao": "\"Lula endurece tom com Trump e diz que todo o brasileiro está disposto a defender a sua soberania e a de Cuba também.\"",
+   "quem_disse": "Utilizador do Facebook",
+   "data_afirmacao": "2026-04-24",
+   "agencia": "Observador",
+   "site": "observador.pt",
+   "titulo": "Fact Check. Lula da Silva disse que Brasil está disposto a defender soberania de Cuba?",
+   "url": "https://observador.pt/factchecks/fact-check-lula-da-silva-disse-que-brasil-esta-disposto-a-defender-soberania-de-cuba/",
    "data_checagem": "2026-04-27",
-   "rotulo": "falso",
+   "rotulo": "Errado",
    "idioma": "pt",
    "consulta": [
     "Lula"
@@ -7964,7 +7981,7 @@
    "data_afirmacao": "2026-04-24",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "É falso que Lula prometeu se mudar para Cuba caso Flávio Bolsonaro vença",
+   "titulo": "É falso que Lula prometeu se mudar para Cuba caso Flávio ...",
    "url": "https://www.aosfatos.org/noticias/lula-cuba-flavio-bolsonaro/",
    "data_checagem": "2026-04-24",
    "rotulo": "falso",
@@ -8029,7 +8046,7 @@
    "data_afirmacao": "2026-04-22",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Não é verdade que Lula disse que brasileiros estão ‘dispostos a dar a vida por ele’",
+   "titulo": "Não é verdade que Lula disse que brasileiros estão 'dispostos a dar ...",
    "url": "https://www.aosfatos.org/noticias/lula-brasileiros-dispostos-vida/",
    "data_checagem": "2026-04-22",
    "rotulo": "falso",
@@ -8067,13 +8084,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula diz que, se Trump invadir Cuba, Brasil estará pronto para ajudar a proteger a ‘soberania’ do país",
+   "afirmacao": "Lula questionou: “se a mulher entrar na política, quem é que vai fazer a janta?\"",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-04-20",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Lula não disse que Brasil está preparado para proteger Cuba dos EUA",
-   "url": "https://www.aosfatos.org/noticias/lula-brasil-cuba-eua/",
+   "titulo": "Lula não disse ‘quem vai fazer a janta?’ ao comentar sobre mulheres na política",
+   "url": "https://www.aosfatos.org/noticias/lula-quem-vai-fazer-a-janta-mulheres-politica/",
    "data_checagem": "2026-04-20",
    "rotulo": "falso",
    "idioma": "pt",
@@ -8088,13 +8105,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula questionou: “se a mulher entrar na política, quem é que vai fazer a janta?\"",
+   "afirmacao": "Lula diz que, se Trump invadir Cuba, Brasil estará pronto para ajudar a proteger a ‘soberania’ do país",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-04-20",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Lula não disse 'quem vai fazer a janta?' ao comentar sobre ...",
-   "url": "https://www.aosfatos.org/noticias/lula-quem-vai-fazer-a-janta-mulheres-politica/",
+   "titulo": "Lula não disse que Brasil está preparado para proteger Cuba dos EUA",
+   "url": "https://www.aosfatos.org/noticias/lula-brasil-cuba-eua/",
    "data_checagem": "2026-04-20",
    "rotulo": "falso",
    "idioma": "pt",
@@ -8130,27 +8147,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Foto mostra Lula beijando testa de dono da Choquei, preso pela PF",
-   "quem_disse": "desinformação",
-   "data_afirmacao": "2026-04-17",
-   "agencia": "Aos Fatos",
-   "site": "aosfatos.org",
-   "titulo": "Foto não mostra Lula com dono do Choquei, preso pela PF",
-   "url": "https://www.aosfatos.org/noticias/foto-lula-dono-choquei/",
-   "data_checagem": "2026-04-17",
-   "rotulo": "falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Flávio Bolsonaro disse em Porto Alegre que irá privatizar o SUS no mesmo dia que tomar posse como presidente",
    "quem_disse": "Várias fontes",
    "data_afirmacao": "2026-04-13",
@@ -8172,14 +8168,14 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Governo Lula vai pra cima dos pobres e pode confiscar FGTS de endividados",
+   "afirmacao": "Depois de 3 anos governo Lula libera água no Nordeste",
    "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-04-09",
+   "data_afirmacao": "2026-04-06",
    "agencia": "AFP Checamos",
    "site": "checamos.afp.com",
-   "titulo": "Governo não estuda confiscar o FGTS de endividados, mas propõe programa voluntário de renegociação de dívidas",
-   "url": "https://checamos.afp.com/doc.afp.com.A83T9WE",
-   "data_checagem": "2026-04-16",
+   "titulo": "Vídeo de fluxo de água foi registrado no Iêmen, não no Nordeste do Brasil",
+   "url": "https://checamos.afp.com/doc.afp.com.A7WX9NQ",
+   "data_checagem": "2026-04-15",
    "rotulo": "Falso",
    "idioma": "pt",
    "consulta": [
@@ -8198,7 +8194,7 @@
    "data_afirmacao": "2026-04-13",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Lula não disse que foi eleito porque 'o povo nordestino é analfabeto'",
+   "titulo": "Lula não disse que foi eleito porque ‘o povo nordestino é analfabeto’",
    "url": "https://www.aosfatos.org/noticias/lula-nao-disse-que-foi-eleito-porque-o-povo-nordestino-e-analfabeto/",
    "data_checagem": "2026-04-13",
    "rotulo": "falso",
@@ -8341,12 +8337,33 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Vídeo mostra Lula recebendo refugiados muçulmanos no Brasil; cada um deles ganhará R$ 7.000 mensais por seis meses",
+   "quem_disse": "desinformação",
+   "data_afirmacao": "2026-04-01",
+   "agencia": "Aos Fatos",
+   "site": "aosfatos.org",
+   "titulo": "Não é verdade que governo Lula pagará auxílio de R$ 7.000 a refugiados muçulmanos",
+   "url": "https://www.aosfatos.org/noticias/falso-governo-lula-pagara-auxilios-7000-refugiados-muculmanos/",
+   "data_checagem": "2026-04-01",
+   "rotulo": "falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Vídeo mostra secretária de Trump rasgando documento enviado por Lula",
    "quem_disse": "desinformação",
    "data_afirmacao": "2026-04-01",
    "agencia": "Aos Fatos",
    "site": "aosfatos.org",
-   "titulo": "Vídeo não mostra secretária de Trump rasgando documento enviado por Lula",
+   "titulo": "Vídeo não mostra secretária de Trump rasgando documento ...",
    "url": "https://www.aosfatos.org/noticias/video-nao-mostra-secretaria-trump-rasgando-documento-lula/",
    "data_checagem": "2026-04-01",
    "rotulo": "falso",
@@ -8362,15 +8379,15 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Registro de aperto de mãos de Lula e Daniel Vorcaro",
-   "quem_disse": "Várias fontes",
-   "data_afirmacao": "2026-03-09",
-   "agencia": "AFP Checamos",
-   "site": "checamos.afp.com",
-   "titulo": "Imagem do presidente Lula e Vorcaro apertando as mãos foi criada digitalmente",
-   "url": "https://checamos.afp.com/doc.afp.com.A68P89E",
-   "data_checagem": "2026-03-30",
-   "rotulo": "Falso",
+   "afirmacao": "Trump disse que vai prender Lula e libertar Jair Bolsonaro",
+   "quem_disse": "desinformação",
+   "data_afirmacao": "2026-03-31",
+   "agencia": "Aos Fatos",
+   "site": "aosfatos.org",
+   "titulo": "Posts usam vídeo com dublagem falsa para mentir que Trump ameaçou prender Lula",
+   "url": "https://www.aosfatos.org/noticias/video-dublagem-falsa-trump-lula/",
+   "data_checagem": "2026-03-31",
+   "rotulo": "falso",
    "idioma": "pt",
    "consulta": [
     "Lula"
@@ -8763,27 +8780,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "12 países não reconhecem vitória de Lula",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "É falso que grupo de 12 países não reconheceu reeleição de Lula",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/18/e-falso-que-grupo-de-12-paises-nao-reconheceu-reeleicao-de-lula.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Governo Lula cancela Pé-de-Meia Universitário por falta de verba",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -8805,13 +8801,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Milei riu de Lula e o tirou do sério durante reunião do Mercosul",
+   "afirmacao": "12 países não reconhecem vitória de Lula",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Imagem de Milei rindo de Lula na cúpula do Mercosul é IA",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/17/falso-imagem-javier-milei-ri-lula-mercosul-ia.ghtm",
+   "titulo": "É falso que grupo de 12 países não reconheceu reeleição de Lula",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/18/e-falso-que-grupo-de-12-paises-nao-reconheceu-reeleicao-de-lula.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -8847,6 +8843,27 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Milei riu de Lula e o tirou do sério durante reunião do Mercosul",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "Imagem de Milei rindo de Lula na cúpula do Mercosul é IA",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/17/falso-imagem-javier-milei-ri-lula-mercosul-ia.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Lula confessa que quebrou o país e que vai cortar programas sociais",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -8868,13 +8885,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula diz que mulheres e negros são incompetentes para ocupar cargos no governo",
+   "afirmacao": "Vídeo mostra protesto de moradores do NE protestando contra Lula por corte de 50 mil benefícios",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Lula não chamou mulheres e negros de \"incompetentes\" para cargos no governo",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/10/lula-nao-chamou-mulheres-e-negros-de-incompetentes-para-cargos-no-governo.htm",
+   "titulo": "Vídeo mostra protesto contra governo do PE, não ato contra Lula",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/10/enganoso-video-protesto-moradores-nordeste-corte-auxilio-lula.ghtm",
    "data_checagem": null,
    "rotulo": "Distorcido",
    "idioma": "pt",
@@ -8889,13 +8906,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Vídeo mostra protesto de moradores do NE protestando contra Lula por corte de 50 mil benefícios",
+   "afirmacao": "Lula diz que mulheres e negros são incompetentes para ocupar cargos no governo",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Vídeo mostra protesto contra governo do PE, não ato contra Lula",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/10/enganoso-video-protesto-moradores-nordeste-corte-auxilio-lula.ghtm",
+   "titulo": "Lula não chamou mulheres e negros de \"incompetentes\" para cargos no governo",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/10/lula-nao-chamou-mulheres-e-negros-de-incompetentes-para-cargos-no-governo.htm",
    "data_checagem": null,
    "rotulo": "Distorcido",
    "idioma": "pt",
@@ -9246,13 +9263,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula defendeu prisão para trabalhadores e proteção a bandidos",
+   "afirmacao": "Nordestinos ficam revoltados após as eleições, Lula bloqueou o auxílio gás até dezembro de 2026 após reeleição",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Lula não defendeu proteção a bandidos e prisão para trabalhadores",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/11/06/falso-lula-defendeu-protecao-bandidos-prisao-trabalhadores.ghtm",
+   "titulo": "Matéria não exibe fila por suposto bloqueio do Auxílio Gás; vídeo é de 2023",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/11/06/falso-reportagem-pessoas-revoltadas-bloqueio-auxilio-gas.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -9267,13 +9284,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Nordestinos ficam revoltados após as eleições, Lula bloqueou o auxílio gás até dezembro de 2026 após reeleição",
+   "afirmacao": "Lula defendeu prisão para trabalhadores e proteção a bandidos",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Matéria não exibe fila por suposto bloqueio do Auxílio Gás; vídeo é de 2023",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/11/06/falso-reportagem-pessoas-revoltadas-bloqueio-auxilio-gas.ghtm",
+   "titulo": "Lula não defendeu proteção a bandidos e prisão para trabalhadores",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/11/06/falso-lula-defendeu-protecao-bandidos-prisao-trabalhadores.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -9395,15 +9412,15 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Professores petistas entram em greve em menos de três dias após eleições, depois que Lula anunciou corte de 6 bilhões na Educação",
+   "afirmacao": "Lula anuncia cortes de R$ 6 bilhões na Saúde e Educação",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Vídeo mostra greve de professores encerrada antes do resultado eleitoral",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/29/desinformacao-falso-video-greve-professores-sergipe-corte-educacao-eleicoes.ghtm",
+   "titulo": "Lula não anunciou corte bilionário em Saúde e Educação; notícia é de 2024",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/29/lula-nao-anunciou-cortes-bilionarios-na-saude-e-educacao-noticia-e-de-2024.ghtm",
    "data_checagem": null,
-   "rotulo": "Falso",
+   "rotulo": "Distorcido",
    "idioma": "pt",
    "consulta": [
     "Lula"
@@ -9412,7 +9429,7 @@
     "Lula"
    ],
    "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
+   "grupo_rotulo": "Enganoso ou fora de contexto",
    "dito_pelo_candidato": null
   },
   {
@@ -9437,15 +9454,15 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula anuncia cortes de R$ 6 bilhões na Saúde e Educação",
+   "afirmacao": "Professores petistas entram em greve em menos de três dias após eleições, depois que Lula anunciou corte de 6 bilhões na Educação",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Lula não anunciou corte bilionário em Saúde e Educação; notícia é de 2024",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/29/lula-nao-anunciou-cortes-bilionarios-na-saude-e-educacao-noticia-e-de-2024.ghtm",
+   "titulo": "Vídeo mostra greve de professores encerrada antes do resultado eleitoral",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/29/desinformacao-falso-video-greve-professores-sergipe-corte-educacao-eleicoes.ghtm",
    "data_checagem": null,
-   "rotulo": "Distorcido",
+   "rotulo": "Falso",
    "idioma": "pt",
    "consulta": [
     "Lula"
@@ -9454,7 +9471,7 @@
     "Lula"
    ],
    "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
+   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -9544,27 +9561,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Vídeo mostra bandidos comemorando reeleição de Lula",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "Homens armados comemoram título do Flamengo em 2022, e não vitória de Lula",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/27/falso-video-bandidos-comemoram-reeleicao-lula.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Números não justificam vitória de Lula sobre Flávio",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -9582,6 +9578,27 @@
    "candidatos": [
     "Lula",
     "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Vídeo mostra bandidos comemorando reeleição de Lula",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "Homens armados comemoram título do Flamengo em 2022, e não vitória de Lula",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/27/falso-video-bandidos-comemoram-reeleicao-lula.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
@@ -9653,6 +9670,71 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Deputada Ana Elisa publicou em seu perfil do X, pedindo para Lula (PT) fechar as igrejas e que \"crente só faz m****\"",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "Deputada nega post sobre fechar igrejas divulgado por Nikolas Ferreira",
+   "url": "https://noticias.uol.com.br/comprova/ultimas-noticias/2026/10/16/deputada-nega-post-sobre-fechar-igrejas-divulgado-por-nikolas-ferreira.ghtm",
+   "data_checagem": null,
+   "rotulo": "Enganoso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Donald Trump ameaça Lula de prisão",
+   "quem_disse": "Boatos de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "Vídeo manipulado usa imagem de Trump para simular ameaça de prisão a Lula",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/16/e-falso-que-trump-mandou-recado-com-ameaca-a-lula-video-e-manipulado.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Assistente de inteligência artificial no WhatsApp faz artes para Lula e Flávio, sem distinção",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "Meta AI gerou imagem com Flávio, mas recusou o mesmo pedido para Lula",
+   "url": "https://noticias.uol.com.br/comprova/ultimas-noticias/2026/10/16/explica-meta-ia-geracao-de-fotos-lula-flavio.ghtm",
+   "data_checagem": null,
+   "rotulo": "Enganoso",
+   "idioma": "pt",
+   "consulta": [
+    "Flávio Bolsonaro",
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula",
+    "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Virgínia Fonseca demonstra apoio a Lula e posta foto 'fazendo o L'",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -9681,92 +9763,6 @@
    "site": "noticias.uol.com.br",
    "titulo": "Posts no X distorcem atos pró-Lula na Paulista e em Copacabana",
    "url": "https://noticias.uol.com.br/comprova/ultimas-noticias/2026/10/16/desinformacao-ia-falso-posts-imagens-x-atos-pro-lula-paulista-copacabana.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Donald Trump ameaça Lula de prisão",
-   "quem_disse": "Boatos de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "Vídeo manipulado usa imagem de Trump para simular ameaça de prisão a Lula",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/16/e-falso-que-trump-mandou-recado-com-ameaca-a-lula-video-e-manipulado.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Deputada Ana Elisa publicou em seu perfil do X, pedindo para Lula (PT) fechar as igrejas e que \"crente só faz m****\"",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "Deputada nega post sobre fechar igrejas divulgado por Nikolas Ferreira",
-   "url": "https://noticias.uol.com.br/comprova/ultimas-noticias/2026/10/16/deputada-nega-post-sobre-fechar-igrejas-divulgado-por-nikolas-ferreira.ghtm",
-   "data_checagem": null,
-   "rotulo": "Enganoso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Assistente de inteligência artificial no WhatsApp faz artes para Lula e Flávio, sem distinção",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "Meta AI gerou imagem com Flávio, mas recusou o mesmo pedido para Lula",
-   "url": "https://noticias.uol.com.br/comprova/ultimas-noticias/2026/10/16/explica-meta-ia-geracao-de-fotos-lula-flavio.ghtm",
-   "data_checagem": null,
-   "rotulo": "Enganoso",
-   "idioma": "pt",
-   "consulta": [
-    "Flávio Bolsonaro",
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula",
-    "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Lula disse que criminosos roubam celular para tomar cerveja",
-   "quem_disse": "boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "Lula não disse que criminosos roubam celular para tomar cerveja",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/14/lula-nao-disse-que-criminosos-roubam-para-tomar-cerveja-video-e-editado.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -9823,34 +9819,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Imagem mostra trabalhadora limpando pichações na estação do metrô Trianon-Masp após ato da campanha do presidente e candidato à reeleição Lula (PT) na Avenida Paulista",
+   "afirmacao": "Lula disse que criminosos roubam celular para tomar cerveja",
    "quem_disse": "boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Imagem de mulher limpando pichação em metrô de SP foi feita com IA",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/13/imagem-de-mulher-negra-limpando-pichacao-em-metro-e-ia.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Vídeo mostra mulher usando droga durante ato de Lula na Paulista",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "Vídeo de mulher usando droga não foi gravado em ato pró-Lula na Paulista",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/13/falso-video-mulher-droga-ato-lula-paulista.ghtm",
+   "titulo": "Lula não disse que criminosos roubam celular para tomar cerveja",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/14/lula-nao-disse-que-criminosos-roubam-para-tomar-cerveja-video-e-editado.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -9928,13 +9903,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Três frases de Lula sobre o Nordeste",
-   "quem_disse": "Boato de internet",
+   "afirmacao": "Imagem mostra trabalhadora limpando pichações na estação do metrô Trianon-Masp após ato da campanha do presidente e candidato à reeleição Lula (PT) na Avenida Paulista",
+   "quem_disse": "boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Posts manipulam frases de Lula para insinuar menosprezo a nordestinos",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/08/falso-lula-frases-ofensivas-nordestinos.ghtm",
+   "titulo": "Imagem de mulher limpando pichação em metrô de SP foi feita com IA",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/13/imagem-de-mulher-negra-limpando-pichacao-em-metro-e-ia.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -9949,13 +9924,34 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "É falso que Lula e Janja gastaram R$ 7,35 bilhões em viagens",
-   "quem_disse": "Boatos de internet",
+   "afirmacao": "Vídeo mostra mulher usando droga durante ato de Lula na Paulista",
+   "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "É falso que Lula e Janja gastaram R$ 7,35 bilhões em viagens",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/07/e-falso-que-lula-e-janja-gastaram-r-73-bilhoes-com-viagens.ghtm",
+   "titulo": "Vídeo de mulher usando droga não foi gravado em ato pró-Lula na Paulista",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/13/falso-video-mulher-droga-ato-lula-paulista.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Três frases de Lula sobre o Nordeste",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "Posts manipulam frases de Lula para insinuar menosprezo a nordestinos",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/08/falso-lula-frases-ofensivas-nordestinos.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -9991,6 +9987,27 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "É falso que Lula e Janja gastaram R$ 7,35 bilhões em viagens",
+   "quem_disse": "Boatos de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "É falso que Lula e Janja gastaram R$ 7,35 bilhões em viagens",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/07/e-falso-que-lula-e-janja-gastaram-r-73-bilhoes-com-viagens.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Avião usado pelo governo dos Estados Unidos na captura de Nicolás Maduro está no Brasil para levar o presidente Luiz Inácio Lula da Silva",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -9998,6 +10015,48 @@
    "site": "noticias.uol.com.br",
    "titulo": "Avião dos EUA veio ao Brasil para exercício militar e já deixou o país",
    "url": "https://noticias.uol.com.br/comprova/ultimas-noticias/2026/10/04/desinformacao-falso-aviao-maduro-brasil-capturar-lula.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Lula revelou ao vivo que planeja dar golpe de Estado se perder eleições",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "William Waack não disse que Lula planeja dar golpe; áudio foi adulterado",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/04/falso-lula-declarou-plano-golpe-derrota-eleicao.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Lula jogou a bandeira do Brasil no chão após votar",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "É falso que Lula jogou bandeira do Brasil no chão após votar",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/04/falso-lula-jogou-bandeira-brasil-chao-apos-votar.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -10052,48 +10111,6 @@
    "candidatos": [
     "Lula",
     "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Lula revelou ao vivo que planeja dar golpe de Estado se perder eleições",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "William Waack não disse que Lula planeja dar golpe; áudio foi adulterado",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/04/falso-lula-declarou-plano-golpe-derrota-eleicao.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Lula jogou a bandeira do Brasil no chão após votar",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "É falso que Lula jogou bandeira do Brasil no chão após votar",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/04/falso-lula-jogou-bandeira-brasil-chao-apos-votar.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
@@ -10163,48 +10180,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula exigiu que Renan Santos não participasse do debate da TV Globo",
-   "quem_disse": "Boato da internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "Entenda as regras para participação de candidatos em debates na TV",
-   "url": "https://noticias.uol.com.br/comprova/ultimas-noticias/2026/09/30/explica-regras-candidatos-convidados-debate-eleicoes-tv-globo.ghtm",
-   "data_checagem": null,
-   "rotulo": "Enganoso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Romário critica Lula pelo fim das bets e o acusa de debochar da torcida do Flamengo",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "Vídeo de Romário criticando Lula pelo fim das bets foi manipulado por IA",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/30/falso-romario-video-critica-lula-fim-bets-ia.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Torcida do Flamengo protesta contra Lula após fim das bets",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -10223,6 +10198,27 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Lula exigiu que Renan Santos não participasse do debate da TV Globo",
+   "quem_disse": "Boato da internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "Entenda as regras para participação de candidatos em debates na TV",
+   "url": "https://noticias.uol.com.br/comprova/ultimas-noticias/2026/09/30/explica-regras-candidatos-convidados-debate-eleicoes-tv-globo.ghtm",
+   "data_checagem": null,
+   "rotulo": "Enganoso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Enganoso ou fora de contexto",
    "dito_pelo_candidato": null
   },
   {
@@ -10268,13 +10264,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Governo Lula distribui kit de higiene anal no SUS",
+   "afirmacao": "Romário critica Lula pelo fim das bets e o acusa de debochar da torcida do Flamengo",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "É falso que governo Lula passou a distribuir kit de higiene anal no SUS",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/29/e-falso-que-governo-lula-esteja-distribuindo-kit-de-higiene-anal-no-sus.ghtm",
+   "titulo": "Vídeo de Romário criticando Lula pelo fim das bets foi manipulado por IA",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/30/falso-romario-video-critica-lula-fim-bets-ia.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -10331,26 +10327,24 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Daniela Lima disse que Lula vai desistir da eleição contra Flávio para não manchar sua biografia",
+   "afirmacao": "Governo Lula distribui kit de higiene anal no SUS",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Vídeo de Daniela Lima falando que Lula pode desistir da eleição é de abril",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/28/desinformacao-enganoso-video-antigo-daniela-lima-lula-desistir-reeleicao.ghtm",
+   "titulo": "É falso que governo Lula passou a distribuir kit de higiene anal no SUS",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/29/e-falso-que-governo-lula-esteja-distribuindo-kit-de-higiene-anal-no-sus.ghtm",
    "data_checagem": null,
-   "rotulo": "Distorcido",
+   "rotulo": "Falso",
    "idioma": "pt",
    "consulta": [
-    "Flávio Bolsonaro",
     "Lula"
    ],
    "candidatos": [
-    "Lula",
-    "Flávio Bolsonaro"
+    "Lula"
    ],
    "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
+   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -10375,6 +10369,29 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Daniela Lima disse que Lula vai desistir da eleição contra Flávio para não manchar sua biografia",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "Vídeo de Daniela Lima falando que Lula pode desistir da eleição é de abril",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/28/desinformacao-enganoso-video-antigo-daniela-lima-lula-desistir-reeleicao.ghtm",
+   "data_checagem": null,
+   "rotulo": "Distorcido",
+   "idioma": "pt",
+   "consulta": [
+    "Flávio Bolsonaro",
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula",
+    "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Lula afirmou que 'se delações continuarem, nenhum de nós escapa'",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -10396,21 +10413,23 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Vídeo mostra comício de Lula lotado em Florianópolis (SC)",
+   "afirmacao": "Lula chorou ao falar sobre plano econômico de Flávio Bolsonaro na Record",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Vídeo é de ato contra PL da Dosimetria no Rio, e não comício de Lula em SC",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/24/falso-video-lula-comicio-florianopolis.ghtm",
+   "titulo": "É falso que Lula chorou ao falar sobre Flávio Bolsonaro na Record",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/24/e-falso-que-lula-tenha-chorado-ao-falar-sobre-flavio-bolsonaro-na-record.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
    "consulta": [
+    "Flávio Bolsonaro",
     "Lula"
    ],
    "candidatos": [
-    "Lula"
+    "Lula",
+    "Flávio Bolsonaro"
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
@@ -10438,23 +10457,42 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula chorou ao falar sobre plano econômico de Flávio Bolsonaro na Record",
+   "afirmacao": "Vídeo mostra comício de Lula lotado em Florianópolis (SC)",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "É falso que Lula chorou ao falar sobre Flávio Bolsonaro na Record",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/24/e-falso-que-lula-tenha-chorado-ao-falar-sobre-flavio-bolsonaro-na-record.ghtm",
+   "titulo": "Vídeo é de ato contra PL da Dosimetria no Rio, e não comício de Lula em SC",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/24/falso-video-lula-comicio-florianopolis.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
    "consulta": [
-    "Flávio Bolsonaro",
     "Lula"
    ],
    "candidatos": [
-    "Lula",
-    "Flávio Bolsonaro"
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Lula recebeu transferência de R$ 300 milhões de Vorcaro",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "Documentos do caso Master não mostram que Lula recebeu R$ 300 mi de Vorcaro",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/23/falso-lula-recebeu-300-milhoes-vorcaro.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
@@ -10524,13 +10562,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Ato da esquerda em apoio aos presidente Lula reuniu 41, 8 mil pessoas",
+   "afirmacao": "Mendonça declarou Lula inelegível",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Vídeo que mostra ato da esquerda em Copacabana é de 2025, e não atual",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/16/e-de-2025-video-que-mostra-ato-da-esquerda-em-copacabana.ghtm",
+   "titulo": "Mendonça não tornou Lula inelegível; vídeo do JN foi adulterado por IA",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/16/falso-mendonca-declarou-lula-inelegivel-video-ia.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -10545,13 +10583,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Mendonça declarou Lula inelegível",
+   "afirmacao": "Ato da esquerda em apoio aos presidente Lula reuniu 41, 8 mil pessoas",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Mendonça não tornou Lula inelegível; vídeo do JN foi adulterado por IA",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/16/falso-mendonca-declarou-lula-inelegivel-video-ia.ghtm",
+   "titulo": "Vídeo que mostra ato da esquerda em Copacabana é de 2025, e não atual",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/16/e-de-2025-video-que-mostra-ato-da-esquerda-em-copacabana.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -10694,6 +10732,27 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Lula sanciona lei para instituir banheiros sem gênero definido",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "É falso que Lula tenha sancionado lei que institui banheiros unissex",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/03/lula-nao-sancionou-lei-que-institui-banheiros-unissex.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Ponte enorme foi construída no Brasil durante governo Lula",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -10736,21 +10795,23 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula sanciona lei para instituir banheiros sem gênero definido",
+   "afirmacao": "Vídeo de Javier Milei falando em português e apoiando Flávio Bolsonaro e criticando Lula",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "É falso que Lula tenha sancionado lei que institui banheiros unissex",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/03/lula-nao-sancionou-lei-que-institui-banheiros-unissex.ghtm",
+   "titulo": "Vídeo de Milei com motosserra criticando Lula e apoiando Flávio é IA",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/02/desinformacao-ia-falso-video-milei-portugues-apoio-flavio-critica-lula.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
    "consulta": [
+    "Flávio Bolsonaro",
     "Lula"
    ],
    "candidatos": [
-    "Lula"
+    "Lula",
+    "Flávio Bolsonaro"
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
@@ -10778,26 +10839,24 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Vídeo de Javier Milei falando em português e apoiando Flávio Bolsonaro e criticando Lula",
+   "afirmacao": "Lula menospreza garis durante discurso",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Vídeo de Milei com motosserra criticando Lula e apoiando Flávio é IA",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/02/desinformacao-ia-falso-video-milei-portugues-apoio-flavio-critica-lula.ghtm",
+   "titulo": "Lula não menosprezou garis em discurso; vídeo é tirado de contexto",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/01/enganoso-lula-humilha-garis.ghtm",
    "data_checagem": null,
-   "rotulo": "Falso",
+   "rotulo": "Distorcido",
    "idioma": "pt",
    "consulta": [
-    "Flávio Bolsonaro",
     "Lula"
    ],
    "candidatos": [
-    "Lula",
-    "Flávio Bolsonaro"
+    "Lula"
    ],
    "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
+   "grupo_rotulo": "Enganoso ou fora de contexto",
    "dito_pelo_candidato": null
   },
   {
@@ -10822,27 +10881,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula menospreza garis durante discurso",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "Lula não menosprezou garis em discurso; vídeo é tirado de contexto",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/01/enganoso-lula-humilha-garis.ghtm",
-   "data_checagem": null,
-   "rotulo": "Distorcido",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Vídeo em que o presidente Luiz Inácio Lula da Silva (PT) aparece com cinco dedos na mão esquerda questiona o uso de inteligência artificial (IA) e alimenta teorias conspiratórias sobre o uso de um sósia",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -10861,27 +10899,6 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Tropas dos EUA estão no Brasil para capturar Lula e Moraes",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "É falso que EUA enviaram tropas ao Brasil para capturar Lula e Moraes",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/08/28/falso-tropas-eua-brasil-capturar-lula-moraes.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -10927,6 +10944,27 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Tropas dos EUA estão no Brasil para capturar Lula e Moraes",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "É falso que EUA enviaram tropas ao Brasil para capturar Lula e Moraes",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/08/28/falso-tropas-eua-brasil-capturar-lula-moraes.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Lula disse durante discurso que não acredita em Deus",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -10969,13 +11007,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Nesta manhã, laudo médico afirma que Lula está m.. Ver mais",
+   "afirmacao": "Vídeo mostra ataque de bolsonaristas a ônibus com petistas que iam a ato de Lula em SP",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Post engana sobre saúde de Lula para gerar cliques em link de compra online",
-   "url": "https://noticias.uol.com.br/comprova/ultimas-noticias/2026/08/21/falso-saude-lula-roberto-kalil-ia-desinformacao.ghtm",
+   "titulo": "Vídeo mostra briga de trânsito no AP; não ataque a ônibus de petistas em SP",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/08/20/falso-bolsonaristas-ataque-onibus-petistas-ato-lula-sao-bernardo.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -10987,6 +11025,27 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Lula deu reajuste de só R$ 18 a professores, enquanto Bolsonaro deu 33%",
+   "quem_disse": "boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "Governo Lula deu reajuste de R$ 262 a professores após MP, e não de R$ 18",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/08/19/governo-lula-deu-reajuste-de-r-262-a-professores-apos-mp-e-nao-de-r-18.ghtm",
+   "data_checagem": null,
+   "rotulo": "Distorcido",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Enganoso ou fora de contexto",
    "dito_pelo_candidato": null
   },
   {
@@ -11011,15 +11070,36 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Datafolha de julho mostra que Flávio Bolsonaro à frente de Lula",
+   "afirmacao": "Trump mandou prender Lula",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Flávio Bolsonaro não passou Lula no Datafolha de julho; vídeo é de abril",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/07/29/falso-datafolha-julho-flavio-bolsonaro-ultrapassou-lula.ghtm",
+   "titulo": "É falso que Trump ameaçou prender Lula antes da eleição",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/08/18/e-falso-que-trump-ameacou-prender-lula-antes-da-eleicao.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Flávio Bolsonaro lidera pesquisas com 68,4% contra 9,5% de Lula",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "Flávio ficou à frente de Lula em enquete, e não pesquisa eleitoral",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/08/14/flavio-ficou-a-frente-de-lula-em-enquete-nao-pesquisa-eleitoral.ghtm",
+   "data_checagem": null,
+   "rotulo": "Distorcido",
    "idioma": "pt",
    "consulta": [
     "Flávio Bolsonaro",
@@ -11028,6 +11108,48 @@
    "candidatos": [
     "Lula",
     "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Lula disse que motoboys não nasceram para estudar",
+   "quem_disse": "Boatos de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "É falso que Lula tenha dito que motoboys não nasceram para estudar",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/08/05/e-falso-que-lula-tenha-dito-que-motoboys-nao-nasceram-para-estudar.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Governo Lula propôs aumentar idade mínima da aposentadoria para 67 anos",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "Governo Lula não propôs aumentar idade mínima da aposentadoria para 67 anos",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/07/23/falso-governo-lula-proposta-aumentar-idade-minima-aposentadoria.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
@@ -11097,13 +11219,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula criticou Neymar após eliminação do Brasil na Copa do Mundo",
+   "afirmacao": "Lula não reconheceu vitória de Espriella nas eleições da Colômbia",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Lula não criticou Neymar após eliminação do Brasil na Copa do Mundo",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/07/07/falso-lula-critica-neymar-eliminacao-brasil-copa-do-mundo.ghtm",
+   "titulo": "É falso que Lula não reconheceu vitória de Espriella na Colômbia",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/07/13/falso-lula-nao-reconheceu-vitoria-espriella-colombia.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -11118,34 +11240,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Prefeito de Curitiba foi vaiado com coro pró-Lula",
-   "quem_disse": "Boatos de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "Vídeo de prefeito de Cuiabá é alterado para incluir gritos em apoio a Lula",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/07/01/prefeito-de-cuiaba-nao-foi-vaiado-com-coro-de-lula-lula.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Lula sugeriu que militares façam \"bicos\" para complementar renda",
+   "afirmacao": "Seguranças de Trump expulsaram Lula de reunião no G7",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Lula não sugeriu a militares que façam 'bicos' para complementar renda",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/07/01/falso-lula-sugeriu-militares-fazer-bico-complementar-renda.ghtm",
+   "titulo": "É falso que seguranças de Trump expulsaram Lula de reunião do G7",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/06/23/falso-segurancas-trump-lula-expulso-g7.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -11160,13 +11261,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula não reconhece presidente eleito na Colômbia",
-   "quem_disse": "Boatos de internet",
-   "data_afirmacao": null,
+   "afirmacao": "Lula tinha 75% das intenções de voto na pesquisa barrada por Nunes Marques",
+   "quem_disse": "Boato de Internet",
+   "data_afirmacao": "2026-06-08",
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "É falso que Lula disse não reconhecer vitória da direita na Colômbia",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/06/25/e-falso-que-lula-disse-nao-reconhecer-vitoria-da-direita-na-colombia.ghtm",
+   "titulo": "Lula obteve 47%, e não 75% em pesquisa eleitoral suspensa por Nunes Marques",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/06/12/lula-nao-teve-75-de-intencoes-de-voto-em-pesquisa-suspensa-pelo-tse.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -11181,13 +11282,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula diz que as três melhores coisas do Maranhão são ar-condicionado, mulher de fora e a passagem para ir embora do estado",
+   "afirmacao": "BOMBA EXPLODE AGORA! PF ABRE CÓDIGO FONTE! LULA TEVE SÓ 36,32%",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "É falso que Lula fez piada com Maranhão e mulheres que moram no estado",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/06/01/lula-nao-fez-piada-sobre-mulheres-e-passagem-para-ir-embora-do-maranhao.ghtm",
+   "titulo": "PF não descobriu que Lula teve 36% dos votos e perdeu a eleição em 2022",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/06/09/pf-nao-descobriu-que-lula-perdeu-a-eleicao-em-2022.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -11223,6 +11324,27 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Até quando vamos ser enganados? - imagem de Lula com 10 dedos",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "Imagem de Lula com 10 dedos e mala de dinheiro é IA",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/04/30/falso-imagem-lula-mala-dinheiro-ia.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Lula diz: \"Eu só ganhei as eleições porque o povo nordestino é analfabeto\"",
    "quem_disse": "boato de internet",
    "data_afirmacao": null,
@@ -11244,55 +11366,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Urgente acontecendo em Portugal! Lula é expulso e jogado pra fora com chuva de ovos!",
+   "afirmacao": "Em evento na cidade de Porto Alegre (RS), o Senador Flávio Bolsonaro (PL-RJ) afirmou que pretende REVOGAR A ISENÇÃO DO IMPOSTO DE RENDA do Presidente Lula (PT-SP)",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Vídeo de Lula levando ovada em Portugal é falso e foi feito com IA",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/04/24/falso-video-lula-ovada-expulso-portugal.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Prisão de Lula é questão de tempo assim como foi com seu amigo Maduro",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "Trump não ameaçou prender Lula e libertar Bolsonaro; dublagem é falsa",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/04/08/falso-video-trump-lula-presidiario-libertar-bolsonaro.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "\"Exclusivo. Nordeste solta a mão de Lula e abraça Flávio Bolsonaro como solução\"",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "É falsa capa da Veja sobre Nordeste 'soltar' Lula e 'abraçar' Flávio",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/03/26/falso-capa-revista-veja-nordeste-solta-lula-abraca-flavio-bolsonaro.ghtm",
+   "titulo": "Flávio Bolsonaro não disse que revogará isenção do IR se ganhar eleição",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/04/22/falso-flavio-bolsonaro-revogar-isencao-ir.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -11309,13 +11389,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Trump humilha Lula em coletiva de imprensa na Casa Branca",
-   "quem_disse": "Boato de internet",
+   "afirmacao": "Trump manda a secretaria dele rasgar o documento que o presidente Lula mandou pra ele assinar e foi aplaudido de pé pelo seu povo",
+   "quem_disse": "boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Trump não 'humilhou' Lula na Casa Branca; áudio foi alterado por IA",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/03/25/falso-trump-humilhou-lula-casa-branca.ghtm",
+   "titulo": "É falos que Trump não mandou secretária rasgar documento de Lula",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/03/30/falso-secretaria-trump-rasga-papel-lula-nancy-pelosi.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -11499,27 +11579,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Reportagem de Caco Barcellos mostra ligação de Flávio Bolsonaro com compra de votos",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "Post usa reportagem antiga e sugere ligação de Flávio com compra de votos",
-   "url": "https://noticias.uol.com.br/comprova/ultimas-noticias/2026/10/23/post-usa-reportagem-antiga-e-sugere-ligacao-de-flavio-com-compra-de-votos.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Flávio Bolsonaro"
-   ],
-   "candidatos": [
-    "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Mulher loira esteve ao lado de Flávio em registros de atos políticos",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -11541,13 +11600,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Áudio de coordenador de campanha de Flávio, falando que o candidato está planejando um golpe e cortes, foi vazado",
+   "afirmacao": "Reportagem de Caco Barcellos mostra ligação de Flávio Bolsonaro com compra de votos",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "É falso que áudio de coordenador de Flávio Bolsonaro vazou nas redes",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/22/falso-desinformacao-audio-coordenador-campanha-flavio-golpe-cortes.ghtm",
+   "titulo": "Post usa reportagem antiga e sugere ligação de Flávio com compra de votos",
+   "url": "https://noticias.uol.com.br/comprova/ultimas-noticias/2026/10/23/post-usa-reportagem-antiga-e-sugere-ligacao-de-flavio-com-compra-de-votos.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -11583,13 +11642,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Flavio Bolsonaro planeja aumentar idade mínima de aposentadoria para 70 anos",
+   "afirmacao": "Áudio de coordenador de campanha de Flávio, falando que o candidato está planejando um golpe e cortes, foi vazado",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "O Globo não noticiou que Flávio planeja aumentar idade para aposentadoria",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/21/e-falso-que-flavio-bolsonaro-planeje-aumentar-idade-minima-de-aposentadoria.ghtm",
+   "titulo": "É falso que áudio de coordenador de Flávio Bolsonaro vazou nas redes",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/22/falso-desinformacao-audio-coordenador-campanha-flavio-golpe-cortes.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -11611,6 +11670,27 @@
    "site": "noticias.uol.com.br",
    "titulo": "Vídeo é do Círio de Nazaré, não de ato em apoio a Flávio Bolsonaro",
    "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/21/video-e-do-cirio-de-nazare-nao-de-ato-em-apoio-a-flavio-bolsonaro.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Flávio Bolsonaro"
+   ],
+   "candidatos": [
+    "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Flavio Bolsonaro planeja aumentar idade mínima de aposentadoria para 70 anos",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "O Globo não noticiou que Flávio planeja aumentar idade para aposentadoria",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/21/e-falso-que-flavio-bolsonaro-planeje-aumentar-idade-minima-de-aposentadoria.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -11709,13 +11789,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Polícia descobre compra de votos para Flávio Bolsonaro em vários estados do norte e nordeste; R$ 27 milhões restantes são apreendidos",
+   "afirmacao": "Flávio Bolsonaro ganhou no 1º turno com 54,98%",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Flávio Bolsonaro não foi alvo de operação da PF por compra de votos",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/08/flavio-bolsonaro-nao-foi-alvo-de-operacao-da-pf-por-compra-de-votos.ghtm",
+   "titulo": "Posts usam cálculo incorreto para dizer que Flávio foi eleito no 1º turno",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/08/falso-flavio-bolsonaro-venceu-eleicao-1o-turno.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -11730,13 +11810,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Flávio Bolsonaro ganhou no 1º turno com 54,98%",
+   "afirmacao": "Polícia descobre compra de votos para Flávio Bolsonaro em vários estados do norte e nordeste; R$ 27 milhões restantes são apreendidos",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Posts usam cálculo incorreto para dizer que Flávio foi eleito no 1º turno",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/08/falso-flavio-bolsonaro-venceu-eleicao-1o-turno.ghtm",
+   "titulo": "Flávio Bolsonaro não foi alvo de operação da PF por compra de votos",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/10/08/flavio-bolsonaro-nao-foi-alvo-de-operacao-da-pf-por-compra-de-votos.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -11877,13 +11957,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Flávio Bolsonaro usa camisa com frase ofensiva contra nordestinos",
+   "afirmacao": "Ato de Flávio Bolsonaro no Recife reúne multidão",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Montagem de Flávio com camisa ofensiva a nordestinos volta a circular",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/25/falso-imagem-flavio-bolsonaro-camisa-ofensa-nordestinos.ghtm",
+   "titulo": "Vídeo é de multidão em show na PB, e não ato de Flávio Bolsonaro no Recife",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/25/video-mostra-show-na-paraiba-nao-ato-de-flavio-bolsonaro.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -11898,13 +11978,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Ato de Flávio Bolsonaro no Recife reúne multidão",
+   "afirmacao": "Flávio Bolsonaro usa camisa com frase ofensiva contra nordestinos",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Vídeo é de multidão em show na PB, e não ato de Flávio Bolsonaro no Recife",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/25/video-mostra-show-na-paraiba-nao-ato-de-flavio-bolsonaro.ghtm",
+   "titulo": "Montagem de Flávio com camisa ofensiva a nordestinos volta a circular",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/09/25/falso-imagem-flavio-bolsonaro-camisa-ofensa-nordestinos.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -12045,15 +12125,15 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Flávio Bolsonaro não poderia registrar no Tribunal Superior Eleitoral sua candidatura à presidência pelo Partido Liberal (PL) por estar filiado ao Missão",
-   "quem_disse": "Boato de internet",
+   "afirmacao": "Mulher diz que gastou R$ 626 no supermercado sem comprar carnes",
+   "quem_disse": "Flávio Bolsonaro",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Flávio foi filiado ao Missão, mas conseguiu registrar candidatura pelo PL",
-   "url": "https://noticias.uol.com.br/comprova/ultimas-noticias/2026/08/20/candidatura-tse-pl-flavio-bolsonaro-filiacao-missao.ghtm",
+   "titulo": "Flávio compartilha vídeo com informação falsa sobre compras em mercado",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/08/17/nota-fiscal-mostra-varios-tipos-de-carne-em-video-viral-de-compra-de-r-600.ghtm",
    "data_checagem": null,
-   "rotulo": "Enganoso",
+   "rotulo": "Falso",
    "idioma": "pt",
    "consulta": [
     "Flávio Bolsonaro"
@@ -12062,17 +12142,17 @@
     "Flávio Bolsonaro"
    ],
    "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": "Flávio Bolsonaro"
   },
   {
-   "afirmacao": "Foto de Flávio Bolsonaro ao lado de Sicário é montagem feita por IA",
+   "afirmacao": "Flávio Bolsonaro insinua que empresa venezuelana forneceu urnas eletrônicas ao Brasil",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "UOL Notícias",
    "site": "noticias.uol.com.br",
-   "titulo": "Imagem de Flávio ao lado de apoiador é IA; foto com Sicário é verdadeira",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/07/23/falso-foto-flavio-bolsonaro-sicario-montagem.ghtm",
+   "titulo": "Urnas eletrônicas usadas no Brasil não foram fabricadas pela Smartmatic",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/07/22/falso-flavio-bolsonaro-smartmatic-urnas-eletronicas-brasil.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -12341,28 +12421,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Em evento na cidade de Porto Alegre (RS), o Senador Flávio Bolsonaro (PL-RJ) afirmou que pretende REVOGAR A ISENÇÃO DO IMPOSTO DE RENDA do Presidente Lula (PT-SP)",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "titulo": "Flávio Bolsonaro não disse que revogará isenção do IR se ganhar eleição",
-   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/04/22/falso-flavio-bolsonaro-revogar-isencao-ir.ghtm",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Flávio Bolsonaro"
-   ],
-   "candidatos": [
-    "Lula",
-    "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Flávio Bolsonaro diz: \"O Sistema Único de Saúde (SUS) será privatizado no mesmo dia em que eu tomar posse\"",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -12398,6 +12456,28 @@
     "Flávio Bolsonaro"
    ],
    "candidatos": [
+    "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "\"Exclusivo. Nordeste solta a mão de Lula e abraça Flávio Bolsonaro como solução\"",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "titulo": "É falsa capa da Veja sobre Nordeste 'soltar' Lula e 'abraçar' Flávio",
+   "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/03/26/falso-capa-revista-veja-nordeste-solta-lula-abraca-flavio-bolsonaro.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Flávio Bolsonaro"
+   ],
+   "candidatos": [
+    "Lula",
     "Flávio Bolsonaro"
    ],
    "desde_o_debate": false,
@@ -12571,27 +12651,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Filmagem exibe Lula dizendo que PT \"quebrou o país\" e defendendo o corte de benefícios sociais",
-   "quem_disse": "Redes Sociais",
-   "data_afirmacao": "2026-12-15",
-   "agencia": "Estadão",
-   "site": "estadao.com.br",
-   "titulo": "Vídeo em que Lula diz que Estados estão ‘quebrados’ é de 2016",
-   "url": "https://www.estadao.com.br/estadao-verifica/video-lula-estados-quebrados-2016/",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Futuro ministro da Fazenda defende aumentar idade da aposentadoria para 67 anos e governo Lula já debate alteração",
    "quem_disse": "Boatos de redes sociais",
    "data_afirmacao": "2026-12-15",
@@ -12610,6 +12669,27 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Filmagem exibe Lula dizendo que PT \"quebrou o país\" e defendendo o corte de benefícios sociais",
+   "quem_disse": "Redes Sociais",
+   "data_afirmacao": "2026-12-15",
+   "agencia": "Estadão",
+   "site": "estadao.com.br",
+   "titulo": "Vídeo em que Lula diz que Estados estão ‘quebrados’ é de 2016",
+   "url": "https://www.estadao.com.br/estadao-verifica/video-lula-estados-quebrados-2016/",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -12823,6 +12903,27 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Lula disse que Lulinha irá fiscalizar as entregas do governo",
+   "quem_disse": "Boato nas redes sociais",
+   "data_afirmacao": "2026-11-12",
+   "agencia": "Estadão",
+   "site": "estadao.com.br",
+   "titulo": "Ao dizer que Lulinha fiscalizará ações do governo, presidente se referiu a si mesmo, e não ao filho",
+   "url": "https://www.estadao.com.br/estadao-verifica/lula-nao-disse-que-lulinha-fiscalizara-entregas-do-governo/",
+   "data_checagem": null,
+   "rotulo": "Enganoso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Urnas eletrônicas desviaram votos de Flávio para Lula",
    "quem_disse": "Redes Sociais",
    "data_afirmacao": "2026-11-12",
@@ -12844,27 +12945,6 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Lula disse que Lulinha irá fiscalizar as entregas do governo",
-   "quem_disse": "Boato nas redes sociais",
-   "data_afirmacao": "2026-11-12",
-   "agencia": "Estadão",
-   "site": "estadao.com.br",
-   "titulo": "Ao dizer que Lulinha fiscalizará ações do governo, presidente se referiu a si mesmo, e não ao filho",
-   "url": "https://www.estadao.com.br/estadao-verifica/lula-nao-disse-que-lulinha-fiscalizara-entregas-do-governo/",
-   "data_checagem": null,
-   "rotulo": "Enganoso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
    "dito_pelo_candidato": null
   },
   {
@@ -12954,13 +13034,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Os R$5 mil prometidos pelo presidente Luiz Inácio Lula da Silva para microempreendedores individuais (MEls) podem cair para apenas R$363.",
-   "quem_disse": "Boatos em redes sociais.",
+   "afirmacao": "Reportagem mostra que governo Lula anunciou corte de R$6 bi na Saúde e Educação.",
+   "quem_disse": "Boato nas redes sociais",
    "data_afirmacao": "2026-11-03",
    "agencia": "Estadão",
    "site": "estadao.com.br",
-   "titulo": "Não é verdade que os R$ 5 mil prometidos para Pix MEI podem cair para R$ 363",
-   "url": "https://www.estadao.com.br/estadao-verifica/enganoso-5-mil-prometidos-pix-mei-cair-363/",
+   "titulo": "Governo não anunciou corte de R$ 6 bilhões em Saúde e Educação; contenção de gastos ocorreu em 2024",
+   "url": "https://www.estadao.com.br/estadao-verifica/governo-nao-anunciou-corte-de-r6-bi-na-saude-e-educacao/",
    "data_checagem": null,
    "rotulo": "Enganoso",
    "idioma": "pt",
@@ -12975,13 +13055,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Reportagem mostra que governo Lula anunciou corte de R$6 bi na Saúde e Educação.",
-   "quem_disse": "Boato nas redes sociais",
+   "afirmacao": "Os R$5 mil prometidos pelo presidente Luiz Inácio Lula da Silva para microempreendedores individuais (MEls) podem cair para apenas R$363.",
+   "quem_disse": "Boatos em redes sociais.",
    "data_afirmacao": "2026-11-03",
    "agencia": "Estadão",
    "site": "estadao.com.br",
-   "titulo": "Governo não anunciou corte de R$ 6 bilhões em Saúde e Educação; contenção de gastos ocorreu em 2024",
-   "url": "https://www.estadao.com.br/estadao-verifica/governo-nao-anunciou-corte-de-r6-bi-na-saude-e-educacao/",
+   "titulo": "Não é verdade que os R$ 5 mil prometidos para Pix MEI podem cair para R$ 363",
+   "url": "https://www.estadao.com.br/estadao-verifica/enganoso-5-mil-prometidos-pix-mei-cair-363/",
    "data_checagem": null,
    "rotulo": "Enganoso",
    "idioma": "pt",
@@ -13038,13 +13118,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Vídeo mostra presídio comemorando reeleição de Lula",
-   "quem_disse": "Boatos de redes sociais",
+   "afirmacao": "Após eleição, Lula recua sobre escala 6x1 e vai manter modelo para vários setores",
+   "quem_disse": "Boato nas redes sociais",
    "data_afirmacao": "2026-10-28",
    "agencia": "Estadão",
    "site": "estadao.com.br",
-   "titulo": "Nikolas divulga vídeo de presos comemorando gol e sugere que é festa por Lula",
-   "url": "https://www.estadao.com.br/estadao-verifica/presidio-comemora-reeleicao-lula-falso/",
+   "titulo": "É falso que governo Lula tenha recuado sobre fim da escala 6x1",
+   "url": "https://www.estadao.com.br/estadao-verifica/governo-lula-recua-escala-6x1-manter-varios-setores-falso/",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -13080,13 +13160,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Após eleição, Lula recua sobre escala 6x1 e vai manter modelo para vários setores",
-   "quem_disse": "Boato nas redes sociais",
+   "afirmacao": "Vídeo mostra presídio comemorando reeleição de Lula",
+   "quem_disse": "Boatos de redes sociais",
    "data_afirmacao": "2026-10-28",
    "agencia": "Estadão",
    "site": "estadao.com.br",
-   "titulo": "É falso que governo Lula tenha recuado sobre fim da escala 6x1",
-   "url": "https://www.estadao.com.br/estadao-verifica/governo-lula-recua-escala-6x1-manter-varios-setores-falso/",
+   "titulo": "Nikolas divulga vídeo de presos comemorando gol e sugere que é festa por Lula",
+   "url": "https://www.estadao.com.br/estadao-verifica/presidio-comemora-reeleicao-lula-falso/",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -13273,48 +13353,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula sinaliza que quer acabar com o programa do bolsa família, até o fim do seu mandato",
-   "quem_disse": "Boato de redes sociais",
-   "data_afirmacao": "2026-10-14",
-   "agencia": "Estadão",
-   "site": "estadao.com.br",
-   "titulo": "Postagem usa notícia de 2025 para sugerir que Lula pretende acabar com Bolsa Família",
-   "url": "https://www.estadao.com.br/estadao-verifica/postagem-usa-noticia-de-2025-para-sugerir-que-lula-pretende-acabar-com-bolsa-familia/",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Campanha de Lula vira ritual de invocação",
-   "quem_disse": "Redes Sociais",
-   "data_afirmacao": "2026-10-13",
-   "agencia": "Estadão",
-   "site": "estadao.com.br",
-   "titulo": "Vídeo de marcha de religiões afro-brasileiras circula como se fosse de ato pró-Lula na Paulista",
-   "url": "https://www.estadao.com.br/estadao-verifica/video-marcha-religioes-afro-brasileiras-nao-manifestacao-lula/",
-   "data_checagem": null,
-   "rotulo": "Enganoso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Trabalhadora doméstica 'faz o L' de apoio a Lula em apartamento com adesivo de Flávio Bolsonaro",
    "quem_disse": "Boatos em redes sociais",
    "data_afirmacao": "2026-10-14",
@@ -13338,13 +13376,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "PT e a esquerda manipularam com IA foto de ato pró-Bolsonaro para dizer que a Avenida Paulista estava lotada em ato para Lula",
-   "quem_disse": "Boato nas redes sociais",
-   "data_afirmacao": "2026-10-13",
+   "afirmacao": "Lula sinaliza que quer acabar com o programa do bolsa família, até o fim do seu mandato",
+   "quem_disse": "Boato de redes sociais",
+   "data_afirmacao": "2026-10-14",
    "agencia": "Estadão",
    "site": "estadao.com.br",
-   "titulo": "Foto de ato de Lula na Paulista não foi editada a partir de imagem de manifestação bolsonarista",
-   "url": "https://www.estadao.com.br/estadao-verifica/foto-ato-lula-avenida-paulista-editada-com-ia-falso/",
+   "titulo": "Postagem usa notícia de 2025 para sugerir que Lula pretende acabar com Bolsa Família",
+   "url": "https://www.estadao.com.br/estadao-verifica/postagem-usa-noticia-de-2025-para-sugerir-que-lula-pretende-acabar-com-bolsa-familia/",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -13366,6 +13404,27 @@
    "site": "estadao.com.br",
    "titulo": "Imagem de trabalhadora limpando pichação em metrô na Paulista foi criada com inteligência artificial",
    "url": "https://www.estadao.com.br/estadao-verifica/imagem-trabalhadora-limpando-pichacoes-falso-inteligencia-artificial/",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "PT e a esquerda manipularam com IA foto de ato pró-Bolsonaro para dizer que a Avenida Paulista estava lotada em ato para Lula",
+   "quem_disse": "Boato nas redes sociais",
+   "data_afirmacao": "2026-10-13",
+   "agencia": "Estadão",
+   "site": "estadao.com.br",
+   "titulo": "Foto de ato de Lula na Paulista não foi editada a partir de imagem de manifestação bolsonarista",
+   "url": "https://www.estadao.com.br/estadao-verifica/foto-ato-lula-avenida-paulista-editada-com-ia-falso/",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -13550,27 +13609,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula incentivou pedofilia em discurso",
-   "quem_disse": "Redes Sociais",
-   "data_afirmacao": "2026-09-30",
-   "agencia": "Estadão",
-   "site": "estadao.com.br",
-   "titulo": "Lula comentou sobre câncer de próstata em discurso, e não sobre abuso infantil",
-   "url": "https://www.estadao.com.br/estadao-verifica/lula-comentou-cancer-de-prostata-discurso-nao-defendeu-abuso-infantil/",
-   "data_checagem": null,
-   "rotulo": "Enganoso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Lula lidera as pesquisas nos 10 estados mais pobres do País.",
    "quem_disse": "Postagens em redes sociais",
    "data_afirmacao": "2026-09-30",
@@ -13592,15 +13630,15 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Torcida do Flamengo protesta contra Lula após fim das bets",
-   "quem_disse": "Boato de redes sociais",
-   "data_afirmacao": "2026-09-29",
+   "afirmacao": "Lula incentivou pedofilia em discurso",
+   "quem_disse": "Redes Sociais",
+   "data_afirmacao": "2026-09-30",
    "agencia": "Estadão",
    "site": "estadao.com.br",
-   "titulo": "Vídeo não mostra torcida do Flamengo protestando contra Lula, e sim chegando ao Maracanã para jogo",
-   "url": "https://www.estadao.com.br/estadao-verifica/video-nao-mostra-torcida-do-flamengo-protestando-contra-lula-e-sim-chegando-ao-maracana-para-jogo/",
+   "titulo": "Lula comentou sobre câncer de próstata em discurso, e não sobre abuso infantil",
+   "url": "https://www.estadao.com.br/estadao-verifica/lula-comentou-cancer-de-prostata-discurso-nao-defendeu-abuso-infantil/",
    "data_checagem": null,
-   "rotulo": "Falso",
+   "rotulo": "Enganoso",
    "idioma": "pt",
    "consulta": [
     "Lula"
@@ -13609,7 +13647,7 @@
     "Lula"
    ],
    "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
+   "grupo_rotulo": "Enganoso ou fora de contexto",
    "dito_pelo_candidato": null
   },
   {
@@ -13633,6 +13671,27 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Torcida do Flamengo protesta contra Lula após fim das bets",
+   "quem_disse": "Boato de redes sociais",
+   "data_afirmacao": "2026-09-29",
+   "agencia": "Estadão",
+   "site": "estadao.com.br",
+   "titulo": "Vídeo não mostra torcida do Flamengo protestando contra Lula, e sim chegando ao Maracanã para jogo",
+   "url": "https://www.estadao.com.br/estadao-verifica/video-nao-mostra-torcida-do-flamengo-protestando-contra-lula-e-sim-chegando-ao-maracana-para-jogo/",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -13888,27 +13947,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Vídeo mostra multidão de apoio a Lula no 7 de Setembro",
-   "quem_disse": "Redes Sociais",
-   "data_afirmacao": "2026-09-10",
-   "agencia": "Estadão",
-   "site": "estadao.com.br",
-   "titulo": "Vídeo que mostra multidão de apoio a Lula no 7 de Setembro foi feito com inteligência artificial",
-   "url": "https://www.estadao.com.br/estadao-verifica/video-multidao-lula-7-de-setembro-inteligencia-artificial/",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Carro de Lula foi recebido por manifestantes em São José do Rio Preto",
    "quem_disse": "Redes Sociais",
    "data_afirmacao": "2026-09-10",
@@ -13927,6 +13965,27 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Vídeo mostra multidão de apoio a Lula no 7 de Setembro",
+   "quem_disse": "Redes Sociais",
+   "data_afirmacao": "2026-09-10",
+   "agencia": "Estadão",
+   "site": "estadao.com.br",
+   "titulo": "Vídeo que mostra multidão de apoio a Lula no 7 de Setembro foi feito com inteligência artificial",
+   "url": "https://www.estadao.com.br/estadao-verifica/video-multidao-lula-7-de-setembro-inteligencia-artificial/",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -14229,8 +14288,50 @@
    "data_afirmacao": "2026-08-12",
    "agencia": "Estadão",
    "site": "estadao.com.br",
-   "titulo": "Lula não teve uma perna amputada; postagem com alegação falsa ...",
+   "titulo": "Lula não teve uma perna amputada; postagem com alegação falsa usa imagens manipuladas",
    "url": "https://www.estadao.com.br/estadao-verifica/lula-nao-teve-uma-perna-amputada-postagem-com-alegacao-falsa-usa-imagens-manipuladas/",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "MST disse que o governo Lula é o pior da história",
+   "quem_disse": "Boato nas redes sociais",
+   "data_afirmacao": "2026-08-06",
+   "agencia": "Estadão",
+   "site": "estadao.com.br",
+   "titulo": "Líder do MST criticou o terceiro mandato de Lula, mas não o classificou como ‘o pior da história’",
+   "url": "https://www.estadao.com.br/estadao-verifica/lider-mst-lula-pior-historia/",
+   "data_checagem": null,
+   "rotulo": "Enganoso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Governo Lula planejou assassinato de Javier Milei durante visita ao Brasil",
+   "quem_disse": "Redes Sociais",
+   "data_afirmacao": "2026-07-28",
+   "agencia": "Estadão",
+   "site": "estadao.com.br",
+   "titulo": "Vídeo de tom conspiratório cita falsa tentativa de assassinato de Milei no Brasil",
+   "url": "https://www.estadao.com.br/estadao-verifica/falso-video-sem-provas-tentativa-assassinado-milei-brasil/",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -14287,15 +14388,15 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Prefeito de Campos dos Goytacazes cobriu logomarca do governo Lula em obra do governo para ocultar quem financiou projeto",
-   "quem_disse": "Boato nas redes sociais",
-   "data_afirmacao": "2026-07-17",
+   "afirmacao": "Subido para 33 milhões os brasileiros que passam fome no governo Lula",
+   "quem_disse": "Redes Sociais",
+   "data_afirmacao": "2026-07-13",
    "agencia": "Estadão",
    "site": "estadao.com.br",
-   "titulo": "Placa de obra federal em Campos dos Goytacazes foi coberta por causa da legislação eleitoral",
-   "url": "https://www.estadao.com.br/estadao-verifica/prefeitura-esconde-logomarca-do-governo-lula-em-placa-de-obra-campos-goytacazes-enganoso/",
+   "titulo": "Reportagem do ‘Jornal Nacional’ sobre aumento da fome é de 2022, não de agora",
+   "url": "https://www.estadao.com.br/estadao-verifica/e-falso-que-no-governo-lula-tenha-subido-para-33-milhoes-os-brasileiros-que-passam-fome/",
    "data_checagem": null,
-   "rotulo": "Enganoso",
+   "rotulo": "Falso",
    "idioma": "pt",
    "consulta": [
     "Lula"
@@ -14304,7 +14405,7 @@
     "Lula"
    ],
    "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
+   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -14350,27 +14451,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula é preso após ser fotografado destruindo provas de crimes em uma lareira",
-   "quem_disse": "Boato nas redes sociais",
-   "data_afirmacao": "2026-05-29",
-   "agencia": "Estadão",
-   "site": "estadao.com.br",
-   "titulo": "Falso vídeo feito com inteligência artificial mostra Lula sendo preso ao queimar provas",
-   "url": "https://www.estadao.com.br/estadao-verifica/video-ia-lula-destruindo-provas-fotografia-preso-falso/",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Lula foi o que mais gastou em viagens na história do mundo",
    "quem_disse": "pessoa ou perfil (nome omitido pelo Atlas)",
    "data_afirmacao": "2026-05-25",
@@ -14389,6 +14469,27 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Lula recebeu mala com dinheiro de Daniel Vorcaro",
+   "quem_disse": "pessoa ou perfil (nome omitido pelo Atlas)",
+   "data_afirmacao": "2026-05-22",
+   "agencia": "Estadão",
+   "site": "estadao.com.br",
+   "titulo": "É falso que PF tenha encontrado mala de dinheiro com Lula em operação do caso Master",
+   "url": "https://www.estadao.com.br/estadao-verifica/lula-mala-dinheiro-master-pf-falso/",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -14481,7 +14582,7 @@
    "data_afirmacao": "2026-04-24",
    "agencia": "Estadão",
    "site": "estadao.com.br",
-   "titulo": "Imagens de Lula recebendo ‘chuva de ovos’ em Portugal foram criadas com IA",
+   "titulo": "Imagens de Lula recebendo 'chuva de ovos' em Portugal foram ...",
    "url": "https://www.estadao.com.br/estadao-verifica/lula-ovada-em-portugal-falso-inteligencia-artificial/",
    "data_checagem": null,
    "rotulo": "Falso",
@@ -14523,7 +14624,7 @@
    "data_afirmacao": "2026-04-16",
    "agencia": "Estadão",
    "site": "estadao.com.br",
-   "titulo": "Lula não disse em discurso que mulher tem que ficar em casa para dar jantar aos filhos e marido",
+   "titulo": "Lula não disse em discurso que mulher tem que ficar em casa para ...",
    "url": "https://www.estadao.com.br/estadao-verifica/enganoso-lula-mulher-ficar-casa-jantar-filhos-marido/",
    "data_checagem": null,
    "rotulo": "Enganoso",
@@ -14544,7 +14645,7 @@
    "data_afirmacao": "2026-04-08",
    "agencia": "Estadão",
    "site": "estadao.com.br",
-   "titulo": "Governo Lula destinou R$ 15 bilhões a empresas brasileiras, não do Oriente Médio",
+   "titulo": "Governo Lula destinou R$ 15 bilhões a empresas brasileiras, não ...",
    "url": "https://www.estadao.com.br/estadao-verifica/lula-15-bilhoes-empresas-oriente-medio/",
    "data_checagem": null,
    "rotulo": "Falso",
@@ -14599,50 +14700,6 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Áudio grampeado de Lula exige prisão e inelegibilidade de Flávio Bolsonaro antes das eleições",
-   "quem_disse": "Redes Sociais",
-   "data_afirmacao": "2026-03-25",
-   "agencia": "Estadão",
-   "site": "estadao.com.br",
-   "titulo": "É falso áudio atribuído a Lula exigindo prisão de Flávio Bolsonaro ...",
-   "url": "https://www.estadao.com.br/estadao-verifica/audio-falso-lula-prisao-flavio-bolsonaro-eleicoes/",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Flávio Bolsonaro",
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula",
-    "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
-   "afirmacao": "Lula disse que, se for reeleito, não deixará que ninguém lave dinheiro no Brasil",
-   "quem_disse": "Redes Sociais",
-   "data_afirmacao": "2026-03-24",
-   "agencia": "Estadão",
-   "site": "estadao.com.br",
-   "titulo": "É falsa declaração atribuída a Lula sobre lavagem de dinheiro",
-   "url": "https://www.estadao.com.br/estadao-verifica/falso-declaracao-lula-fim-lavagem-de-dinheiro/",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -14855,27 +14912,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Porcentagem de Flávio diminiui entre 21,96% e 24,95% da apuração mesmo ele tendo tido mais votos que os outros candidatos",
-   "quem_disse": "Redes Sociais",
-   "data_afirmacao": "2026-10-09",
-   "agencia": "Estadão",
-   "site": "estadao.com.br",
-   "titulo": "Vídeo enganoso desconsidera matemática básica ao levantar suspeita sobre apuração",
-   "url": "https://www.estadao.com.br/estadao-verifica/queda-porcentagem-flavio-bolsonaro-apuracao-nao-e-erro/",
-   "data_checagem": null,
-   "rotulo": "Enganoso",
-   "idioma": "pt",
-   "consulta": [
-    "Flávio Bolsonaro"
-   ],
-   "candidatos": [
-    "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Flávio Bolsonaro diz que vai cortar aposentadorias, 13º salário e programa Pé-de-Meia",
    "quem_disse": "Postagens em redes sociais",
    "data_afirmacao": "2026-10-09",
@@ -14894,6 +14930,27 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Porcentagem de Flávio diminiui entre 21,96% e 24,95% da apuração mesmo ele tendo tido mais votos que os outros candidatos",
+   "quem_disse": "Redes Sociais",
+   "data_afirmacao": "2026-10-09",
+   "agencia": "Estadão",
+   "site": "estadao.com.br",
+   "titulo": "Vídeo enganoso desconsidera matemática básica ao levantar suspeita sobre apuração",
+   "url": "https://www.estadao.com.br/estadao-verifica/queda-porcentagem-flavio-bolsonaro-apuracao-nao-e-erro/",
+   "data_checagem": null,
+   "rotulo": "Enganoso",
+   "idioma": "pt",
+   "consulta": [
+    "Flávio Bolsonaro"
+   ],
+   "candidatos": [
+    "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Enganoso ou fora de contexto",
    "dito_pelo_candidato": null
   },
   {
@@ -15025,7 +15082,7 @@
    "data_afirmacao": "2026-08-21",
    "agencia": "Estadão",
    "site": "estadao.com.br",
-   "titulo": "Flávio Bolsonaro não disse que Nordeste ‘pode se tornar’ desenvolvido daqui a 30 ou 40 anos",
+   "titulo": "Flávio Bolsonaro não disse que Nordeste 'pode se tornar ...",
    "url": "https://www.estadao.com.br/estadao-verifica/flavio-bolsonaro-nao-disse-que-nordeste-pode-se-tornar-desenvolvido-daqui-a-30-ou-40-anos/",
    "data_checagem": null,
    "rotulo": "Enganoso",
@@ -15065,7 +15122,7 @@
    "data_afirmacao": "2026-08-12",
    "agencia": "Estadão",
    "site": "estadao.com.br",
-   "titulo": "Suposta pesquisa com Flávio Bolsonaro à frente de Lula é enquete ...",
+   "titulo": "Suposta pesquisa com Flávio Bolsonaro à frente de Lula é enquete feita por blog de caminhoneiros",
    "url": "https://www.estadao.com.br/estadao-verifica/vantagem-de-flavio-bolsonaro-sobre-lula-nao-e-resultado-de-pesquisa-mas-de-enquete-feita-por-blog/",
    "data_checagem": null,
    "rotulo": "Enganoso",
@@ -15335,6 +15392,28 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Áudio grampeado de Lula exige prisão e inelegibilidade de Flávio Bolsonaro antes das eleições",
+   "quem_disse": "Redes Sociais",
+   "data_afirmacao": "2026-03-25",
+   "agencia": "Estadão",
+   "site": "estadao.com.br",
+   "titulo": "É falso áudio atribuído a Lula exigindo prisão de Flávio Bolsonaro antes das eleições",
+   "url": "https://www.estadao.com.br/estadao-verifica/audio-falso-lula-prisao-flavio-bolsonaro-eleicoes/",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Flávio Bolsonaro"
+   ],
+   "candidatos": [
+    "Lula",
+    "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Foto de Flávio Bolsonaro e Daniel Vorcaro se abraçando",
    "quem_disse": "Redes Sociais",
    "data_afirmacao": "2026-03-23",
@@ -15514,6 +15593,25 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Um mesmo título eleitoral aparece associado à atuação de mesários em municípios distantes.",
+   "quem_disse": "Boato nas redes sociais",
+   "data_afirmacao": "2026-11-30",
+   "agencia": "Estadão",
+   "site": "estadao.com.br",
+   "titulo": "Erros de digitação explicam registro de mesmo título de eleitor de ...",
+   "url": "https://www.estadao.com.br/estadao-verifica/erros-de-digitacao-explicam-registro-de-mesmo-titulo-de-eleitor-de-mesarios-em-cidades-distantes/",
+   "data_checagem": null,
+   "rotulo": "Enganoso",
+   "idioma": "pt",
+   "consulta": [
+    "urna eletrônica"
+   ],
+   "candidatos": [],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Eleitor em Angra dos Reis não conseguiu votar em deputado estadual porque a urna eletrônica pulou o cargo",
    "quem_disse": "Boatos de redes sociais",
    "data_afirmacao": "2026-10-14",
@@ -15609,13 +15707,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "12 países não reconhecem vitória de Lula",
+   "afirmacao": "Governo Lula cancela Pé-de-Meia Universitário por falta de verba",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "BOL - UOL",
    "site": "bol.uol.com.br",
-   "titulo": "É falso que grupo de 12 países não reconheceu reeleição de Lula",
-   "url": "https://www.bol.uol.com.br/noticias/2026/12/18/e-falso-que-grupo-de-12-paises-nao-reconheceu-reeleicao-de-lula.ghtm?t=%7Bseek_to_second_number%7D",
+   "titulo": "Governo Lula não cancelou Pé-de-Meia Universitário",
+   "url": "https://www.bol.uol.com.br/noticias/2026/12/18/governo-lula-nao-cancelou-pe-de-meia-universitario.ghtm?t=%7Bseek_to_second_number%7D",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -15630,13 +15728,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Governo Lula cancela Pé-de-Meia Universitário por falta de verba",
+   "afirmacao": "12 países não reconhecem vitória de Lula",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "BOL - UOL",
    "site": "bol.uol.com.br",
-   "titulo": "Governo Lula não cancelou Pé-de-Meia Universitário",
-   "url": "https://www.bol.uol.com.br/noticias/2026/12/18/governo-lula-nao-cancelou-pe-de-meia-universitario.ghtm?t=%7Bseek_to_second_number%7D",
+   "titulo": "É falso que grupo de 12 países não reconheceu reeleição de Lula",
+   "url": "https://www.bol.uol.com.br/noticias/2026/12/18/e-falso-que-grupo-de-12-paises-nao-reconheceu-reeleicao-de-lula.ghtm?t=%7Bseek_to_second_number%7D",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -15840,27 +15938,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Lula é alvo de protesto no grande prêmio de F1 em Interlagos",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "BOL - UOL",
-   "site": "bol.uol.com.br",
-   "titulo": "Vídeo de protesto contra Lula no GP de São Paulo da Fórmula 1 é de 2022",
-   "url": "https://www.bol.uol.com.br/noticias/2026/11/09/desinformacao-enganoso-video-protesto-lula-gp-f1-sp-2022.ghtm?t=%7Bseek_to_second_number%7D",
-   "data_checagem": null,
-   "rotulo": "Distorcido",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Enganoso ou fora de contexto",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Governo Lula recuou no fim da escala 6x1 e mantém jornada para determinados setores",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -16012,27 +16089,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Presidente do Paraguai agradece a Lula na ONU por fuga de empresas para o país",
-   "quem_disse": "Boato de internet",
-   "data_afirmacao": null,
-   "agencia": "BOL - UOL",
-   "site": "bol.uol.com.br",
-   "titulo": "Presidente do Paraguai não agradeceu a Lula na ONU por 'fuga' de empresas",
-   "url": "https://www.bol.uol.com.br/noticias/2026/09/30/falso-presidente-paraguai-agradece-lula-fuga-empresas.ghtm?t=%7Bseek_to_second_number%7D",
-   "data_checagem": null,
-   "rotulo": "Falso",
-   "idioma": "pt",
-   "consulta": [
-    "Lula"
-   ],
-   "candidatos": [
-    "Lula"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Falso",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Renan Santos anuncia apoio a Lula no segundo turno da eleição",
    "quem_disse": "Boato de internet",
    "data_afirmacao": "2026-09-29",
@@ -16072,6 +16128,27 @@
    ],
    "desde_o_debate": false,
    "grupo_rotulo": "Enganoso ou fora de contexto",
+   "dito_pelo_candidato": null
+  },
+  {
+   "afirmacao": "Lula recebeu transferência de R$ 300 milhões de Vorcaro",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "BOL - UOL",
+   "site": "bol.uol.com.br",
+   "titulo": "Documentos do caso Master não mostram que Lula recebeu R$ 300 mi de Vorcaro",
+   "url": "https://www.bol.uol.com.br/noticias/2026/09/23/falso-lula-recebeu-300-milhoes-vorcaro.ghtm",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Lula"
+   ],
+   "candidatos": [
+    "Lula"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
    "dito_pelo_candidato": null
   },
   {
@@ -16181,6 +16258,27 @@
    "dito_pelo_candidato": null
   },
   {
+   "afirmacao": "Ato de Flávio Bolsonaro no Recife reúne multidão",
+   "quem_disse": "Boato de internet",
+   "data_afirmacao": null,
+   "agencia": "BOL - UOL",
+   "site": "bol.uol.com.br",
+   "titulo": "Vídeo é de multidão em show na PB, e não ato de Flávio Bolsonaro no Recife",
+   "url": "https://www.bol.uol.com.br/noticias/2026/09/25/video-mostra-show-na-paraiba-nao-ato-de-flavio-bolsonaro.ghtm?t=%7Bseek_to_second_number%7D",
+   "data_checagem": null,
+   "rotulo": "Falso",
+   "idioma": "pt",
+   "consulta": [
+    "Flávio Bolsonaro"
+   ],
+   "candidatos": [
+    "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Falso",
+   "dito_pelo_candidato": null
+  },
+  {
    "afirmacao": "Flávio Bolsonaro usa camisa com frase ofensiva contra nordestinos",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
@@ -16202,13 +16300,13 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Ato de Flávio Bolsonaro no Recife reúne multidão",
+   "afirmacao": "Foto de Flávio Bolsonaro e Vorcaro de sunga na piscina",
    "quem_disse": "Boato de internet",
    "data_afirmacao": null,
    "agencia": "BOL - UOL",
    "site": "bol.uol.com.br",
-   "titulo": "Vídeo é de multidão em show na PB, e não ato de Flávio Bolsonaro no Recife",
-   "url": "https://www.bol.uol.com.br/noticias/2026/09/25/video-mostra-show-na-paraiba-nao-ato-de-flavio-bolsonaro.ghtm?t=%7Bseek_to_second_number%7D",
+   "titulo": "Imagem de Flávio Bolsonaro abraçado a Vorcaro é falsa e criada por IA",
+   "url": "https://www.bol.uol.com.br/noticias/2026/03/25/falso-imagem-vorcaro-flavio-bolsonaro-abraco-ia.ghtm",
    "data_checagem": null,
    "rotulo": "Falso",
    "idioma": "pt",
@@ -16265,27 +16363,6 @@
    "dito_pelo_candidato": null
   },
   {
-   "afirmacao": "Minutagem 12:25 à 13:08: “Tem mais ou menos um mês que toda a equipe de comunicação da campanha do Flávio Bolsonaro foi substituída exatamente por causa disso.",
-   "quem_disse": "pessoa ou perfil (nome omitido pelo Atlas)",
-   "data_afirmacao": "2026-07-03",
-   "agencia": "AletheiaFact.org",
-   "site": "aletheiafact.org",
-   "titulo": "Minutagem 12:25 à 13:08: “Tem mais ou menos um",
-   "url": "https://aletheiafact.org/personality/lauro-jardim/claim/conflitos-sobre-os-motivos-da-troca-na-equipe-de-comunicacao-de-flavio-bolsonaro/sentence/d67d9723610867908324dbaa580c64db",
-   "data_checagem": null,
-   "rotulo": "Discutível",
-   "idioma": "pt",
-   "consulta": [
-    "Flávio Bolsonaro"
-   ],
-   "candidatos": [
-    "Flávio Bolsonaro"
-   ],
-   "desde_o_debate": false,
-   "grupo_rotulo": "Outros ou sem rótulo",
-   "dito_pelo_candidato": null
-  },
-  {
    "afirmacao": "Inclusive, utilizando uma documentação do próprio Serviço de Inteligência americano, a CIA, apontando sobre a possibilidade de vulnerabilidade do sistema eletrônico de votação\", disse Flávio.",
    "quem_disse": "Flávio Bolsonaro",
    "data_afirmacao": "2026-07-21",
@@ -16305,6 +16382,27 @@
    "desde_o_debate": false,
    "grupo_rotulo": "Falso",
    "dito_pelo_candidato": "Flávio Bolsonaro"
+  },
+  {
+   "afirmacao": "Minutagem 12:25 à 13:08: “Tem mais ou menos um mês que toda a equipe de comunicação da campanha do Flávio Bolsonaro foi substituída exatamente por causa disso.",
+   "quem_disse": "pessoa ou perfil (nome omitido pelo Atlas)",
+   "data_afirmacao": "2026-07-03",
+   "agencia": "AletheiaFact.org",
+   "site": "aletheiafact.org",
+   "titulo": "Minutagem 12:25 à 13:08: “Tem mais ou menos um",
+   "url": "https://aletheiafact.org/personality/lauro-jardim/claim/conflitos-sobre-os-motivos-da-troca-na-equipe-de-comunicacao-de-flavio-bolsonaro/sentence/d67d9723610867908324dbaa580c64db",
+   "data_checagem": null,
+   "rotulo": "Discutível",
+   "idioma": "pt",
+   "consulta": [
+    "Flávio Bolsonaro"
+   ],
+   "candidatos": [
+    "Flávio Bolsonaro"
+   ],
+   "desde_o_debate": false,
+   "grupo_rotulo": "Outros ou sem rótulo",
+   "dito_pelo_candidato": null
   }
  ]
 }
