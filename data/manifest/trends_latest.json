@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stage": "coleta-trends",
-  "run_started_utc": "2026-12-25T17:56:50Z",
+  "run_started_utc": "2026-12-26T03:21:14Z",
   "config": {
     "nota": "Até 5 itens por grupo. Itens com 'busca' usam o TÓPICO do Trends (entidade), escolhido pelo tipo; texto simples usa a palavra solta (ambígua). Valores só são comparáveis dentro do mesmo grupo e período. Renan Santos não tem entidade no Trends (só 'Assunto' genérico, em 15/10/2026): entra como palavra.",
     "geo": "BR",
@@ -166,9 +166,9 @@
       "periodo": "now 1-d",
       "janela_trends": "now 1-d",
       "geo": "BR",
-      "serie_pontos": 181,
+      "serie_pontos": 180,
       "uf_linhas": 27,
-      "relacionados_linhas": 12,
+      "relacionados_linhas": 33,
       "status": "ok"
     },
     {
@@ -198,7 +198,7 @@
       "geo": "BR",
       "serie_pontos": 169,
       "uf_linhas": 27,
-      "relacionados_linhas": 13,
+      "relacionados_linhas": 51,
       "status": "ok"
     },
     {
@@ -257,7 +257,7 @@
       "geo": "BR",
       "serie_pontos": 98,
       "uf_linhas": 27,
-      "relacionados_linhas": 13,
+      "relacionados_linhas": 12,
       "status": "ok"
     },
     {
@@ -283,11 +283,11 @@
         }
       ],
       "periodo": "campanha_e_depois",
-      "janela_trends": "2026-07-20 2026-12-25",
+      "janela_trends": "2026-07-20 2026-12-26",
       "geo": "BR",
-      "serie_pontos": 159,
+      "serie_pontos": 160,
       "uf_linhas": 27,
-      "relacionados_linhas": 15,
+      "relacionados_linhas": 19,
       "status": "ok"
     },
     {
@@ -311,7 +311,7 @@
       "periodo": "now 1-d",
       "janela_trends": "now 1-d",
       "geo": "BR",
-      "serie_pontos": 180,
+      "serie_pontos": 181,
       "uf_linhas": 27,
       "status": "ok"
     },
@@ -336,7 +336,7 @@
       "periodo": "now 7-d",
       "janela_trends": "now 7-d",
       "geo": "BR",
-      "serie_pontos": 168,
+      "serie_pontos": 169,
       "uf_linhas": 27,
       "status": "ok"
     },
@@ -409,16 +409,16 @@
         }
       ],
       "periodo": "campanha_e_depois",
-      "janela_trends": "2026-07-20 2026-12-25",
+      "janela_trends": "2026-07-20 2026-12-26",
       "geo": "BR",
-      "status": "erro",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "serie_pontos": 160,
+      "uf_linhas": 27,
+      "status": "ok"
     }
   ],
   "blocked": [
-    "grupo primeiro_turno_5_topicos: ValueError: tópico não encontrado para 'Ronaldo Caiado' com tipo contendo ['Presidente', 'Governador', 'Político']; opções: [('Ronaldo Caiado', 'Médico e ex-deputado Federal do Brasil'), ('Ronaldo Caiado Filho', 'Filho de Ronaldo Caiado'), ('Gestão Ronaldo Caiado no governo de Goiás', 'Assunto'), ('Ronaldo Caiado', 'Assunto'), ('Ronaldo Caiado', 'Assunto')]",
-    "segundo_turno_palavras__campanha_e_depois: HTTPError: HTTP Error 429: Too Many Requests"
+    "grupo primeiro_turno_5_topicos: ValueError: tópico não encontrado para 'Ronaldo Caiado' com tipo contendo ['Presidente', 'Governador', 'Político']; opções: [('Ronaldo Caiado', 'Médico e ex-deputado Federal do Brasil'), ('Ronaldo Caiado Filho', 'Filho de Ronaldo Caiado'), ('Gestão Ronaldo Caiado no governo de Goiás', 'Assunto'), ('Ronaldo Caiado', 'Assunto'), ('Ronaldo Caiado', 'Assunto')]"
   ],
-  "run_finished_utc": "2026-12-25T18:02:07Z",
+  "run_finished_utc": "2026-12-26T03:25:16Z",
   "status": "bloqueado"
 }
