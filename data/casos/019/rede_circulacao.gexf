@@ -3,14 +3,13 @@
 <graph defaultedgetype="undirected">
 <attributes class="node"><attribute id="0" title="tipo" type="string"/><attribute id="1" title="peso" type="double"/><attribute id="2" title="comunidade" type="string"/></attributes>
 <nodes>
-<node id="imprensa:CNN Brasil" label="CNN Brasil"><attvalues><attvalue for="0" value="veículo de imprensa"/><attvalue for="1" value="1"/><attvalue for="2" value="G4"/></attvalues></node>
-<node id="notícia: eleição Brasil imprensa internacional" label="notícia: eleição Brasil imprensa internacional"><attvalues><attvalue for="0" value="termo"/><attvalue for="1" value="1"/><attvalue for="2" value="G4"/></attvalues></node>
-<node id="imprensa:Tribunal Superior Eleitoral" label="Tribunal Superior Eleitoral"><attvalues><attvalue for="0" value="veículo de imprensa"/><attvalue for="1" value="1"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="imprensa:Tribunal Superior Eleitoral" label="Tribunal Superior Eleitoral"><attvalues><attvalue for="0" value="veículo de imprensa"/><attvalue for="1" value="2"/><attvalue for="2" value="G3"/></attvalues></node>
 <node id="notícia: Brazil election 2026 Lula" label="notícia: Brazil election 2026 Lula"><attvalues><attvalue for="0" value="termo"/><attvalue for="1" value="5"/><attvalue for="2" value="G3"/></attvalues></node>
-<node id="imprensa:Folha de S.Paulo" label="Folha de S.Paulo"><attvalues><attvalue for="0" value="veículo de imprensa"/><attvalue for="1" value="1"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="notícia: eleição Brasil imprensa internacional" label="notícia: eleição Brasil imprensa internacional"><attvalues><attvalue for="0" value="termo"/><attvalue for="1" value="1"/><attvalue for="2" value="G3"/></attvalues></node>
 <node id="imprensa:Terra" label="Terra"><attvalues><attvalue for="0" value="veículo de imprensa"/><attvalue for="1" value="1"/><attvalue for="2" value="G3"/></attvalues></node>
 <node id="imprensa:O Cafezinho" label="O Cafezinho"><attvalues><attvalue for="0" value="veículo de imprensa"/><attvalue for="1" value="1"/><attvalue for="2" value="G3"/></attvalues></node>
 <node id="imprensa:Metrópoles" label="Metrópoles"><attvalues><attvalue for="0" value="veículo de imprensa"/><attvalue for="1" value="1"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="imprensa:Agência Lupa" label="Agência Lupa"><attvalues><attvalue for="0" value="veículo de imprensa"/><attvalue for="1" value="1"/><attvalue for="2" value="G3"/></attvalues></node>
 <node id="P0001" label="perfil pequeno P0001"><attvalues><attvalue for="0" value="conta do TikTok"/><attvalue for="1" value="739"/><attvalue for="2" value="G2"/></attvalues></node>
 <node id="TikTok Brazil election" label="TikTok Brazil election"><attvalues><attvalue for="0" value="termo"/><attvalue for="1" value="60406508"/><attvalue for="2" value="G2"/></attvalues></node>
 <node id="P0002" label="perfil pequeno P0002"><attvalues><attvalue for="0" value="conta do TikTok"/><attvalue for="1" value="679041"/><attvalue for="2" value="G1"/></attvalues></node>
@@ -400,12 +399,12 @@
 <node id="tt:mommmaliz" label="@mommmaliz"><attvalues><attvalue for="0" value="conta do TikTok"/><attvalue for="1" value="350"/><attvalue for="2" value="G2"/></attvalues></node>
 <node id="P0133" label="perfil pequeno P0133"><attvalues><attvalue for="0" value="conta do TikTok"/><attvalue for="1" value="612"/><attvalue for="2" value="G2"/></attvalues></node>
 </nodes><edges>
-<edge id="0" source="imprensa:CNN Brasil" target="notícia: eleição Brasil imprensa internacional" weight="1"/>
-<edge id="1" source="imprensa:Tribunal Superior Eleitoral" target="notícia: Brazil election 2026 Lula" weight="1"/>
-<edge id="2" source="imprensa:Folha de S.Paulo" target="notícia: Brazil election 2026 Lula" weight="1"/>
-<edge id="3" source="imprensa:Terra" target="notícia: Brazil election 2026 Lula" weight="1"/>
-<edge id="4" source="imprensa:O Cafezinho" target="notícia: Brazil election 2026 Lula" weight="1"/>
-<edge id="5" source="imprensa:Metrópoles" target="notícia: Brazil election 2026 Lula" weight="1"/>
+<edge id="0" source="imprensa:Tribunal Superior Eleitoral" target="notícia: Brazil election 2026 Lula" weight="1"/>
+<edge id="1" source="imprensa:Tribunal Superior Eleitoral" target="notícia: eleição Brasil imprensa internacional" weight="1"/>
+<edge id="2" source="imprensa:Terra" target="notícia: Brazil election 2026 Lula" weight="1"/>
+<edge id="3" source="imprensa:O Cafezinho" target="notícia: Brazil election 2026 Lula" weight="1"/>
+<edge id="4" source="imprensa:Metrópoles" target="notícia: Brazil election 2026 Lula" weight="1"/>
+<edge id="5" source="imprensa:Agência Lupa" target="notícia: Brazil election 2026 Lula" weight="1"/>
 <edge id="6" source="P0001" target="TikTok Brazil election" weight="739"/>
 <edge id="7" source="P0002" target="TikTok Lula Brazil election" weight="679041"/>
 <edge id="8" source="P0003" target="TikTok Lula Brazil election" weight="70496"/>
