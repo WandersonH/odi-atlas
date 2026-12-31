@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stage": "coleta-trends",
-  "run_started_utc": "2026-12-31T03:52:52Z",
+  "run_started_utc": "2026-12-31T19:00:25Z",
   "config": {
     "nota": "Até 5 itens por grupo. Itens com 'busca' usam o TÓPICO do Trends (entidade), escolhido pelo tipo; texto simples usa a palavra solta (ambígua). Valores só são comparáveis dentro do mesmo grupo e período. Renan Santos não tem entidade no Trends (só 'Assunto' genérico, em 15/10/2026): entra como palavra.",
     "geo": "BR",
@@ -166,9 +166,9 @@
       "periodo": "now 1-d",
       "janela_trends": "now 1-d",
       "geo": "BR",
-      "serie_pontos": 180,
+      "serie_pontos": 181,
       "uf_linhas": 27,
-      "relacionados_linhas": 17,
+      "relacionados_linhas": 71,
       "status": "ok"
     },
     {
@@ -196,9 +196,9 @@
       "periodo": "now 7-d",
       "janela_trends": "now 7-d",
       "geo": "BR",
-      "serie_pontos": 169,
+      "serie_pontos": 168,
       "uf_linhas": 27,
-      "relacionados_linhas": 18,
+      "relacionados_linhas": 45,
       "status": "ok"
     },
     {
@@ -257,7 +257,7 @@
       "geo": "BR",
       "serie_pontos": 98,
       "uf_linhas": 27,
-      "relacionados_linhas": 27,
+      "relacionados_linhas": 61,
       "status": "ok"
     },
     {
@@ -287,7 +287,7 @@
       "geo": "BR",
       "serie_pontos": 165,
       "uf_linhas": 27,
-      "relacionados_linhas": 31,
+      "relacionados_linhas": 100,
       "status": "ok"
     },
     {
@@ -419,6 +419,6 @@
   "blocked": [
     "grupo primeiro_turno_5_topicos: ValueError: tópico não encontrado para 'Ronaldo Caiado' com tipo contendo ['Presidente', 'Governador', 'Político']; opções: [('Ronaldo Caiado', 'Médico e ex-deputado Federal do Brasil'), ('Ronaldo Caiado Filho', 'Filho de Ronaldo Caiado'), ('Gestão Ronaldo Caiado no governo de Goiás', 'Assunto'), ('Ronaldo Caiado', 'Assunto'), ('Ronaldo Caiado', 'Assunto')]"
   ],
-  "run_finished_utc": "2026-12-31T03:56:56Z",
+  "run_finished_utc": "2026-12-31T19:04:31Z",
   "status": "bloqueado"
 }
